@@ -154,5 +154,15 @@
   "topic": "Gündem",
   "source": "TRT Haber, AA",
   "source_url": "https://www.trthaber.com/haber/dunya/bruksel-fare-sorunuyla-mucadele-ediyor-965623.html"
+ },
+ {
+  "id": "2026-12-06-avrupa-gaz-depolari-rekor",
+  "published_at": "2026-12-06T20:00:00Z",
+  "title": "Avrupa’da depolardan gaz çekişi rekor kırdı",
+  "summary": "Gazprom’un GIE verilerine dayanan açıklamasına göre 4 Aralık’ta Avrupa’da depolardan çekilen günlük gaz, o tarih için rekor düzeye çıktı. Almanya’da depo doluluğu yüzde 48,4’e indi; ülke yazın depoladığı gazın yaklaşık üçte birini kullandı.",
+  "region": "Dünya",
+  "topic": "Ekonomi",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/ekonomi/gazprom-avrupada-dogal-gaz-depolarindan-cekilen-gaz-miktari-rekor-kirdi/4149565"
  }
 ]
