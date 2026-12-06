@@ -1,0 +1,19 @@
+[
+ {"file":"4-istanbul-kar.png","date":"06.12.2026","region":"Türkiye","region_color":"#111111","region_ink":"#FFFFFF","topic":"Hava","hsize":84,
+  "title":"İstanbul’un yüksek kesimleri beyaza büründü",
+  "summary":"Sarıyer, Arnavutköy ve Beykoz’da karla karışık yağmur ve dolu yollarla arabaları kapladı. Meteorolojiye göre pazartesi kar kent geneline yayılacak.",
+  "source":"TRT Haber, AA"},
+ {"file":"5-komsulara-ihracat.png","date":"06.12.2026","region":"Türkiye","region_color":"#111111","region_ink":"#FFFFFF","topic":"Ekonomi","hsize":84,
+  "title":"Komşulara satış 11 ayda 26 milyar doları geçti",
+  "summary":"Türkiye’nin 7 komşu ülkeye ihracatı ocak-kasım döneminde yüzde 3 arttı. İlk sırada yaklaşık 8,3 milyar dolarla Irak var; onu Bulgaristan ve Yunanistan izliyor.",
+  "source":"AA (Ticaret Bakanlığı verileri)"},
+ {"file":"6-sifreleme-acigi.png","date":"06.12.2026","region":"Dünya","region_color":"#1F5FBF","region_ink":"#FFFFFF","topic":"Teknoloji","hsize":70,
+  "title":"Yapay zekâ testleri, interneti koruyan bazı şifrelerde açık buldu",
+  "summary":"Anthropic ve OpenAI, yayımlanmamış modellerini denerken zayıflıklar bulduklarını ve ABD hükümetine bildirdiklerini açıkladı. Yeni kuantum sonrası standartlar etkilenmiyor.",
+  "quote":"…kamuoyu için acil bir tehdit oluşturmamaktadır.","quote_by":"Anthropic ve OpenAI","quote_note":"ortak açıklama · AA çevirisi",
+  "source":"AA"},
+ {"file":"7-trabzonspor.png","date":"06.12.2026","region":"Türkiye","region_color":"#111111","region_ink":"#FFFFFF","topic":"Spor","hsize":84,
+  "title":"Trabzonspor evinde 7’de 7 peşinde",
+  "summary":"Papara Park’taki 6 maçın hepsini kazanan bordo-mavililer, ligde evinde puan kaybetmeyen tek takım. Bugünkü rakip Arca Çorum FK; Trabzonspor evinde 521 dakikadır gol yemiyor.",
+  "source":"AA"}
+]
