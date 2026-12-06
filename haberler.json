@@ -130,5 +130,19 @@
   "topic": "Spor",
   "source": "AA",
   "source_url": "https://www.aa.com.tr/tr/spor/formula-1-abu-dabi-grand-prixsini-max-verstappen-kazandi/4149676"
+ },
+ {
+  "id": "2026-12-06-birecik-halep-elektrik",
+  "published_at": "2026-12-06T17:42:00Z",
+  "title": "Türkiye’den Halep’e 500 megavatlık elektrik hattı açıldı",
+  "summary": "Birecik’ten Halep’e uzanan hat, Enerji Bakanı Bayraktar’ın katıldığı törenle devreye girdi. Bayraktar’a göre toplam kapasite 800 megavatı aşıyor ve Suriye’de 1 milyondan fazla hanenin ihtiyacı karşılanabilecek.",
+  "region": "Türkiye",
+  "topic": "Ekonomi",
+  "source": "AA, TRT Haber",
+  "source_url": "https://www.aa.com.tr/tr/ekonomi/turkiyeden-suriyeye-500-megavat-elektrik-saglayacak-iletim-hatti-halepte-acildi/4149539",
+  "quote": "Halep’te 7/24 kesintisiz elektrik olacak.",
+  "quote_by": "Alparslan Bayraktar",
+  "quote_role": "Enerji ve Tabii Kaynaklar Bakanı",
+  "quote_where": "Halep'teki açılış töreni"
  }
 ]
