@@ -1,0 +1,104 @@
+[
+ {
+  "id": "2026-12-06-trabzonspor",
+  "published_at": "2026-12-06T08:39:00Z",
+  "title": "Trabzonspor evinde 7'de 7 peşinde",
+  "summary": "Papara Park'taki 6 maçın hepsini kazanan bordo-mavililer, ligde evinde puan kaybetmeyen tek takım. Bugünkü rakip Arca Çorum FK; Trabzonspor evinde 521 dakikadır gol yemiyor.",
+  "region": "Türkiye",
+  "topic": "Spor",
+  "source": "AA",
+  "source_url": "https://www.trtspor.com.tr/haber/futbol/firtina-super-ligde-sahasinda-puan-vermeyen-tek-takim-34371265"
+ },
+ {
+  "id": "2026-12-06-kktc-sandik-basinda",
+  "published_at": "2026-12-06T08:42:00Z",
+  "title": "KKTC bugün sandıkta: oy verme 18.00'e kadar",
+  "summary": "227 bin 642 seçmen, 998 sandıkta ilk kez milletvekili ve yerel yöneticileri aynı gün seçiyor. Meclis'teki dağılımın saat 23.00'e kadar açıklanması hedefleniyor.",
+  "region": "KKTC",
+  "topic": "Gündem",
+  "source": "KKTC Yüksek Seçim Kurulu, AA",
+  "source_url": "https://www.yenisafak.com/dunya/kktcde-6-aralik-secimi-227-bin-secmen-oy-kullanacak-4879456"
+ },
+ {
+  "id": "2026-12-06-kibris-hava-soguyor",
+  "published_at": "2026-12-06T09:05:00Z",
+  "title": "Ada'da hava soğuyor, Trodos'a kar",
+  "summary": "Alçak basınç nedeniyle ada genelinde bugün bulutlu ve yağışlı hava bekleniyor. Üç gün boyunca sıcaklıklar belirgin şekilde düşecek; yer yer sağanak ve dolu görülebilir.",
+  "region": "KKTC",
+  "topic": "Hava",
+  "source": "Bugün Kıbrıs, Yenidüzen",
+  "source_url": "https://bugunkibris.com/kibrista-hava-soguyor-trodosta-yogun-kar-bekleniyor/"
+ },
+ {
+  "id": "2026-12-06-istanbul-kar",
+  "published_at": "2026-12-06T09:30:00Z",
+  "title": "İstanbul'un yüksek kesimleri beyaza büründü",
+  "summary": "Sarıyer, Arnavutköy ve Beykoz'da karla karışık yağmur ve dolu yolları ve arabaları kapladı. Meteorolojiye göre pazartesi kar kent geneline yayılacak.",
+  "region": "Türkiye",
+  "topic": "Hava",
+  "source": "TRT Haber, AA",
+  "source_url": "https://www.trthaber.com/haber/turkiye/istanbulda-karla-karisik-yagmur-etkili-oldu-965578.html"
+ },
+ {
+  "id": "2026-12-06-komsulara-ihracat",
+  "published_at": "2026-12-06T11:00:00Z",
+  "title": "Komşulara satış 11 ayda 26 milyar doları geçti",
+  "summary": "Türkiye'nin 7 komşu ülkeye ihracatı ocak-kasım döneminde yüzde 3 arttı. İlk sırada yaklaşık 8,3 milyar dolarla Irak var; onu Bulgaristan ve Yunanistan izliyor.",
+  "region": "Türkiye",
+  "topic": "Ekonomi",
+  "source": "AA (Ticaret Bakanlığı verileri)",
+  "source_url": "https://www.aa.com.tr/tr/ekonomi/turkiye-komsularina-11-ayda-26-milyar-dolarlik-ihracat-yapti/4147473"
+ },
+ {
+  "id": "2026-12-06-meta-dolandirici-reklam",
+  "published_at": "2026-12-06T12:30:00Z",
+  "title": "AB'ye göre Meta, dolandırıcı reklamlara karşı yeterli önlem almadı",
+  "summary": "Avrupa Komisyonu'nun ön bulgularına göre milyonlarca sahte reklam Instagram ve Facebook kullanıcılarına ulaştı. Meta suçlamaları reddediyor; ceza küresel cironun yüzde 6'sına kadar çıkabilir.",
+  "region": "Dünya",
+  "topic": "Teknoloji",
+  "source": "Avrupa Komisyonu, Reuters",
+  "source_url": "https://www.brusselstimes.com/2435130/eu-accuses-meta-of-failing-to-curb-scam-ads-under-digital-rules",
+  "quote": "Kullanıcılar Facebook ve Instagram'da dolandırılma korkusu olmadan etkileşimde bulunabilmeli.",
+  "quote_by": "Henna Virkkunen",
+  "quote_role": "AB Komisyonu Başkan Yardımcısı",
+  "quote_where": "Yazılı açıklama (çeviri)"
+ },
+ {
+  "id": "2026-12-06-ben-tarama-uygulamalari",
+  "published_at": "2026-12-06T14:00:00Z",
+  "title": "Yapay zekâlı \"ben tarama\" uygulamaları testi geçemedi",
+  "summary": "ABD'de denenen 10 uygulamanın hiçbiri hem tehlikeli lekeyi yakalamayı hem de zararsızı ayırt etmeyi birlikte başaramadı. Şüpheli bir ben için dermatoloğa gidin.",
+  "region": "Dünya",
+  "topic": "Sağlık",
+  "source": "Annals of Internal Medicine",
+  "source_url": "https://www.euronews.com/2026/12/01/ai-powered-apps-often-fail-to-detect-skin-cancer-study-finds",
+  "quote": "Biyopsi yapabilen ya da melanomu alabilen robotlarımız yok. Bu süreçte hâlâ bir insana ihtiyacınız var.",
+  "quote_by": "Dr. Murad Alam",
+  "quote_role": "Northwestern Üniversitesi",
+  "quote_where": "Üniversite açıklaması (çeviri)"
+ },
+ {
+  "id": "2026-12-06-slopaganda",
+  "published_at": "2026-12-06T15:30:00Z",
+  "title": "Oxford 2026'nın kelimesini seçti: \"slopaganda\"",
+  "summary": "Kelime, yapay zekâyla üretilip sosyal medyada hızla yayılan düşük kaliteli propagandayı anlatıyor. Oxford'a göre kullanımı bir yılda yüzde 1.300 arttı.",
+  "region": "Dünya",
+  "topic": "Teknoloji",
+  "source": "Oxford University Press",
+  "source_url": "https://www.theregister.com/a/5313688"
+ },
+ {
+  "id": "2026-12-06-sifreleme-acigi",
+  "published_at": "2026-12-06T17:30:00Z",
+  "title": "Yapay zekâ testleri, interneti koruyan bazı şifrelerde açık buldu",
+  "summary": "Anthropic ve OpenAI, yayımlanmamış modellerini denerken zayıflıklar bulduklarını ve ABD hükümetine bildirdiklerini açıkladı. Yeni kuantum sonrası standartlar etkilenmiyor.",
+  "region": "Dünya",
+  "topic": "Teknoloji",
+  "source": "AA",
+  "source_url": "https://www.haberturk.com/ekonomi/anthropic-ile-openai-dan-kritik-sifreleme-aciklama-3932689",
+  "quote": "…kamuoyu için acil bir tehdit oluşturmamaktadır.",
+  "quote_by": "Anthropic ve OpenAI",
+  "quote_role": "Ortak açıklama",
+  "quote_where": "AA çevirisi"
+ }
+]
