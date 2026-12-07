@@ -222,5 +222,19 @@
   "topic": "Hava",
   "source": "Yenidüzen, Haber Kıbrıs",
   "source_url": "https://www.yeniduzen.com/meteorolojiden-firtina-uyarisi-202462h.htm"
+ },
+ {
+  "id": "2026-12-07-yerli-cip-uretimi",
+  "published_at": "2026-12-07T08:50:00Z",
+  "title": "Kimlik ve pasaport çipleri yerli üretilecek",
+  "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, savunmadan beyaz eşyaya pek çok alanda çiplerin Türkiye’de üretileceğini açıkladı. 200 mm wafer ve 110 nm teknolojisine dayanan yeni üretim altyapısının 2027’de tamamlanması hedefleniyor.",
+  "region": "Türkiye",
+  "topic": "Teknoloji",
+  "source": "AA, TRT Haber",
+  "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/turkiye-yerli-cip-uretimini-artiracak-adimlari-art-arda-atiyor/4150087",
+  "quote": "Yerli ve özgün çip tasarımlarının sayısını artırıyoruz.",
+  "quote_by": "Mehmet Fatih Kacır",
+  "quote_role": "Sanayi ve Teknoloji Bakanı",
+  "quote_where": "sosyal medya paylaşımı"
  }
 ]
