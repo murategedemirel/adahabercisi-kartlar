@@ -250,5 +250,15 @@
   "quote_by": "Abdulkadir Uraloğlu",
   "quote_role": "Ulaştırma ve Altyapı Bakanı",
   "quote_where": "Uluslararası Sivil Havacılık Günü açıklaması"
+ },
+ {
+  "id": "2026-12-07-openai-dots-avrupa",
+  "published_at": "2026-12-07T10:50:00Z",
+  "title": "OpenAI’ın kişisel yapay zekâ ajanı Dots Avrupa’ya açıldı",
+  "summary": "Eylülde ABD’de kullanıma sunulan ajan, artık Birleşik Krallık ve Avrupa’daki yetişkin Plus ve Pro abonelerine de açık. Dots alışveriş yapabiliyor, toplantı planlayabiliyor ve ChatGPT uygulaması kapalıyken bile görev yürütebiliyor.",
+  "region": "Dünya",
+  "topic": "Teknoloji",
+  "source": "TRT Haber",
+  "source_url": "https://www.trthaber.com/haber/dunya/openai-gunluk-hayatinizi-chatgptnin-yonetmesini-istiyor-965657.html"
  }
 ]
