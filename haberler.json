@@ -284,5 +284,19 @@
   "quote_by": "Prof. Dr. Erhan Öztepe",
   "quote_role": "Kazı Başkanı",
   "quote_where": "AA"
+ },
+ {
+  "id": "2026-12-07-erzurum-notron-monitoru",
+  "published_at": "2026-12-07T13:55:00Z",
+  "title": "Erzurum’daki Nötron Monitörü uzay havasını gözlüyor",
+  "summary": "İstanbul Üniversitesinin geliştirdiği Türkiye’nin ilk ve en büyük Nötron Monitörü, Erzurum’da yaklaşık 3.099 metre rakımda çalışıyor. Sistem, uydu iletişimini ve elektrik şebekelerini etkileyebilen Güneş kaynaklı parçacıkları şimdilik tespit edip izliyor.",
+  "region": "Türkiye",
+  "topic": "Bilim",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/turkiyenin-uzay-havasini-takip-edecek-notron-monitoru-gunesten-gelen-parcaciklari-gozlemliyor/4150132",
+  "quote": "Eğer önceden haber alabilirsek uyduları kapatabiliriz.",
+  "quote_by": "Prof. Dr. Tolga Güver",
+  "quote_role": "İÜ Gözlemevi Merkezi Müdürü",
+  "quote_where": "AA"
  }
 ]
