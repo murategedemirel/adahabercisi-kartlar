@@ -174,5 +174,19 @@
   "topic": "Gündem",
   "source": "AA, TRT Haber",
   "source_url": "https://www.trthaber.com/haber/gundem/mecliste-kesintisiz-14-gunluk-butce-maratonu-yarin-basliyor-965590.html"
+ },
+ {
+  "id": "2026-12-07-30-ilde-kar-tatili",
+  "published_at": "2026-12-07T04:42:00Z",
+  "title": "Kar ve soğuk nedeniyle 30 ilde okullara ara verildi",
+  "summary": "İçişleri Bakanı Mustafa Çiftçi’nin açıklamasına göre bugün 11 ilin tamamında, 19 ilin ise bazı ilçelerinde ders yapılmayacak. Tam tatil olan iller arasında Erzurum, Kocaeli, Sivas ve Malatya da var.",
+  "region": "Türkiye",
+  "topic": "Hava",
+  "source": "DHA, İLKHA",
+  "source_url": "https://www.habererk.com/haber/11-ilde-ve-19-ilcede-egitime-ara-verildi_365352/",
+  "quote": "Yurdumuzda etkili olan olumsuz hava koşulları, bazı illerimizde eğitim ve öğretimi etkilemiştir.",
+  "quote_by": "Mustafa Çiftçi",
+  "quote_role": "İçişleri Bakanı",
+  "quote_where": "X paylaşımı"
  }
 ]
