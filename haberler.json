@@ -328,5 +328,19 @@
   "topic": "Ekonomi",
   "source": "Haber Kıbrıs, Cyprus Mail",
   "source_url": "https://haberkibris.com/guney-kibrista-issizlik-orani-aciklandi-1203-2026-12-07.html"
+ },
+ {
+  "id": "2026-12-07-ogrenci-affi-son-gun",
+  "published_at": "2026-12-07T18:00:00Z",
+  "title": "Öğrenci affında başvuru için son gün 9 Aralık",
+  "summary": "YÖK’e göre 7592 sayılı kanunla üniversiteden ilişiği kesilenler ve kazandığı programa kayıt yaptıramayanlar yeniden öğrenime dönebilecek. Başvuru yöntemi ve son saat üniversiteden üniversiteye değişebiliyor.",
+  "region": "Türkiye",
+  "topic": "Eğitim",
+  "source": "TRT Haber, AA",
+  "source_url": "https://www.trthaber.com/haber/egitim/ogrenci-affi-basvurularinda-son-gun-9-aralik-965732.html",
+  "quote": "Bu imkandan yararlanmak isteyen herkesi başvurusunu süresi içinde tamamlamaya davet ediyorum",
+  "quote_by": "Erol Özvar",
+  "quote_role": "YÖK Başkanı",
+  "quote_where": "YÖK açıklaması"
  }
 ]
