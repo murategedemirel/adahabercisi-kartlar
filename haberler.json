@@ -416,5 +416,19 @@
   "topic": "Hava",
   "source": "AA",
   "source_url": "https://www.aa.com.tr/tr/gundem/bazi-il-ve-ilcelerde-egitime-kar-engeli/4151323"
+ },
+ {
+  "id": "2026-12-08-nasa-roman-teleskobu-ilk-goruntuler",
+  "published_at": "2026-12-08T08:47:00Z",
+  "title": "NASA’nın Roman teleskobundan ilk görüntüler geldi",
+  "summary": "Hubble’dan 100 kat geniş görüş alanına sahip teleskop, Samanyolu’nun merkezine ait 10 milyar piksellik bir görüntüde 300 milyon yıldızı kaydetti. Ağustosta fırlatılan 4,3 milyar dolarlık gözlemevi, bilimsel çalışmalarına gelecek ay resmen başlayacak.",
+  "region": "Dünya",
+  "topic": "Bilim",
+  "source": "Euronews",
+  "source_url": "https://tr.euronews.com/2026/12/08/nasanin-roman-uzay-teleskobu-ilk-goruntuler-evrenin-enginligini-ortaya-koydu",
+  "quote": "Tam anlamıyla sihirli.",
+  "quote_by": "Jared Isaacman",
+  "quote_role": "NASA Başkanı",
+  "quote_where": "Euronews (çeviri)"
  }
 ]
