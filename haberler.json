@@ -552,5 +552,19 @@
   "quote_by": "Vedat Işıkhan",
   "quote_role": "Çalışma ve Sosyal Güvenlik Bakanı",
   "quote_where": "Kabine toplantısı sonrası açıklama"
+ },
+ {
+  "id": "2026-12-09-microsoft-yapay-zeka-2027-uyarisi",
+  "published_at": "2026-12-09T04:48:00Z",
+  "title": "Microsoft’tan uyarı: Denetimsiz yapay zekâ 2027’de su şebekelerini tehdit edebilir",
+  "summary": "Microsoft Başkanı Brad Smith, yapay zekâ risklerine karşı acil küresel adım atılması çağrısında bulundu. Smith, en gelişmiş modellerin hükümetlerce değerlendirilmesini ve büyük veri merkezlerinin daha sıkı denetlenmesini istedi.",
+  "region": "Dünya",
+  "topic": "Teknoloji",
+  "source": "TRT Haber, BBC",
+  "source_url": "https://www.trthaber.com/haber/bilim-teknoloji/microsofttan-yapay-zeka-icin-2027-uyarisi-965902.html",
+  "quote": "Ters gidebilecek pek çok şey var.",
+  "quote_by": "Brad Smith",
+  "quote_role": "Microsoft Başkanı",
+  "quote_where": "BBC'ye açıklama (çeviri)"
  }
 ]
