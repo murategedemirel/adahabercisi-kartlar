@@ -744,5 +744,19 @@
   "topic": "Ekonomi",
   "source": "AA",
   "source_url": "https://www.aa.com.tr/tr/ekonomi/fed-faiz-oranini-25-baz-puan-artirdi/4153605"
+ },
+ {
+  "id": "2026-12-10-jwst-otegezegen-uydu-adayi",
+  "published_at": "2026-12-10T05:49:00Z",
+  "title": "James Webb, Güneş Sistemi dışındaki ilk uyduların izine rastlamış olabilir",
+  "summary": "Teleskop, Orion Bulutsusu’nda Jüpiter’in yaklaşık 8,5 katı kütleli genç gezegen STORM 58’in ışığında üç uyduya işaret eden düşüşler yakaladı. Ekip, bulguyu doğrulamak için ek gözlem talep ediyor.",
+  "region": "Dünya",
+  "topic": "Bilim",
+  "source": "TRT Haber",
+  "source_url": "https://www.trthaber.com/haber/dunya/gunes-sistemi-disinda-ilk-kez-uydu-kesfedilmis-olabilir-966046.html",
+  "quote": "Eğer bunlar uyduysa büyük ve kabarık bir yapıdalar.",
+  "quote_by": "Andrew Vanderburg",
+  "quote_role": "Harvard ve Smithsonian Astrofizik Merkezi",
+  "quote_where": "TRT Haber (çeviri)"
  }
 ]
