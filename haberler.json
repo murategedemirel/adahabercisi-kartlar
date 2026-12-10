@@ -768,5 +768,15 @@
   "topic": "Hava",
   "source": "Meteoroloji Dairesi, Kıbrıs Gerçek",
   "source_url": "https://www.kibrisgercek.com/kktcde-bugun-yer-yer-hafif-yagmur-bekleniyor"
+ },
+ {
+  "id": "2026-12-10-tcmb-yilin-son-faiz-karari",
+  "published_at": "2026-12-10T08:00:00Z",
+  "title": "Merkez Bankası yılın son faiz kararını bugün 14.00’te açıklıyor",
+  "summary": "Ekimde politika faizini 1 puan indirerek yüzde 36’ya çeken TCMB, yılın son toplantısını Başkan Fatih Karahan yönetiminde yapıyor. Ankete katılan ekonomistlerin 19’u faizin sabit kalmasını, biri 100 baz puanlık indirim bekliyor.",
+  "region": "Türkiye",
+  "topic": "Ekonomi",
+  "source": "TRT Haber",
+  "source_url": "https://www.trthaber.com/haber/ekonomi/yilin-son-faiz-karari-bugun-aciklanacak-966020.html"
  }
 ]
