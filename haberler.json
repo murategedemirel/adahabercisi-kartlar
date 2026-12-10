@@ -818,5 +818,19 @@
   "topic": "Ekonomi",
   "source": "Forbes Türkiye",
   "source_url": "https://www.forbes.com.tr/ekonomi/merkez-bankasi-yilin-son-toplantisinda-politika-faizini-yuzde-36-da-sabit-tuttu"
+ },
+ {
+  "id": "2026-12-10-alperen-menc-yuzme",
+  "published_at": "2026-12-10T13:00:00Z",
+  "title": "Down sendromlu yüzücü Alperen Menç’in gözü altın madalyada",
+  "summary": "24 yaşındaki milli sporcu, Portekiz’deki Down Sendromlular Dünya Yüzme Şampiyonası’nda 50 metre kelebekte üçüncü oldu. 150’den fazla altın madalyası bulunan Menç, günde iki saat çalışıyor.",
+  "region": "Türkiye",
+  "topic": "Spor",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/spor/down-sendromlu-yuzucu-alperen-mencin-yeni-hedefi-avrupa-ve-dunya-sampiyonlugu/4154146",
+  "quote": "Hedefim çok büyük, bir dahakine altın madalya alıp Milli Marşı okutmak…",
+  "quote_by": "Alperen Menç",
+  "quote_role": "milli yüzücü",
+  "quote_where": "AA"
  }
 ]
