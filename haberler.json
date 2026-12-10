@@ -758,5 +758,15 @@
   "quote_by": "Andrew Vanderburg",
   "quote_role": "Harvard ve Smithsonian Astrofizik Merkezi",
   "quote_where": "TRT Haber (çeviri)"
+ },
+ {
+  "id": "2026-12-10-kktc-hava-don-hafif-yagmur",
+  "published_at": "2026-12-10T06:55:00Z",
+  "title": "KKTC’de sabah yer yer don, öğlen hafif yağmur bekleniyor",
+  "summary": "Meteoroloji Dairesi’ne göre ülke alçak basınç ve buna bağlı cephenin etkisinde; öğle saatlerinde bazı bölgelerde hafif yağmur görülebilir. Lefkoşa’da sıcaklık öğlen 16 dereceye çıkacak, en düşük değerin ise 4 derece olması bekleniyor.",
+  "region": "KKTC",
+  "topic": "Hava",
+  "source": "Meteoroloji Dairesi, Kıbrıs Gerçek",
+  "source_url": "https://www.kibrisgercek.com/kktcde-bugun-yer-yer-hafif-yagmur-bekleniyor"
  }
 ]
