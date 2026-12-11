@@ -956,5 +956,15 @@
   "quote_by": "Thomas Reis",
   "quote_role": "Trabzonspor Teknik Direktörü",
   "quote_where": "maç sonrası açıklama"
+ },
+ {
+  "id": "2026-12-11-fdic-sabitcoin-kurali",
+  "published_at": "2026-12-11T06:41:00Z",
+  "title": "ABD’de sabitcoin kuralları netleşiyor: FDIC nihai düzenlemeyi onayladı",
+  "summary": "FDIC yönetim kurulu, GENIUS Yasası’nın dolar sabitcoinlerine dair şartlarını uygulayan nihai kuralı kabul etti; denetlediği bankaların iştirakleri bu çerçevede sabitcoin çıkarabilecek. Rezervler için tutulan mevduat, sabitcoin sahiplerine doğrudan sigorta sağlamayacak; kuralın 18 Ocak’ta yürürlüğe girmesi bekleniyor.",
+  "region": "Dünya",
+  "topic": "Ekonomi",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/ekonomi/abdde-fdic-genius-yasasi-kapsamindaki-sabitcoin-duzenlemesini-onayladi/4155037"
  }
 ]
