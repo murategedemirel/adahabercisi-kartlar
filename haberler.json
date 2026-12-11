@@ -1020,5 +1020,15 @@
   "topic": "Ekonomi",
   "source": "AA, TRT Haber",
   "source_url": "https://www.trthaber.com/haber/ekonomi/rekabet-cezalarinin-alt-siniri-yukseltildi-966179.html"
+ },
+ {
+  "id": "2026-12-11-kaspersky-otonom-yapay-zeka-saldiri",
+  "published_at": "2026-12-11T12:41:00Z",
+  "title": "Kaspersky: İnsansız yapay zekâ saldırıları çoğalacak",
+  "summary": "Eugene Kaspersky, Dubai’deki GITEX Global’de bilgisayar korsanlarının yapay zekâyı tamamen otomatik saldırılarda daha çok kullanacağını söyledi. Şirket, iç yapay zekâ altyapısını dış bulut modellerinden ayıran “AI Firewall” ürününü tanıttı.",
+  "region": "Dünya",
+  "topic": "Teknoloji",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/kasperskyden-insan-mudahalesiz-yapay-zeka-saldirisi-uyarisi/4155403"
  }
 ]
