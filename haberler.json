@@ -1178,5 +1178,19 @@
     "quote_by": "Ursula von der Leyen",
     "quote_role": "Avrupa Komisyonu Başkanı",
     "quote_where": "Avrupa Ürün Yasası açıklaması (çeviri)"
+  },
+  {
+    "id": "2026-12-12-elektromanyetik-alan-arilar",
+    "published_at": "2026-12-12T10:41:00Z",
+    "title": "Elektromanyetik alanlar arıların yön bulmasını bozuyor",
+    "summary": "Türkiye ile Slovenya’nın ortak TÜBİTAK projesinde, elektromanyetik alanların arılarda stres proteinlerini artırdığı ve kovana dönüşü zorlaştırdığı görüldü. Küresel ısınma ise arıları bitki örtüsünü değiştirerek dolaylı yoldan etkiliyor.",
+    "region": "Türkiye",
+    "topic": "Bilim",
+    "source": "AA",
+    "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/elektromanyetik-alanlar-bal-arilarinin-kovana-donusunu-zorlastiriyor/4156533",
+    "quote": "Elektromanyetik alanlar arıları direkt etkiliyor.",
+    "quote_by": "Prof. Dr. Meral Kekeçoğlu",
+    "quote_role": "Düzce Üniversitesi Arıcılık Araştırma Geliştirme ve Uygulama Merkezi Müdürü",
+    "quote_where": "AA'ya açıklama"
   }
 ]
