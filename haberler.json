@@ -1328,5 +1328,19 @@
   "quote_by": "Mark Carney",
   "quote_role": "Kanada Başbakanı",
   "quote_where": "Ottawa (çeviri)"
+ },
+ {
+  "id": "2026-12-13-bilge-gelistirici-agi",
+  "published_at": "2026-12-13T06:41:00Z",
+  "title": "Bilge’nin büyük modeli için dünyaya açık geliştirici ağı kuruluyor",
+  "summary": "Yerli yapay zekâ modeli Bilge’nin çok daha büyük sürümü 13 Haziran 2027’de kullanıma sunulacak. Bakan Kacır, katkı vermek isteyen yerli ve yabancı araştırmacılar için uluslararası bir afiliasyon ağı kurulacağını açıkladı.",
+  "region": "Türkiye",
+  "topic": "Teknoloji",
+  "source": "TRT Haber",
+  "source_url": "https://www.trthaber.com/haber/bilim-teknoloji/bilgenin-daha-buyuk-modeli-icin-gelistirici-agi-genisletilecek-966381.html",
+  "quote": "Sadece Türkiye'den değil, dünyanın dört bir yanından bu sürece katkı sunmak isteyenlere kapımızı açıyoruz.",
+  "quote_by": "Mehmet Fatih Kacır",
+  "quote_role": "Sanayi ve Teknoloji Bakanı",
+  "quote_where": "Sosyal medya paylaşımı"
  }
 ]
