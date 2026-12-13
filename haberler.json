@@ -1376,5 +1376,19 @@
   "topic": "Hava",
   "source": "Haber Kıbrıs, Kıbrıs Objektif",
   "source_url": "https://haberkibris.com/meteorolojiden-kuvvetli-yagis-uyarisi-sel-ve-taskinlara-dikkat-0834-2026-12-13.html"
+ },
+ {
+  "id": "2026-12-13-mars-heyelan-envanteri",
+  "published_at": "2026-12-13T10:41:00Z",
+  "title": "İTÜ ekibi Mars’ta 411 yeni heyelan haritaladı",
+  "summary": "NASA’nın Mars Reconnaissance Orbiter görüntülerini tarayan araştırmacılar, küresel heyelan envanterini 3.118’den 3.529’a çıkardı. Çalışma Journal of Maps dergisinde açık erişimle yayımlandı.",
+  "region": "Türkiye",
+  "topic": "Bilim",
+  "source": "AA",
+  "source_url": "https://www.gunes.com/teknoloji/mars-yuzeyinde-yeni-kesif-411-heyelan-alani-haritalandi-1231466",
+  "quote": "Dolayısıyla envanteri yüzde 13 genişletti.",
+  "quote_by": "Tolga Görüm",
+  "quote_role": "Prof. Dr., İTÜ Avrasya Yer Bilimleri Enstitüsü",
+  "quote_where": "AA'ya açıklama"
  }
 ]
