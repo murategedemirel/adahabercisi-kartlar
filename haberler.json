@@ -1538,5 +1538,19 @@
   "topic": "Hava",
   "source": "Kıbrıs Gerçek",
   "source_url": "https://www.kibrisgercek.com/kktcde-bugun-saganak-yagis-ve-yer-yer-firtina-bekleniyor"
+ },
+ {
+  "id": "2026-12-14-iis-guvenlik-acigi-uyarisi",
+  "published_at": "2026-12-14T09:01:00Z",
+  "title": "Bilgisayar Mühendisleri Odası’ndan kurumlara “güncelleme yapın” çağrısı",
+  "summary": "Oda, Microsoft IIS ve ASP.NET’i etkileyen NemesIIS (CVE-2026-142748) açığına karşı kamu kurumları, bankalar ve şirketlerin 8 Aralık’ta yayımlanan yamaları hemen uygulamasını istedi. Güncellenmeyen sunucularda kişisel veriler risk altında.",
+  "region": "KKTC",
+  "topic": "Teknoloji",
+  "source": "Bugün Kıbrıs",
+  "source_url": "https://bugunkibris.com/bilgisayar-muhendisleri-odasindan-kritik-siber-guvenlik-uyarisi-kisisel-veriler-risk-altinda/",
+  "quote": "Paniğe değil bilgiye, belirsizliğe değil şeffaflığa, ihmale değil önleyici tedbirlere ihtiyacımız vardır",
+  "quote_by": "Esat Gürhan",
+  "quote_role": "Bilgisayar Mühendisleri Odası Başkanı",
+  "quote_where": "yazılı açıklama"
  }
 ]
