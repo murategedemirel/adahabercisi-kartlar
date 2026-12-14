@@ -1586,5 +1586,19 @@
   "quote_by": "Jared Isaacman",
   "quote_role": "NASA Başkanı",
   "quote_where": "AA (çeviri)"
+ },
+ {
+  "id": "2026-12-14-sbtu-metalastik-alasim",
+  "published_at": "2026-12-14T12:41:00Z",
+  "title": "Sivas’ta basınçla şekil değiştirip eski hâline dönen alaşım üretildi",
+  "summary": "SBTÜ ekibinin geliştirdiği METALASTİK, 2,6 gigapaskal dayanıma ulaştı ve ilk kez 3D yazıcıyla üretildi. TÜBİTAK destekli projenin 18 ayda tamamlanması hedefleniyor.",
+  "region": "Türkiye",
+  "topic": "Bilim",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/akademisyenler-basinc-altinda-sekil-degistirebilen-yuksek-dayanimli-alasim-gelistirdi/4158162",
+  "quote": "Bu haliyle dünyanın en güçlü şekil hafızalı alaşımını ürettiğimizi söylemek bilimsel açıdan yanlış olmayacaktır.",
+  "quote_by": "Nazım Babacan",
+  "quote_role": "Doç. Dr., SBTÜ Makine Mühendisliği Bölüm Başkanı",
+  "quote_where": "AA"
  }
 ]
