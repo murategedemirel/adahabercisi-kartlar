@@ -1802,5 +1802,15 @@
   "topic": "Ekonomi",
   "source": "TRT Haber, AA",
   "source_url": "https://www.trthaber.com/haber/ekonomi/zorunlu-trafik-sigortasinda-hasar-limitleri-artiyor-966630.html"
+ },
+ {
+  "id": "2026-12-15-openai-skydive-mac",
+  "published_at": "2026-12-15T15:44:00Z",
+  "title": "ChatGPT, Mac’leri sesli komutla kullanmaya başlıyor",
+  "summary": "OpenAI’ın Skydive özelliği ekranı görüp tıklıyor, yazıyor; mesaj göndermeden önce kullanıcıya müdahale süresi tanıyor. Pro ve Business Premium abonelerine açılıyor, Pro’da AB ülkeleri ile İngiltere şimdilik kapsam dışı.",
+  "region": "Dünya",
+  "topic": "Teknoloji",
+  "source": "OpenAI, TV5",
+  "source_url": "https://www.tv5.com.tr/openai-bilgisayarlari-sesli-ve-yazili-komutlarla-kontrol-edebilen-skydivei-duyurdu"
  }
 ]
