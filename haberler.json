@@ -2098,5 +2098,15 @@
   "topic": "Ekonomi",
   "source": "AA (TÜİK verileri)",
   "source_url": "https://www.aa.com.tr/tr/ekonomi/tuik-kasim-ayi-konut-ve-is-yeri-satis-istatistiklerini-acikladi/4162229"
+ },
+ {
+  "id": "2026-12-17-guney-kibris-aralik-yagisi",
+  "published_at": "2026-12-17T10:42:00Z",
+  "title": "Güney Kıbrıs’ta aralık yağışı normalin yüzde 72’sine ulaştı",
+  "summary": "Bu sabaha kadar düşen yağış 75,8 mm; mevsim normali 105,6 mm. En çok yağışı 212,7 mm ile Baf Havalimanı aldı, 1 Ekim’den bu yana toplam ise normalin yüzde 103’ünde.",
+  "region": "Güney Kıbrıs",
+  "topic": "Hava",
+  "source": "Cyprus Mail",
+  "source_url": "https://cyprus-mail.com/2026/12/17/december-rainfall-reaches-72-of-seasonal-average"
  }
 ]
