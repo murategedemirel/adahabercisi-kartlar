@@ -2282,5 +2282,15 @@
   "topic": "Spor",
   "source": "Haber Kıbrıs",
   "source_url": "https://haberkibris.com/kktcli-yuzuculer-milli-takim-secmeleri-icin-antalyada-1015-2026-12-18.html"
+ },
+ {
+  "id": "2026-12-18-claude-genom-kesif-adaylari",
+  "published_at": "2026-12-18T11:43:00Z",
+  "title": "Yapay zekâ genom verisinde 270 olası biyolojik keşif adayı çıkardı",
+  "summary": "Anthropic’e göre binlerce Claude örneği kamuya açık genom verisini 2 aydır tarayarak on binlerce potansiyel keşif belirledi; bunlardan yaklaşık 270’i kamuoyuyla paylaşıldı. Şirket, adayları inceleyecek bilim insanlarına 100 milyon dolara kadar hibe verebileceğini açıkladı.",
+  "region": "Dünya",
+  "topic": "Bilim",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-yapay-zeka-kullanarak-yuzlerce-olasi-biyolojik-kesif-yaptigini-duyurdu/4163508"
  }
 ]
