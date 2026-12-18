@@ -2380,5 +2380,15 @@
   "topic": "Teknoloji",
   "source": "AA",
   "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/microsoft-kuantum-sonrasi-kriptografiye-gecis-surecini-hizlandiriyor/4164225"
+ },
+ {
+  "id": "2026-12-18-borsa-istanbul-haftanin-kazandirani",
+  "published_at": "2026-12-18T20:41:00Z",
+  "title": "Haftanın en çok kazandıran yatırım aracı Borsa İstanbul oldu",
+  "summary": "BIST 100 endeksi haftayı yüzde 2,17 yükselişle 11.009,96 puandan kapattı. Aynı dönemde altın değer yitirirken dolar yüzde 0,40 artışla 51,4130 liraya çıktı.",
+  "region": "Türkiye",
+  "topic": "Ekonomi",
+  "source": "AA, TRT Haber",
+  "source_url": "https://www.trthaber.com/haber/ekonomi/yatirim-araclarinda-haftanin-kazandirani-borsa-istanbul-oldu-967113.html"
  }
 ]
