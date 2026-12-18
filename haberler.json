@@ -2370,5 +2370,15 @@
   "topic": "Gündem",
   "source": "Bugün Kıbrıs",
   "source_url": "https://bugunkibris.com/girne-dag-yolunda-trafik-yasagi-bir-ay-daha-uzatildi/"
+ },
+ {
+  "id": "2026-12-18-microsoft-kuantum-sonrasi-2027",
+  "published_at": "2026-12-18T19:41:00Z",
+  "title": "Microsoft, kuantuma dayanıklı şifrelemeye geçişi 2027’ye çekti",
+  "summary": "Şirket, kritik ürün ve hizmetlerini hibrit kriptografiye taşıma hedefini 2029’dan 2027 sonuna aldı. Gerekçe, yapay zekâ destekli saldırıların mevcut şifrelerdeki zayıflıkları açığa çıkarma riski; ayrıntılı yol haritası Ocak 2027 sonunda gelecek.",
+  "region": "Dünya",
+  "topic": "Teknoloji",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/microsoft-kuantum-sonrasi-kriptografiye-gecis-surecini-hizlandiriyor/4164225"
  }
 ]
