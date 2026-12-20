@@ -2614,5 +2614,15 @@
   "topic": "Kültür",
   "source": "AA",
   "source_url": "https://www.aa.com.tr/tr/dunya/tunus-sinemasi-devrimle-degisti-siyasi-ve-ekonomik-engelleri-asmaya-calisiyor/4164974"
+ },
+ {
+  "id": "2026-12-20-girne-elektrik-kesintisi",
+  "published_at": "2026-12-20T09:41:00Z",
+  "title": "Girne’nin bazı bölgelerinde yarın 1,5 saat elektrik olmayacak",
+  "summary": "KIB-TEK’in duyurusuna göre trafo çalışması nedeniyle 21 Aralık’ta saat 10.00 ile 11.30 arasında enerji verilemeyecek. Boğazköy, Dikmen, Pınarbaşı, Ağırdağ ve Güngör kesintiden etkilenecek bölgeler arasında.",
+  "region": "KKTC",
+  "topic": "Gündem",
+  "source": "KIB-TEK, Havadis",
+  "source_url": "https://www.havadiskibris.com/girnede-bazi-bolgelerde-yarin-elektrik-kesintisi-olacak-4/"
  }
 ]
