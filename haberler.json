@@ -2836,5 +2836,19 @@
   "topic": "Ekonomi",
   "source": "Kıbrıs Postası",
   "source_url": "https://www.kibrispostasi.com/c50-EKONOMI/n623164-13-maaslar-yarin-odeniyor-sosyal-sigorta-emeklileri-carsamba-gunu-odenecek"
+ },
+ {
+  "id": "2026-12-21-wstatmap-meteoroloji",
+  "published_at": "2026-12-21T13:41:00Z",
+  "title": "İTÜ’lü iki araştırmacı dünyanın anlık hava verisini tek haritada topladı",
+  "summary": "WStatMap; sıcaklık, yağış, rüzgâr, nem ve basınç ölçümlerini uydu, radar ve yıldırım katmanlarıyla birlikte sunuyor. Eylül 2024’te başlayan platformda 3-6 saatlik kısa vadeli tahmin sistemi test ediliyor.",
+  "region": "Türkiye",
+  "topic": "Teknoloji",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/yerli-meteoroloji-platformu-dunyanin-anlik-hava-durumu-verilerini-haritaya-tasiyor/4165644",
+  "quote": "Ben daha çok anlık durumu, gerçek durumu merak ettiğim için bu işe giriştim.",
+  "quote_by": "Abdurrahman Durmaz",
+  "quote_role": "İTÜ araştırma görevlisi",
+  "quote_where": "AA"
  }
 ]
