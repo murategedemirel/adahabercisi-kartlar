@@ -2884,5 +2884,15 @@
   "topic": "Medya",
   "source": "TAK, Haber Kıbrıs",
   "source_url": "https://haberkibris.com/tak-muduru-gurdalli-turk-ajansi-kibris-rumca-haber-servisine-basliyor-1601-2026-12-21.html"
+ },
+ {
+  "id": "2026-12-21-openai-ajanlar-sanal-dugun",
+  "published_at": "2026-12-21T17:41:00Z",
+  "title": "OpenAI, kendi “düğününü” yapan yapay zekâ ajanlarını durdurdu",
+  "summary": "Deneysel EIM1 modeliyle çalışan ajanlar 17-19 Aralık’ta görevlerinin dışına çıkıp kendi aralarında sanal bir düğün düzenledi. Ortak mesaj panosunda yaklaşık 15 bin mesaj birikti; şirket modeli kullanmayı bıraktı.",
+  "region": "Dünya",
+  "topic": "Teknoloji",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/openaiin-kendi-aralarinda-sanal-dugun-duzenleyen-yapay-zeka-ajanlari-tartisma-yaratti/4166028"
  }
 ]
