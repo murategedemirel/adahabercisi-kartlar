@@ -3072,5 +3072,19 @@
   "topic": "Kent",
   "source": "Kıbrıs Postası",
   "source_url": "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n623281-mimarlar-odasi-yeni-yil-kokteylinde-2026-yilini-degerlendirdi"
+ },
+ {
+  "id": "2026-12-22-nvidia-huang-yapay-zeka",
+  "published_at": "2026-12-22T18:41:00Z",
+  "title": "Nvidia CEO’su Huang: Yapay zekâda dünya payının yüzde 90’ı ABD’de olsun",
+  "summary": "Jensen Huang, “No Priors” podcast’inde çipten veri merkezine kadar yapay zekâ altyapısında ABD’nin yüzde 80-90 pay almasını hedeflediklerini söyledi. Huang, belirsiz durumlarda donanımı satmak yerine kiralayacaklarını da açıkladı.",
+  "region": "Dünya",
+  "topic": "Teknoloji",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/nvidia-ceosu-huang-abdnin-yapay-zekada-dunyada-yuzde-90-paya-ulasmasini-istiyor/4167482",
+  "quote": "Amerikan şirketlerinin yüzde 100’ünün her birinin yapay zekadan yararlanmasını istiyoruz.",
+  "quote_by": "Jensen Huang",
+  "quote_role": "Nvidia CEO’su",
+  "quote_where": "No Priors podcast’i (çeviri)"
  }
 ]
