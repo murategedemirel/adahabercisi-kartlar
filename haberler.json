@@ -2944,5 +2944,15 @@
   "topic": "Hava",
   "source": "TAK, Yenidüzen",
   "source_url": "https://www.yeniduzen.com/yagis-yok-sicaklik-19-22-derece-dolaylarinda-olacak-202989h.htm"
+ },
+ {
+  "id": "2026-12-22-openai-voyager",
+  "published_at": "2026-12-22T06:41:00Z",
+  "title": "OpenAI, gelişmiş modellerini seçili ortaklara açan Voyager’ı başlattı",
+  "summary": "Programla sunulan ilk model GPT-Ada; şirket, modelin güvenlik ve uyumluluk testlerinden geçtiğini açıkladı. Çip tasarımından robotiğe, yazılım mühendisliğinden oyun geliştirmeye kadar alanlar hedefleniyor.",
+  "region": "Dünya",
+  "topic": "Teknoloji",
+  "source": "Kıbrıs Postası",
+  "source_url": "https://www.kibrispostasi.com/c39-BILIM_TEKNOLOJI/n623267-openai-gelismis-yapay-zeka-yeteneklerini-secili-sirketlere-sunmak-icin-voyager-programini-baslatti"
  }
 ]
