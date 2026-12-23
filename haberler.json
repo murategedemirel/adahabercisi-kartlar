@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-06-kibris-hava-soguyor",
-  "published_at": "2026-12-06T09:05:00Z",
-  "title": "Ada'da hava soğuyor, Trodos'a kar",
-  "summary": "Alçak basınç nedeniyle ada genelinde bugün bulutlu ve yağışlı hava bekleniyor. Üç gün boyunca sıcaklıklar belirgin şekilde düşecek; yer yer sağanak ve dolu görülebilir.",
-  "region": "KKTC",
-  "topic": "Hava",
-  "source": "Bugün Kıbrıs, Yenidüzen",
-  "source_url": "https://bugunkibris.com/kibrista-hava-soguyor-trodosta-yogun-kar-bekleniyor/"
- },
- {
   "id": "2026-12-06-istanbul-kar",
   "published_at": "2026-12-06T09:30:00Z",
   "title": "İstanbul'un yüksek kesimleri beyaza büründü",
@@ -3248,5 +3238,15 @@
   "topic": "Ekonomi",
   "source": "Kıbrıs Postası, Alithia",
   "source_url": "https://www.kibrispostasi.com/c58-GUNEY_KIBRIS/n623418-guney-kibrista-her-10-kisiden-8i-hayat-pahaliligindan-endiseli"
+ },
+ {
+  "id": "2026-12-23-dau-yeni-yil-senligi",
+  "published_at": "2026-12-23T19:41:00Z",
+  "title": "DAÜ kampüsünde yarın 12 saatlik Yeni Yıl Şenliği",
+  "summary": "Doğu Akdeniz Üniversitesi, 24 Aralık’ta 12.00’den gece yarısına kadar Eski İletişim Fakültesi Park Alanı’nda şenlik düzenliyor. Programda stantlar, atölye, dans gösterileri ve canlı müzik var; halk da davetli.",
+  "region": "KKTC",
+  "topic": "Kültür",
+  "source": "Kıbrıs Postası",
+  "source_url": "https://www.kibrispostasi.com/c91-EGITIM/n623411-daude-yeni-yil-senligi-24-aralikta-duzenlenecek"
  }
 ]
