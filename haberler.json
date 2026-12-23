@@ -3204,5 +3204,19 @@
   "topic": "Hava",
   "source": "Kıbrıs Postası",
   "source_url": "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n623371-hava-parcali-bulutlu-olacak-sicaklik-22-dereceye-kadar-cikacak"
+ },
+ {
+  "id": "2026-12-23-avustralya-siber-saldiri",
+  "published_at": "2026-12-23T13:41:00Z",
+  "title": "Avustralya’da bu ay 90’dan fazla kurum siber saldırıdan etkilendi",
+  "summary": "Siber güvenlik şirketi IronSights’ın listesine göre aralıkta 90’ı aşkın Avustralya kurumu hedef alındı. Sinyal İstihbaratı Direktörlüğü salı günü hükümet liderlerini bilgilendirdi.",
+  "region": "Dünya",
+  "topic": "Teknoloji",
+  "source": "TRT Haber, France24",
+  "source_url": "https://www.trthaber.com/haber/dunya/avustralyadan-siber-saldiri-uyarisi-taktikler-artik-daha-karmasik-967575.html",
+  "quote": "Bu tür olaylar yeni değil ancak hız, karmaşıklık ve süreklilik bakımından artıyor.",
+  "quote_by": "Anthony Albanese",
+  "quote_role": "Avustralya Başbakanı",
+  "quote_where": "France24'e göre (çeviri)"
  }
 ]
