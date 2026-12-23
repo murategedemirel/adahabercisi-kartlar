@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-06-istanbul-kar",
-  "published_at": "2026-12-06T09:30:00Z",
-  "title": "İstanbul'un yüksek kesimleri beyaza büründü",
-  "summary": "Sarıyer, Arnavutköy ve Beykoz'da karla karışık yağmur ve dolu yolları ve arabaları kapladı. Meteorolojiye göre pazartesi kar kent geneline yayılacak.",
-  "region": "Türkiye",
-  "topic": "Hava",
-  "source": "TRT Haber, AA",
-  "source_url": "https://www.trthaber.com/haber/turkiye/istanbulda-karla-karisik-yagmur-etkili-oldu-965578.html"
- },
- {
   "id": "2026-12-06-komsulara-ihracat",
   "published_at": "2026-12-06T11:00:00Z",
   "title": "Komşulara satış 11 ayda 26 milyar doları geçti",
@@ -3248,5 +3238,15 @@
   "topic": "Kültür",
   "source": "Kıbrıs Postası",
   "source_url": "https://www.kibrispostasi.com/c91-EGITIM/n623411-daude-yeni-yil-senligi-24-aralikta-duzenlenecek"
+ },
+ {
+  "id": "2026-12-23-girit-gocmen-kapasite",
+  "published_at": "2026-12-23T20:41:00Z",
+  "title": "Girit’te göçmen sayısı 2.700’ü aştı, kapasite 1.500 kişilik",
+  "summary": "Kathimerini’nin haberine göre Girit’e 19-22 Aralık arasında 1.754 düzensiz göçmen ulaştı. Adada yaklaşık 1.500 kişilik barınma yeri bulunurken göçmen sayısı 2.700’ü geçti.",
+  "region": "Dünya",
+  "topic": "Gündem",
+  "source": "Kıbrıs Postası, Kathimerini",
+  "source_url": "https://www.kibrispostasi.com/c37-DUNYA/n623422-girit-adasinda-duzensiz-gocmen-sayisi-barinma-kapasitesini-asti"
  }
 ]
