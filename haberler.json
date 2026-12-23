@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-06-kktc-sandik-basinda",
-  "published_at": "2026-12-06T08:42:00Z",
-  "title": "KKTC bugün sandıkta: oy verme 18.00'e kadar",
-  "summary": "227 bin 642 seçmen, 998 sandıkta ilk kez milletvekili ve yerel yöneticileri aynı gün seçiyor. Meclis'teki dağılımın saat 23.00'e kadar açıklanması hedefleniyor.",
-  "region": "KKTC",
-  "topic": "Gündem",
-  "source": "KKTC Yüksek Seçim Kurulu, AA",
-  "source_url": "https://www.yenisafak.com/dunya/kktcde-6-aralik-secimi-227-bin-secmen-oy-kullanacak-4879456"
- },
- {
   "id": "2026-12-06-kibris-hava-soguyor",
   "published_at": "2026-12-06T09:05:00Z",
   "title": "Ada'da hava soğuyor, Trodos'a kar",
@@ -3248,5 +3238,15 @@
   "topic": "Bilim",
   "source": "Kıbrıs Postası",
   "source_url": "https://www.kibrispostasi.com/c42-INGILTERE/n623416-ingilterede-12-yasindaki-cocuk-sahilde-700-bin-yillik-mamut-disi-buldu"
+ },
+ {
+  "id": "2026-12-23-gk-hayat-pahaliligi-anket",
+  "published_at": "2026-12-23T18:41:00Z",
+  "title": "Güney Kıbrıs, hayat pahalılığı kaygısında AB’de ilk sırada",
+  "summary": "Avrupa Yatırım Bankası’nın 2026-2027 İklim Anketi’nde katılımcıların yüzde 80’i artan yaşam maliyetini ülkenin en önemli üç sorunu arasında saydı; AB ortalaması yüzde 49. Eurostat’a göre özel araç yakıt fiyatları kasımda yıllık yüzde 26,1 arttı.",
+  "region": "Güney Kıbrıs",
+  "topic": "Ekonomi",
+  "source": "Kıbrıs Postası, Alithia",
+  "source_url": "https://www.kibrispostasi.com/c58-GUNEY_KIBRIS/n623418-guney-kibrista-her-10-kisiden-8i-hayat-pahaliligindan-endiseli"
  }
 ]
