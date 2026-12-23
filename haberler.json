@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-06-trabzonspor",
-  "published_at": "2026-12-06T08:39:00Z",
-  "title": "Trabzonspor evinde 7'de 7 peşinde",
-  "summary": "Papara Park'taki 6 maçın hepsini kazanan bordo-mavililer, ligde evinde puan kaybetmeyen tek takım. Bugünkü rakip Arca Çorum FK; Trabzonspor evinde 521 dakikadır gol yemiyor.",
-  "region": "Türkiye",
-  "topic": "Spor",
-  "source": "AA",
-  "source_url": "https://www.trtspor.com.tr/haber/futbol/firtina-super-ligde-sahasinda-puan-vermeyen-tek-takim-34371265"
- },
- {
   "id": "2026-12-06-kktc-sandik-basinda",
   "published_at": "2026-12-06T08:42:00Z",
   "title": "KKTC bugün sandıkta: oy verme 18.00'e kadar",
@@ -3248,5 +3238,15 @@
   "topic": "Spor",
   "source": "Kıbrıs Postası",
   "source_url": "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n623403-ataturk-yol-kosulari-iskele-guzelyurt-ve-lefkede-duzenleniyor"
+ },
+ {
+  "id": "2026-12-23-mamut-disi-suffolk",
+  "published_at": "2026-12-23T17:41:00Z",
+  "title": "İngiltere’de 12 yaşındaki bir çocuk sahilde mamut dişi fosili buldu",
+  "summary": "Jess’in şubatta Suffolk’taki Covehithe sahilinde fark ettiği 10-12 santimetrelik çizgili taşın yaklaşık 700 bin yıllık bir mamut dişi olduğu anlaşıldı. East Anglia Üniversitesi’nden uzmanlara göre diş, boyu 4 metreyi bulan bir bozkır mamutuna ait.",
+  "region": "Dünya",
+  "topic": "Bilim",
+  "source": "Kıbrıs Postası",
+  "source_url": "https://www.kibrispostasi.com/c42-INGILTERE/n623416-ingilterede-12-yasindaki-cocuk-sahilde-700-bin-yillik-mamut-disi-buldu"
  }
 ]
