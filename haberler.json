@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-06-komsulara-ihracat",
-  "published_at": "2026-12-06T11:00:00Z",
-  "title": "Komşulara satış 11 ayda 26 milyar doları geçti",
-  "summary": "Türkiye'nin 7 komşu ülkeye ihracatı ocak-kasım döneminde yüzde 3 arttı. İlk sırada yaklaşık 8,3 milyar dolarla Irak var; onu Bulgaristan ve Yunanistan izliyor.",
-  "region": "Türkiye",
-  "topic": "Ekonomi",
-  "source": "AA (Ticaret Bakanlığı verileri)",
-  "source_url": "https://www.aa.com.tr/tr/ekonomi/turkiye-komsularina-11-ayda-26-milyar-dolarlik-ihracat-yapti/4147473"
- },
- {
   "id": "2026-12-06-meta-dolandirici-reklam",
   "published_at": "2026-12-06T12:30:00Z",
   "title": "AB'ye göre Meta, dolandırıcı reklamlara karşı yeterli önlem almadı",
@@ -3248,5 +3238,15 @@
   "topic": "Gündem",
   "source": "Kıbrıs Postası, Kathimerini",
   "source_url": "https://www.kibrispostasi.com/c37-DUNYA/n623422-girit-adasinda-duzensiz-gocmen-sayisi-barinma-kapasitesini-asti"
+ },
+ {
+  "id": "2026-12-24-abd-cin-busan-uzatma",
+  "published_at": "2026-12-24T04:41:00Z",
+  "title": "ABD ile Çin, Busan ticaret mutabakatını 10 Temmuz 2027’ye uzattı",
+  "summary": "ABD Hazine Bakanı Scott Bessent ile Ticaret Temsilcisi Jamieson Greer’in ortak açıklamasına göre mutabakat 6 ay daha yürürlükte kalacak. İki ülke, Ekim 2025’te Güney Kore’nin Busan kentinde geçici bir gümrük ateşkesine varmıştı.",
+  "region": "Dünya",
+  "topic": "Ekonomi",
+  "source": "TRT Haber, AA",
+  "source_url": "https://www.trthaber.com/haber/dunya/abd-ve-cin-busan-mutabakatini-uzatma-konusunda-anlasti-967692.html"
  }
 ]
