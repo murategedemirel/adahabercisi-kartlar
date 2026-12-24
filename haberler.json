@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-07-yerli-cip-uretimi",
-  "published_at": "2026-12-07T08:50:00Z",
-  "title": "Kimlik ve pasaport çipleri yerli üretilecek",
-  "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, savunmadan beyaz eşyaya pek çok alanda çiplerin Türkiye’de üretileceğini açıkladı. 200 mm wafer ve 110 nm teknolojisine dayanan yeni üretim altyapısının 2027’de tamamlanması hedefleniyor.",
-  "region": "Türkiye",
-  "topic": "Teknoloji",
-  "source": "AA, TRT Haber",
-  "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/turkiye-yerli-cip-uretimini-artiracak-adimlari-art-arda-atiyor/4150087",
-  "quote": "Yerli ve özgün çip tasarımlarının sayısını artırıyoruz.",
-  "quote_by": "Mehmet Fatih Kacır",
-  "quote_role": "Sanayi ve Teknoloji Bakanı",
-  "quote_where": "sosyal medya paylaşımı"
- },
- {
   "id": "2026-12-07-hava-anlasmalari-175-ulke",
   "published_at": "2026-12-07T09:50:00Z",
   "title": "Türkiye’nin hava anlaşması yaptığı ülke sayısı 175’e çıktı",
@@ -3240,5 +3226,15 @@
   "topic": "Ekonomi",
   "source": "AA",
   "source_url": "https://www.aa.com.tr/tr/ekonomi/bddk-kredi-kartlarinin-kullanilmayan-limitlerinin-azaltilmasina-iliskin-hukumleri-yururlukten-kaldirdi/4170374"
+ },
+ {
+  "id": "2026-12-24-sera-firtina-tazminati",
+  "published_at": "2026-12-24T20:41:00Z",
+  "title": "Ağustostaki fırtınada zarar gören seralara tazminat ödendi",
+  "summary": "Genel Tarım Sigortası Fonu, ağustos ayındaki fırtınadan etkilenen beş sera için toplam 2.466.430 TL ödedi. Banka hesabı bildirmeyen üreticiler çeklerini kimlik kartıyla Fondan alabilecek.",
+  "region": "KKTC",
+  "topic": "Tarım",
+  "source": "Kıbrıs Postası",
+  "source_url": "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n623554-sera-ureticilerinin-firtina-zararlari-odendi"
  }
 ]
