@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-07-30-ilde-kar-tatili",
-  "published_at": "2026-12-07T04:42:00Z",
-  "title": "Kar ve soğuk nedeniyle 30 ilde okullara ara verildi",
-  "summary": "İçişleri Bakanı Mustafa Çiftçi’nin açıklamasına göre bugün 11 ilin tamamında, 19 ilin ise bazı ilçelerinde ders yapılmayacak. Tam tatil olan iller arasında Erzurum, Kocaeli, Sivas ve Malatya da var.",
-  "region": "Türkiye",
-  "topic": "Hava",
-  "source": "DHA, İLKHA",
-  "source_url": "https://www.habererk.com/haber/11-ilde-ve-19-ilcede-egitime-ara-verildi_365352/",
-  "quote": "Yurdumuzda etkili olan olumsuz hava koşulları, bazı illerimizde eğitim ve öğretimi etkilemiştir.",
-  "quote_by": "Mustafa Çiftçi",
-  "quote_role": "İçişleri Bakanı",
-  "quote_where": "X paylaşımı"
- },
- {
   "id": "2026-12-07-miretti-hat-trick-besiktas",
   "published_at": "2026-12-07T05:50:00Z",
   "title": "Miretti’den hat-trick: Beşiktaş, Samsunspor’u 6-2 yendi",
@@ -3244,5 +3230,15 @@
   "topic": "Spor",
   "source": "Kıbrıs Gerçek",
   "source_url": "https://www.kibrisgercek.com/ataturk-kosularinin-iskele-etabi-yapildi"
+ },
+ {
+  "id": "2026-12-24-yuksek-mahkeme-metehan",
+  "published_at": "2026-12-24T16:41:00Z",
+  "title": "Yüksek Mahkeme pazartesi Metehan’daki yeni binasına geçiyor",
+  "summary": "Yüksek Mahkeme, 28 Aralık pazartesiden itibaren Lefkoşa Metehan’daki yeni binasında hizmet verecek. Dava dosyalama, duruşmalar ve diğer tüm başvurular artık Osman Örek Caddesi’ndeki yeni adreste yapılacak.",
+  "region": "KKTC",
+  "topic": "Gündem",
+  "source": "Kıbrıs Postası, Gündem Kıbrıs",
+  "source_url": "https://www.gundemkibris.com/yuksek-mahkeme-pazartesiden-itibaren-metehandaki-yeni-binasinda-hizmet-verecek"
  }
 ]
