@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-06-guney-hellim-sap",
-  "published_at": "2026-12-06T11:50:00Z",
-  "title": "Güney’de şap salgını hellim ihracatını riske atıyor",
-  "summary": "Hastalık nedeniyle koyun ve keçi sütü azaldı; hellimin tescilli statüsü için Temmuz 2029’a kadar bu sütün payı yüzde 51 olmalı. Politis’e göre bu koşulla 40 ülkeye satılan ve yılda 350 milyon avro getiren ihracat yüzde 50–60 düşebilir.",
-  "region": "Güney Kıbrıs",
-  "topic": "Ekonomi",
-  "source": "Kıbrıs Postası (Politis)",
-  "source_url": "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n622097-sap-hastaligi-guneyde-hellim-ihracatini-tehdit-ediyor"
- },
- {
   "id": "2026-12-06-emre-sakci-dunya-sampiyonu",
   "published_at": "2026-12-06T15:49:00Z",
   "title": "Emre Sakçı Pekin’de dünya şampiyonu oldu",
@@ -3240,5 +3230,15 @@
   "topic": "Eğitim",
   "source": "Havadis",
   "source_url": "https://www.havadiskibris.com/kstu-tazelenme-universitesinde-dersler-basladi/"
+ },
+ {
+  "id": "2026-12-24-ispanya-eurovision-2027",
+  "published_at": "2026-12-24T09:41:00Z",
+  "title": "İspanya, İsrail’in katılımı yüzünden Eurovision 2027’de de yok",
+  "summary": "Kamu yayıncısı RTVE, ülkenin 15 Mayıs 2027’de Bulgaristan’ın Burgas kentindeki yarışmaya katılmayacağını açıkladı. Hollanda ve İrlanda’dan sonra 2027’yi boykot eden üçüncü ülke İspanya oldu.",
+  "region": "Dünya",
+  "topic": "Kültür",
+  "source": "DW, AFP, Reuters",
+  "source_url": "https://www.sondakika.com/guncel/haber-ispanya-israil-in-katilimi-nedeniyle-2027-20555914/"
  }
 ]
