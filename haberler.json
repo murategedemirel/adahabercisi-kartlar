@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-06-ben-tarama-uygulamalari",
-  "published_at": "2026-12-06T14:00:00Z",
-  "title": "Yapay zekâlı \"ben tarama\" uygulamaları testi geçemedi",
-  "summary": "ABD'de denenen 10 uygulamanın hiçbiri hem tehlikeli lekeyi yakalamayı hem de zararsızı ayırt etmeyi birlikte başaramadı. Şüpheli bir ben için dermatoloğa gidin.",
-  "region": "Dünya",
-  "topic": "Sağlık",
-  "source": "Annals of Internal Medicine",
-  "source_url": "https://www.euronews.com/2026/12/01/ai-powered-apps-often-fail-to-detect-skin-cancer-study-finds",
-  "quote": "Biyopsi yapabilen ya da melanomu alabilen robotlarımız yok. Bu süreçte hâlâ bir insana ihtiyacınız var.",
-  "quote_by": "Dr. Murad Alam",
-  "quote_role": "Northwestern Üniversitesi",
-  "quote_where": "Üniversite açıklaması (çeviri)"
- },
- {
   "id": "2026-12-06-slopaganda",
   "published_at": "2026-12-06T15:30:00Z",
   "title": "Oxford 2026'nın kelimesini seçti: \"slopaganda\"",
@@ -3248,5 +3234,15 @@
   "quote_by": "Sam Altman",
   "quote_role": "OpenAI CEO’su",
   "quote_where": "X paylaşımı (çeviri)"
+ },
+ {
+  "id": "2026-12-24-turkiye-hafta-sonu-yagis",
+  "published_at": "2026-12-24T06:41:00Z",
+  "title": "Türkiye’de hafta sonu yağmurlu geçecek",
+  "summary": "Meteoroloji’ye göre bugün açık olan hava, cuma günü batıdan başlayarak yağışa dönüyor. Yağışlar pazartesiye kadar sürecek; Doğu Anadolu’nun doğusunda kar bekleniyor.",
+  "region": "Türkiye",
+  "topic": "Hava",
+  "source": "TRT Haber",
+  "source_url": "https://www.trthaber.com/haber/turkiye/hafta-sonu-yagisli-gececek-iste-bolge-bolge-hava-durumu-967707.html"
  }
 ]
