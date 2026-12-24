@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-07-miretti-hat-trick-besiktas",
-  "published_at": "2026-12-07T05:50:00Z",
-  "title": "Miretti’den hat-trick: Beşiktaş, Samsunspor’u 6-2 yendi",
-  "summary": "Süper Lig’in 14. haftasında Tüpraş Stadı’ndaki maçta İtalyan oyuncu 70, 83 ve 88. dakikalarda gol attı. İlk yarının sonunda 10 kişi kalan Samsunspor karşısında siyah-beyazlıların diğer gollerini Vlahovic ve iki kez Oh kaydetti.",
-  "region": "Türkiye",
-  "topic": "Spor",
-  "source": "AA",
-  "source_url": "https://www.aa.com.tr/tr/spor/besiktas-3-puana-fabio-mirettiyle-ulasti/4149603"
- },
- {
   "id": "2026-12-07-bm-2027-insani-yardim-cagrisi",
   "published_at": "2026-12-07T06:47:00Z",
   "title": "BM, 2027 için 37 milyar dolarlık insani yardım çağrısı yaptı",
@@ -3240,5 +3230,19 @@
   "topic": "Gündem",
   "source": "Kıbrıs Postası, Gündem Kıbrıs",
   "source_url": "https://www.gundemkibris.com/yuksek-mahkeme-pazartesiden-itibaren-metehandaki-yeni-binasinda-hizmet-verecek"
+ },
+ {
+  "id": "2026-12-24-saglik-vadisi-kizilcahamam",
+  "published_at": "2026-12-24T17:41:00Z",
+  "title": "Kızılcahamam’da 65 milyon metrekare Sağlık Vadisi’ne ayrıldı",
+  "summary": "Sağlık Bakanı Kemal Memişoğlu, alanın “Türkiye Sağlık Vadisi Endüstri Bölgesi” ilan edilip sağlık araştırmacılarına tahsis edildiğini duyurdu. Bakanlık, sağlıkta 10 yılda yaklaşık 50 milyar dolarlık ihracat hedefliyor.",
+  "region": "Türkiye",
+  "topic": "Sağlık",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/gundem/bakan-memisoglu-kizilcahamamda-65-milyon-metrekarelik-alan-turkiye-saglik-vadisi-endustri-bolgesi-ilan-edildi/4170162",
+  "quote": "10 sene içinde Türkiye'de yaklaşık elli milyar dolarlık bir ihracat hedefi sağlıkta koyduk.",
+  "quote_by": "Kemal Memişoğlu",
+  "quote_role": "Sağlık Bakanı",
+  "quote_where": "Gülhane’deki akademik yıl açılış töreni"
  }
 ]
