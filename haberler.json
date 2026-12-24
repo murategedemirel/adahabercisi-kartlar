@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-06-slopaganda",
-  "published_at": "2026-12-06T15:30:00Z",
-  "title": "Oxford 2026'nın kelimesini seçti: \"slopaganda\"",
-  "summary": "Kelime, yapay zekâyla üretilip sosyal medyada hızla yayılan düşük kaliteli propagandayı anlatıyor. Oxford'a göre kullanımı bir yılda yüzde 1.300 arttı.",
-  "region": "Dünya",
-  "topic": "Teknoloji",
-  "source": "Oxford University Press",
-  "source_url": "https://www.theregister.com/a/5313688"
- },
- {
   "id": "2026-12-06-sifreleme-acigi",
   "published_at": "2026-12-06T17:30:00Z",
   "title": "Yapay zekâ testleri, interneti koruyan bazı şifrelerde açık buldu",
@@ -3244,5 +3234,15 @@
   "topic": "Hava",
   "source": "TRT Haber",
   "source_url": "https://www.trthaber.com/haber/turkiye/hafta-sonu-yagisli-gececek-iste-bolge-bolge-hava-durumu-967707.html"
+ },
+ {
+  "id": "2026-12-24-maddi-mallara-yatirim-2025",
+  "published_at": "2026-12-24T07:41:00Z",
+  "title": "Türkiye’de 2025’te maddi mallara 7,7 trilyon liralık yatırım yapıldı",
+  "summary": "TÜİK verilerine göre 7 trilyon 745 milyar liralık yatırımın 2 trilyon 190 milyar lirası imalattan geldi. Makine ve teçhizatın toplamdaki payı 2024’teki yüzde 50’den yüzde 45,4’e indi.",
+  "region": "Türkiye",
+  "topic": "Ekonomi",
+  "source": "AA (TÜİK verileri)",
+  "source_url": "https://www.aa.com.tr/tr/ekonomi/turkiyede-2025te-maddi-mallara-7-7-trilyon-liralik-yatirim-gerceklestirildi/4169432"
  }
 ]
