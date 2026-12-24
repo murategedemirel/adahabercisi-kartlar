@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-07-kktc-saganak-firtina",
-  "published_at": "2026-12-07T07:50:00Z",
-  "title": "KKTC’de sağanak ve fırtına uyarısı",
-  "summary": "Alçak basınç nedeniyle ada genelinde yer yer sağanak bekleniyor; en yüksek sıcaklıklar mevsim normalinin 2-3 derece altında, Lefkoşa’da 14 derece olacak. Meteoroloji Dairesi’ne göre Taurus deniz bölgesinde rüzgâr bu gece 21.00’den salı 11.00’e kadar fırtına şiddetine ulaşacak.",
-  "region": "KKTC",
-  "topic": "Hava",
-  "source": "Yenidüzen, Haber Kıbrıs",
-  "source_url": "https://www.yeniduzen.com/meteorolojiden-firtina-uyarisi-202462h.htm"
- },
- {
   "id": "2026-12-07-yerli-cip-uretimi",
   "published_at": "2026-12-07T08:50:00Z",
   "title": "Kimlik ve pasaport çipleri yerli üretilecek",
@@ -3240,5 +3230,15 @@
   "topic": "Hava",
   "source": "Kıbrıs Haberci",
   "source_url": "https://www.kibrishaberci.com/meteoroloji-duyurdu-kktcde-yarindan-itibaren-yagis-bekleniyor/"
+ },
+ {
+  "id": "2026-12-24-bddk-kart-limitleri",
+  "published_at": "2026-12-24T19:41:00Z",
+  "title": "BDDK, kullanılmayan kart limitlerini düşürme kuralını kaldırdı",
+  "summary": "Bankalara, kart limitlerini belgelenebilir gelirle uyumlu hale getirecek altyapıyı kurmaları için 1 Temmuz 2027’ye kadar süre tanındı. 400 bin liraya kadar limitlerde yeni kart ve limit artışı talepleri mevcut uygulamayla sürecek.",
+  "region": "Türkiye",
+  "topic": "Ekonomi",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/ekonomi/bddk-kredi-kartlarinin-kullanilmayan-limitlerinin-azaltilmasina-iliskin-hukumleri-yururlukten-kaldirdi/4170374"
  }
 ]
