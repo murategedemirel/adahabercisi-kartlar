@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-06-bruksel-fare-mucadelesi",
-  "published_at": "2026-12-06T18:45:00Z",
-  "title": "Brüksel, farelere karşı akıllı tuzak ve gelinciklerle savaşıyor",
-  "summary": "Grand-Place çevresinde artan fareler için belediye yaya bölgesine 15 dijital tuzak kurdu, gelincik ve köpeklerle pilot uygulama başlattı. Mücadele bütçesi 35 bin avrodan 100 bin avroya çıkarıldı.",
-  "region": "Dünya",
-  "topic": "Gündem",
-  "source": "TRT Haber, AA",
-  "source_url": "https://www.trthaber.com/haber/dunya/bruksel-fare-sorunuyla-mucadele-ediyor-965623.html"
- },
- {
   "id": "2026-12-06-avrupa-gaz-depolari-rekor",
   "published_at": "2026-12-06T20:00:00Z",
   "title": "Avrupa’da depolardan gaz çekişi rekor kırdı",
@@ -3240,5 +3230,19 @@
   "quote_by": "Hanna Hananiya",
   "quote_role": "Beytüllahim Belediye Başkanı",
   "quote_where": "Beytüllahim"
+ },
+ {
+  "id": "2026-12-24-kalkinma-yolu-finansman",
+  "published_at": "2026-12-24T13:41:00Z",
+  "title": "Türkiye ile Irak, Kalkınma Yolu’nun finansman modelinde anlaştı",
+  "summary": "Bakan Abdulkadir Uraloğlu ile Iraklı mevkidaşı Veheb Selman Muhammed, Ankara’da mutabakat zaptını imzaladı. Irak’ın projeye ayıracağı ham petrolün satış geliri Türkiye’deki bir proje hesabına aktarılacak; metin iki ülke meclislerinin onayına sunulacak.",
+  "region": "Türkiye",
+  "topic": "Ekonomi",
+  "source": "AA, DHA",
+  "source_url": "https://www.aa.com.tr/tr/ekonomi/kalkinma-yolu-projesinin-insaat-ve-finansman-detaylarini-iceren-mutabakat-zapti-imzalandi/4169401",
+  "quote": "Böylece Türkiye, Kalkınma Yolu'nun finansal işleyişinde merkezi bir rol üstlenecek.",
+  "quote_by": "Abdulkadir Uraloğlu",
+  "quote_role": "Ulaştırma ve Altyapı Bakanı",
+  "quote_where": "Ankara"
  }
 ]
