@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-06-avrupa-gaz-depolari-rekor",
-  "published_at": "2026-12-06T20:00:00Z",
-  "title": "Avrupa’da depolardan gaz çekişi rekor kırdı",
-  "summary": "Gazprom’un GIE verilerine dayanan açıklamasına göre 4 Aralık’ta Avrupa’da depolardan çekilen günlük gaz, o tarih için rekor düzeye çıktı. Almanya’da depo doluluğu yüzde 48,4’e indi; ülke yazın depoladığı gazın yaklaşık üçte birini kullandı.",
-  "region": "Dünya",
-  "topic": "Ekonomi",
-  "source": "AA",
-  "source_url": "https://www.aa.com.tr/tr/ekonomi/gazprom-avrupada-dogal-gaz-depolarindan-cekilen-gaz-miktari-rekor-kirdi/4149565"
- },
- {
   "id": "2026-12-06-tbmm-butce-maratonu",
   "published_at": "2026-12-06T20:49:00Z",
   "title": "TBMM’de 2027 bütçesi için 14 günlük maraton başlıyor",
@@ -3244,5 +3234,15 @@
   "quote_by": "Abdulkadir Uraloğlu",
   "quote_role": "Ulaştırma ve Altyapı Bakanı",
   "quote_where": "Ankara"
+ },
+ {
+  "id": "2026-12-24-arucad-ogrenci-sanat-fuari",
+  "published_at": "2026-12-24T14:41:00Z",
+  "title": "ARUCAD öğrencilerinin yaklaşık 70 eseri Rüstem Kitabevi’nde",
+  "summary": "Arkın Yaratıcı Sanatlar ve Tasarım Üniversitesi’nden 25 öğrencinin baskı, resim, fotoğraf, seramik, cam ve kartpostal çalışmaları, bugün 18.00’de açılacak fuarda satışa çıkıyor. Lefkoşa’daki “Crossover” fuarı bir hafta gezilebilecek.",
+  "region": "KKTC",
+  "topic": "Kültür",
+  "source": "Haber Kıbrıs",
+  "source_url": "https://haberkibris.com/crossover-ogrenci-sanat-fuari-rustem-kitabevinde-aciliyor-1049-2026-12-24.html"
  }
 ]
