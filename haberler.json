@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-06-tbmm-butce-maratonu",
-  "published_at": "2026-12-06T20:49:00Z",
-  "title": "TBMM’de 2027 bütçesi için 14 günlük maraton başlıyor",
-  "summary": "Genel Kurul, 2027 merkezi yönetim bütçe teklifini 7 Aralık Pazartesi saat 11.00’de görüşmeye başlayacak. Hafta sonları da süren görüşmeler 20 Aralık’taki son oylamayla tamamlanacak.",
-  "region": "Türkiye",
-  "topic": "Gündem",
-  "source": "AA, TRT Haber",
-  "source_url": "https://www.trthaber.com/haber/gundem/mecliste-kesintisiz-14-gunluk-butce-maratonu-yarin-basliyor-965590.html"
- },
- {
   "id": "2026-12-07-30-ilde-kar-tatili",
   "published_at": "2026-12-07T04:42:00Z",
   "title": "Kar ve soğuk nedeniyle 30 ilde okullara ara verildi",
@@ -3244,5 +3234,15 @@
   "topic": "Kültür",
   "source": "Haber Kıbrıs",
   "source_url": "https://haberkibris.com/crossover-ogrenci-sanat-fuari-rustem-kitabevinde-aciliyor-1049-2026-12-24.html"
+ },
+ {
+  "id": "2026-12-24-iskele-ataturk-kosulari",
+  "published_at": "2026-12-24T15:41:00Z",
+  "title": "İskele’de okullar Atatürk Koşuları’nda yarıştı",
+  "summary": "İskele Belediyesi’nin düzenlediği geleneksel Atatürk Koşuları’nın İskele etabına İskele ve Karpaz’dan çok sayıda okul katıldı. Farklı noktalardan başlayan yarışlar Ecevit Meydanı’nda bitti; dereceye girenlere madalya verildi.",
+  "region": "KKTC",
+  "topic": "Spor",
+  "source": "Kıbrıs Gerçek",
+  "source_url": "https://www.kibrisgercek.com/ataturk-kosularinin-iskele-etabi-yapildi"
  }
 ]
