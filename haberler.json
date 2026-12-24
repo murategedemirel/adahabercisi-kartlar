@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-06-meta-dolandirici-reklam",
-  "published_at": "2026-12-06T12:30:00Z",
-  "title": "AB'ye göre Meta, dolandırıcı reklamlara karşı yeterli önlem almadı",
-  "summary": "Avrupa Komisyonu'nun ön bulgularına göre milyonlarca sahte reklam Instagram ve Facebook kullanıcılarına ulaştı. Meta suçlamaları reddediyor; ceza küresel cironun yüzde 6'sına kadar çıkabilir.",
-  "region": "Dünya",
-  "topic": "Teknoloji",
-  "source": "Avrupa Komisyonu, Reuters",
-  "source_url": "https://www.brusselstimes.com/2435130/eu-accuses-meta-of-failing-to-curb-scam-ads-under-digital-rules",
-  "quote": "Kullanıcılar Facebook ve Instagram'da dolandırılma korkusu olmadan etkileşimde bulunabilmeli.",
-  "quote_by": "Henna Virkkunen",
-  "quote_role": "AB Komisyonu Başkan Yardımcısı",
-  "quote_where": "Yazılı açıklama (çeviri)"
- },
- {
   "id": "2026-12-06-ben-tarama-uygulamalari",
   "published_at": "2026-12-06T14:00:00Z",
   "title": "Yapay zekâlı \"ben tarama\" uygulamaları testi geçemedi",
@@ -3248,5 +3234,19 @@
   "topic": "Ekonomi",
   "source": "TRT Haber, AA",
   "source_url": "https://www.trthaber.com/haber/dunya/abd-ve-cin-busan-mutabakatini-uzatma-konusunda-anlasti-967692.html"
+ },
+ {
+  "id": "2026-12-24-altman-federal-kurum",
+  "published_at": "2026-12-24T05:41:00Z",
+  "title": "Altman, ABD’de yapay zekâ için federal kurum kurulmasını istedi",
+  "summary": "OpenAI CEO’su Sam Altman’a göre yeni kurum, en gelişmiş modelleri geliştiren az sayıda şirkete ve felaket riski taşıyan sistemlere odaklanmalı. Altman, eyalet eyalet kurallar yerine ulusal düzenlemeyi savundu.",
+  "region": "Dünya",
+  "topic": "Teknoloji",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/openai-ceosu-altman-yapay-zeka-icin-federal-kurum-kurulmasini-onerdi/4169293",
+  "quote": "Yapay zeka açısından acil bir dönemdeyiz.",
+  "quote_by": "Sam Altman",
+  "quote_role": "OpenAI CEO’su",
+  "quote_where": "X paylaşımı (çeviri)"
  }
 ]
