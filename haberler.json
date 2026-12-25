@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-07-openai-dots-avrupa",
-  "published_at": "2026-12-07T10:50:00Z",
-  "title": "OpenAI’ın kişisel yapay zekâ ajanı Dots Avrupa’ya açıldı",
-  "summary": "Eylülde ABD’de kullanıma sunulan ajan, artık Birleşik Krallık ve Avrupa’daki yetişkin Plus ve Pro abonelerine de açık. Dots alışveriş yapabiliyor, toplantı planlayabiliyor ve ChatGPT uygulaması kapalıyken bile görev yürütebiliyor.",
-  "region": "Dünya",
-  "topic": "Teknoloji",
-  "source": "TRT Haber",
-  "source_url": "https://www.trthaber.com/haber/dunya/openai-gunluk-hayatinizi-chatgptnin-yonetmesini-istiyor-965657.html"
- },
- {
   "id": "2026-12-07-schengen-yesil-hat",
   "published_at": "2026-12-07T11:46:00Z",
   "title": "Rum yetkili: Schengen üyeliği Yeşil Hat’ı sınıra çevirmeyecek",
@@ -3232,5 +3222,15 @@
   "topic": "Kültür",
   "source": "Yenidüzen",
   "source_url": "https://www.yeniduzen.com/yilin-son-pazartesisi-rustemde-eglenceyle-karsilanacak-203122h.htm"
+ },
+ {
+  "id": "2026-12-25-isvicre-nakit-tavsiyesi",
+  "published_at": "2026-12-25T05:41:00Z",
+  "title": "İsviçre, siber saldırılara karşı evde nakit tutulmasını önerdi",
+  "summary": "Federal Ulusal Ekonomik İkmal Ofisi, finans kurumlarına yönelik saldırıların artmasıyla halka bir haftalık zorunlu harcamalara yetecek kadar nakit bulundurmasını tavsiye etti. Araç depolarının da dolu tutulması isteniyor.",
+  "region": "Dünya",
+  "topic": "Ekonomi",
+  "source": "Kıbrıs Postası (Swissinfo)",
+  "source_url": "https://www.kibrispostasi.com/c37-DUNYA/n623563-isvicreden-siber-saldiri-riskine-karsi-halka-nakit-bulundurma-tavsiyesi"
  }
 ]
