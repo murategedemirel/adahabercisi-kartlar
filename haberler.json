@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-07-ogrenci-affi-son-gun",
-  "published_at": "2026-12-07T17:49:00Z",
-  "title": "Öğrenci affında başvuru için son gün 9 Aralık",
-  "summary": "YÖK’e göre 7592 sayılı kanunla üniversiteden ilişiği kesilenler ve kazandığı programa kayıt yaptıramayanlar yeniden öğrenime dönebilecek. Başvuru yöntemi ve son saat üniversiteden üniversiteye değişebiliyor.",
-  "region": "Türkiye",
-  "topic": "Eğitim",
-  "source": "TRT Haber, AA",
-  "source_url": "https://www.trthaber.com/haber/egitim/ogrenci-affi-basvurularinda-son-gun-9-aralik-965732.html",
-  "quote": "Bu imkandan yararlanmak isteyen herkesi başvurusunu süresi içinde tamamlamaya davet ediyorum",
-  "quote_by": "Erol Özvar",
-  "quote_role": "YÖK Başkanı",
-  "quote_where": "YÖK açıklaması"
- },
- {
   "id": "2026-12-07-dau-eczacilik-kongresi",
   "published_at": "2026-12-07T18:48:00Z",
   "title": "DAÜ’nün eczacılık kongresi 500’ü aşkın katılımcıyla başladı",
@@ -3228,5 +3214,15 @@
   "quote_by": "Inde Navarrette",
   "quote_role": "“Obsession” filminin başrol oyuncusu",
   "quote_where": "AFP’ye konuşurken (çeviri)"
+ },
+ {
+  "id": "2026-12-25-brtk-63-yil",
+  "published_at": "2026-12-25T12:41:00Z",
+  "title": "BRTK 63 yaşında: Kuruluş yılı resepsiyonla kutlandı",
+  "summary": "Bayrak Radyo Televizyon Kurumu’nun 63. yıl dönümü resepsiyonunda 25 yılını dolduran çalışanlara plaket verildi. Yönetim Kurulu Başkanı Özdemir Tokel, yeni bandrol sisteminin kuruma önemli bir gelir kaynağı sağladığını söyledi.",
+  "region": "KKTC",
+  "topic": "Kültür",
+  "source": "Bağımsız, Kıbrıs Objektif, TAK",
+  "source_url": "https://www.bagimsiz.com/brtknin-63uncu-yili-resepsiyonla-kutlandi"
  }
 ]
