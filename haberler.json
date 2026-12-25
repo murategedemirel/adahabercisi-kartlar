@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-07-ingiltere-meta-cocuk-hesaplari",
-  "published_at": "2026-12-07T15:52:00Z",
-  "title": "İngiltere’de Instagram ve Facebook’ta çocuk hesaplarına yeni kalkan",
-  "summary": "Ofcom’a göre Meta, 13-17 yaş arası kullanıcıların hesaplarını başkalarının arkadaş listelerinde gizleyecek, takip ve takipçi listelerini de kapatacak. Çocuk hesapları arkadaş önerilerinde de çıkmayacak; adımlar şubata kadar devreye girecek.",
-  "region": "Dünya",
-  "topic": "Teknoloji",
-  "source": "TRT Haber, AA",
-  "source_url": "https://www.trthaber.com/haber/dunya/ingilterede-cocuklarin-sosyal-medya-hesaplari-diger-kullanicilarin-arkadas-listelerinde-gorunmeyecek-965733.html"
- },
- {
   "id": "2026-12-07-guney-kibris-issizlik",
   "published_at": "2026-12-07T16:53:00Z",
   "title": "Güney Kıbrıs’ta işsizlik yüzde 3,8’e indi",
@@ -3224,5 +3214,15 @@
   "topic": "Teknoloji",
   "source": "TRT Haber, AA",
   "source_url": "https://www.trthaber.com/haber/bilim-teknoloji/bilgeden-yeni-yapay-zeka-modelleri-dogacak-967855.html"
+ },
+ {
+  "id": "2026-12-25-milli-sporcular-madalya-2026",
+  "published_at": "2026-12-25T10:41:00Z",
+  "title": "Milli sporcuların 2026 madalya sayısı 6 bin 801’e ulaştı",
+  "summary": "1 Ocak–22 Aralık arasında kazanılan madalyaların 2 bin 91’i altın, 2 bin 48’i gümüş, 2 bin 662’si bronz. En çok madalya bin 132 ile kick boksta geldi.",
+  "region": "Türkiye",
+  "topic": "Spor",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/spor/milli-sporcular-2026da-2-bin-91i-altin-olmak-uzere-6-bin-801-madalya-kazandi/4170681"
  }
 ]
