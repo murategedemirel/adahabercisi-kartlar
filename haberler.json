@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-07-altin-kure-odyssey-9-adaylik",
-  "published_at": "2026-12-07T20:44:00Z",
-  "title": "Nolan’ın The Odyssey filmi Altın Küre’de 9 adaylıkla zirvede",
-  "summary": "Christopher Nolan’ın filmi, 84. Altın Küre’de en iyi drama filmi ve en iyi yönetmen dahil 9 dalda yarışacak. La Bola Negra ile The Invite 7’şer adaylıkla izliyor; ödüller 10 Ocak’ta Beverly Hills’te verilecek.",
-  "region": "Dünya",
-  "topic": "Kültür",
-  "source": "AA",
-  "source_url": "https://www.aa.com.tr/tr/kultur/the-odyssey-2027-altin-kure-odullerinde-en-fazla-adaylik-kazanan-film-oldu/4151083"
- },
- {
   "id": "2026-12-08-voleybol-kulupler-dunya-sampiyonasi",
   "published_at": "2026-12-08T04:56:00Z",
   "title": "Kulüpler Dünya Şampiyonası’nda iki Türk takımı bugün sahnede",
@@ -3224,5 +3214,15 @@
   "topic": "Çevre",
   "source": "AA",
   "source_url": "https://www.aa.com.tr/tr/gundem/el-nino-hava-olayi-2026da-rekor-sicakliklar-ve-afetlerle-etkisini-gosterdi/4170706"
+ },
+ {
+  "id": "2026-12-25-kktc-yilbasi-hazirliklari",
+  "published_at": "2026-12-25T15:41:00Z",
+  "title": "KKTC yeni yıla hazırlanıyor: Belediyeler programını açıkladı",
+  "summary": "Lefkoşa’da “Şehirde Yeni Yıl” etkinliği Zahra Sosyal Aktivite Alanı’nda, Gazimağusa’daki kutlama ise 31 Aralık akşamı Namık Kemal Meydanı’nda yapılacak. Polis Genel Müdürlüğü yeni yılda 24 saat görevde olacağını belirterek sürücüleri alkollü araç kullanmamaları konusunda uyardı.",
+  "region": "KKTC",
+  "topic": "Gündem",
+  "source": "Haber Kıbrıs",
+  "source_url": "https://haberkibris.com/kktcde-2027ye-6-gun-kala-hazirliklar-suruyor...belediyeler-ve-pgm-onlem-ve-uyarilari-acikladi-1349-2026-12-25.html"
  }
 ]
