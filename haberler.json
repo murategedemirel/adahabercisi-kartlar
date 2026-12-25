@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-07-alexandria-troas-sergi-salonu",
-  "published_at": "2026-12-07T12:48:00Z",
-  "title": "Alexandria Troas’taki salon 1950 yıllık bir sergi alanı olabilir",
-  "summary": "Çanakkale Ezine’deki antik kentte 2009’da bulunan 143 metrekarelik “podyumlu salon”da Julio-Claudius hanedanının heykel ve yazıtlarının sergilendiği düşünülüyor. Ankara Üniversitesinin kazı yaptığı yapının batı duvarında İmparator Claudius’un portre başı bulunmuştu.",
-  "region": "Türkiye",
-  "topic": "Kültür",
-  "source": "AA",
-  "source_url": "https://www.aa.com.tr/tr/kultur/alexandria-troas-antik-kentindeki-podyumlu-salonun-sergi-alani-olabilecegi-dusunuluyor/4150135",
-  "quote": "Burada günümüzden yaklaşık 1950 yıllık bir yapıdan söz ediyoruz.",
-  "quote_by": "Prof. Dr. Erhan Öztepe",
-  "quote_role": "Kazı Başkanı",
-  "quote_where": "AA"
- },
- {
   "id": "2026-12-07-erzurum-notron-monitoru",
   "published_at": "2026-12-07T13:46:00Z",
   "title": "Erzurum’daki Nötron Monitörü uzay havasını gözlüyor",
@@ -3232,5 +3218,15 @@
   "topic": "Bilim",
   "source": "TRT Haber, BBC",
   "source_url": "https://www.trthaber.com/haber/bilim-teknoloji/uluslararasi-uzay-istasyonundaki-uzay-yuruyusu-sorunlu-baglanti-parcasi-nedeniyle-aksadi-967825.html"
+ },
+ {
+  "id": "2026-12-25-asgari-ucret-resmi-gazete",
+  "published_at": "2026-12-25T07:41:00Z",
+  "title": "2027 asgari ücret kararı Resmi Gazete’de: Net 36.521 lira",
+  "summary": "Komisyon kararıyla 1 Ocak 2027’den itibaren günlük brüt asgari ücret 1.432,20 lira olacak. Karar, toplantıya katılmayan işçi temsilcileri dışında oy birliğiyle alındı; 2.270 liralık asgari ücret desteğinin 2027 boyunca sürmesi öngörülüyor.",
+  "region": "Türkiye",
+  "topic": "Ekonomi",
+  "source": "TRT Haber",
+  "source_url": "https://www.trthaber.com/haber/gundem/asgari-ucret-tespit-komisyonu-karari-resmi-gazetede-967818.html"
  }
 ]
