@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-08-konya-kar-okullar-tatil",
-  "published_at": "2026-12-08T07:48:00Z",
-  "title": "Kar yağışı nedeniyle Konya’da 22 ilçede okullar tatil",
-  "summary": "Akşehir, Beyşehir ve Seydişehir’in de aralarında bulunduğu ilçelerde eğitime bir gün ara verildi. Siirt’in Şirvan, Eruh ve Tillo ilçelerinde taşımalı eğitim, Tokat’ın Başçiftlik ilçesinde ise dersler yapılmıyor.",
-  "region": "Türkiye",
-  "topic": "Hava",
-  "source": "AA",
-  "source_url": "https://www.aa.com.tr/tr/gundem/bazi-il-ve-ilcelerde-egitime-kar-engeli/4151323"
- },
- {
   "id": "2026-12-08-nasa-roman-teleskobu-ilk-goruntuler",
   "published_at": "2026-12-08T08:47:00Z",
   "title": "NASA’nın Roman teleskobundan ilk görüntüler geldi",
@@ -3228,5 +3218,15 @@
   "topic": "Spor",
   "source": "Kıbrıs Postası",
   "source_url": "https://www.kibrispostasi.com/c41-SPOR/n623580-aybige-zeynep-eren-turkiye-milli-takim-kampinda-yer-aliyor"
+ },
+ {
+  "id": "2026-12-25-deneyap-kis-okulu",
+  "published_at": "2026-12-25T19:41:00Z",
+  "title": "DENEYAP Kış Okulu için başvuru süresi 4 Ocak’ta doluyor",
+  "summary": "Sanayi ve Teknoloji Bakanlığı’nın Temel Beceriler Kış Okulu, problem çözme, yaratıcılık, tasarım ve takım çalışmasına odaklanıyor. Program tüm illerden öğrencilere açık; kontenjan sınırlı ve hâlihazırda DENEYAP’a devam edenler başvuramıyor.",
+  "region": "Türkiye",
+  "topic": "Eğitim",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/deneyap-kis-okuluna-basvurular-4-ocak-2027ye-kadar-yapilabilecek/4171336"
  }
 ]
