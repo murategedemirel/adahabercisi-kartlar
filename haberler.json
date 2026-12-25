@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-08-kktc-hazine-borclanma-ihalesi",
-  "published_at": "2026-12-08T06:45:00Z",
-  "title": "Maliye 4 milyar TL ile 10’ar milyon dolar ve sterlin borçlanacak",
-  "summary": "Merkez Bankası’nın 10 Aralık’taki üç ayrı DİBS ihalesinde teklifler 10.00–12.00 arasında alınacak. TL borçlanma 119 gün, döviz cinsleri ise 147 gün vadeli olacak.",
-  "region": "KKTC",
-  "topic": "Ekonomi",
-  "source": "Kıbrıs Postası",
-  "source_url": "https://www.kibrispostasi.com/c50-EKONOMI/n622260-maliye-bakanligi-4-milyar-tl-10-milyon-dolar-ve-10-milyon-sterlin-borclanacak"
- },
- {
   "id": "2026-12-08-konya-kar-okullar-tatil",
   "published_at": "2026-12-08T07:48:00Z",
   "title": "Kar yağışı nedeniyle Konya’da 22 ilçede okullar tatil",
@@ -3228,5 +3218,15 @@
   "topic": "Gündem",
   "source": "Vatican News",
   "source_url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-urbi-et-orbi-wake-up-christmas-humanity-peace.html"
+ },
+ {
+  "id": "2026-12-25-aybige-zeynep-eren-milli-kamp",
+  "published_at": "2026-12-25T18:41:00Z",
+  "title": "KKTC’li basketbolcu Aybige Zeynep Eren milli takım kampında",
+  "summary": "Levent Spor oyuncusu Eren, Türkiye 15 Yaş Altı Yıldız Kız Milli Takımı’nın kamp kadrosuna çağrıldı. Kampta Ülker Basketbol Gençler Ligi takımlarıyla üç hazırlık maçı yapılması bekleniyor.",
+  "region": "KKTC",
+  "topic": "Spor",
+  "source": "Kıbrıs Postası",
+  "source_url": "https://www.kibrispostasi.com/c41-SPOR/n623580-aybige-zeynep-eren-turkiye-milli-takim-kampinda-yer-aliyor"
  }
 ]
