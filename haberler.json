@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-07-schengen-yesil-hat",
-  "published_at": "2026-12-07T11:46:00Z",
-  "title": "Rum yetkili: Schengen üyeliği Yeşil Hat’ı sınıra çevirmeyecek",
-  "summary": "Rum Göç ve Uluslararası Koruma Müsteşarı Nikolas Yoannidis, Güney Kıbrıs’ın Schengen’e katılmasının Yeşil Hat’ın statüsünü değiştirmeyeceğini söyledi. Yoannidis’e göre 2004’ten beri süren kontrollerin yasal dayanağı aynı kalacak ve Yeşil Hat’ta havalimanı ile limanlardaki gibi denetim olmayacak.",
-  "region": "Güney Kıbrıs",
-  "topic": "Gündem",
-  "source": "Haber Kıbrıs (Fileleftheros)",
-  "source_url": "https://haberkibris.com/yoannidisten-schengen-aciklamasi-1125-2026-12-07.html"
- },
- {
   "id": "2026-12-07-alexandria-troas-sergi-salonu",
   "published_at": "2026-12-07T12:48:00Z",
   "title": "Alexandria Troas’taki salon 1950 yıllık bir sergi alanı olabilir",
@@ -3232,5 +3222,15 @@
   "topic": "Ekonomi",
   "source": "Kıbrıs Postası (Swissinfo)",
   "source_url": "https://www.kibrispostasi.com/c37-DUNYA/n623563-isvicreden-siber-saldiri-riskine-karsi-halka-nakit-bulundurma-tavsiyesi"
+ },
+ {
+  "id": "2026-12-25-uus-pompa-tamiri",
+  "published_at": "2026-12-25T06:41:00Z",
+  "title": "Uzay istasyonundaki pompa tamiri cumartesiye kaldı",
+  "summary": "NASA’dan Anil Menon ve Kanada Uzay Ajansı’ndan Joshua Kutryk 6 saat 20 dakikalık yürüyüşte dört amonyak hattından yalnızca ikisini sökebildi. Onarım cumartesi ikinci bir yürüyüşle sürecek; 353 kiloluk yedek pompa zaten istasyonda.",
+  "region": "Dünya",
+  "topic": "Bilim",
+  "source": "TRT Haber, BBC",
+  "source_url": "https://www.trthaber.com/haber/bilim-teknoloji/uluslararasi-uzay-istasyonundaki-uzay-yuruyusu-sorunlu-baglanti-parcasi-nedeniyle-aksadi-967825.html"
  }
 ]
