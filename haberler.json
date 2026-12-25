@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-07-dau-eczacilik-kongresi",
-  "published_at": "2026-12-07T18:48:00Z",
-  "title": "DAÜ’nün eczacılık kongresi 500’ü aşkın katılımcıyla başladı",
-  "summary": "Doğu Akdeniz Üniversitesi Eczacılık Fakültesinin uluslararası kongresi, Rauf Raif Denktaş Kültür ve Kongre Sarayı’ndaki törenle açıldı. İki günlük etkinlikte 100’ün üzerinde bildiri sunulacak; yarın yapay zekâ ve yenilikçi tedaviler konuşulacak.",
-  "region": "KKTC",
-  "topic": "Bilim",
-  "source": "Havadis",
-  "source_url": "https://www.havadiskibris.com/dau-uluslararasi-eczacilik-bilimleri-kongresi-2026-basladi/"
- },
- {
   "id": "2026-12-07-audi-12500-is-kesintisi",
   "published_at": "2026-12-07T19:44:00Z",
   "title": "Audi 12.500 kişilik iş kesintisi ve yüzde 20 maaş indirimi planlıyor",
@@ -3224,5 +3214,19 @@
   "topic": "Kültür",
   "source": "Bağımsız, Kıbrıs Objektif, TAK",
   "source_url": "https://www.bagimsiz.com/brtknin-63uncu-yili-resepsiyonla-kutlandi"
+ },
+ {
+  "id": "2026-12-25-trump-cip-ihracati-yasasi",
+  "published_at": "2026-12-25T13:41:00Z",
+  "title": "Trump, çip ihracatını sınırlayan yasayı imzalayacağını açıkladı",
+  "summary": "Kongre’de oy birliğiyle geçen tasarı, gelişmiş yapay zekâ çiplerinin Çin, Rusya, İran, Küba ve Kuzey Kore’ye satışında lisansları kısıtlıyor. Trump metni Noel öncesinde okuyacağını söyledi ancak imza için tarih vermedi.",
+  "region": "Dünya",
+  "topic": "Teknoloji",
+  "source": "TRT Haber (CNN International)",
+  "source_url": "https://www.trthaber.com/haber/ekonomi/trump-gelismis-ciplerin-ihracatini-kisitlayan-yasa-tasarisini-imzalayacagini-soyledi-967830.html",
+  "quote": "Noel’den hemen önce okuyacağım ve biliyorsunuz, imzalayacağım.",
+  "quote_by": "Donald Trump",
+  "quote_role": "ABD Başkanı",
+  "quote_where": "Mar-a-Lago (çeviri)"
  }
 ]
