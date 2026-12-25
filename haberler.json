@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-08-voleybol-kulupler-dunya-sampiyonasi",
-  "published_at": "2026-12-08T04:56:00Z",
-  "title": "Kulüpler Dünya Şampiyonası’nda iki Türk takımı bugün sahnede",
-  "summary": "Sao Paulo’daki FIVB turnuvasında Eczacıbaşı TSİ 16.00’da NEC Red Rockets Kawasaki’yle, VakıfBank 19.30’da Zhetysu’yla karşılaşacak. Sekiz takımın yarıştığı şampiyonada kupa 14 Aralık’ta sahibini bulacak.",
-  "region": "Türkiye",
-  "topic": "Spor",
-  "source": "AA, Milliyet",
-  "source_url": "https://www.aa.com.tr/tr/spor/kadin-voleybolunda-dunyanin-en-buyugu-brezilyada-belli-olacak/4150152"
- },
- {
   "id": "2026-12-08-guney-kibris-emekli-devlet-emekliligi",
   "published_at": "2026-12-08T05:48:00Z",
   "title": "Güney Kıbrıs’ta emeklilerin yüzde 95’i yalnızca devlet emekliliğine bağlı",
@@ -3224,5 +3214,19 @@
   "topic": "Gündem",
   "source": "Haber Kıbrıs",
   "source_url": "https://haberkibris.com/kktcde-2027ye-6-gun-kala-hazirliklar-suruyor...belediyeler-ve-pgm-onlem-ve-uyarilari-acikladi-1349-2026-12-25.html"
+ },
+ {
+  "id": "2026-12-25-ciftci-destek-909-milyon",
+  "published_at": "2026-12-25T16:41:00Z",
+  "title": "Çiftçilere 909,9 milyon liralık destek ödemesi yapılıyor",
+  "summary": "Ödemenin en büyük kalemi 563,3 milyon lirayla hayvan gen kaynakları. Kırsal kalkınma yatırımlarına 197,9 milyon, tasarruflu sulama sistemlerine 148,7 milyon lira aktarılacak.",
+  "region": "Türkiye",
+  "topic": "Tarım",
+  "source": "TRT Haber, AA",
+  "source_url": "https://www.trthaber.com/haber/ekonomi/tarimsal-destek-odemeleri-hesaplara-aktarilacak-967905.html",
+  "quote": "909,9 milyon lira tarımsal destek ödemesini çiftçilerimizin hesaplarına aktarıyoruz.",
+  "quote_by": "İbrahim Yumaklı",
+  "quote_role": "Tarım ve Orman Bakanı",
+  "quote_where": "NSosyal paylaşımı"
  }
 ]
