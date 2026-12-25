@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-07-audi-12500-is-kesintisi",
-  "published_at": "2026-12-07T19:44:00Z",
-  "title": "Audi 12.500 kişilik iş kesintisi ve yüzde 20 maaş indirimi planlıyor",
-  "summary": "Handelsblatt’ın haberine göre CEO Gernot Döllner yönetimi, Ingolstadt’ta çalışanlara sunduğu pakette tüm temel maaşlarda yüzde 20 indirim öngörüyor. Volkswagen’in genel planında Audi için yaklaşık 10 bin olan kesinti sayısı böylece 12.500’e çıkıyor.",
-  "region": "Dünya",
-  "topic": "Ekonomi",
-  "source": "TRT Haber, AA",
-  "source_url": "https://www.trthaber.com/haber/ekonomi/alman-audiden-12-bin-500-kisilik-isten-cikarma-ve-yuzde-20-maas-kesintisi-plani-965744.html",
-  "quote": "Krize, çalışanlar sebep olmadı.",
-  "quote_by": "Jörg Schlagbauer",
-  "quote_role": "Audi İşçi Konseyi Başkanı",
-  "quote_where": "Ingolstadt’taki personel toplantısı (çeviri)"
- },
- {
   "id": "2026-12-07-altin-kure-odyssey-9-adaylik",
   "published_at": "2026-12-07T20:44:00Z",
   "title": "Nolan’ın The Odyssey filmi Altın Küre’de 9 adaylıkla zirvede",
@@ -3228,5 +3214,15 @@
   "quote_by": "Donald Trump",
   "quote_role": "ABD Başkanı",
   "quote_where": "Mar-a-Lago (çeviri)"
+ },
+ {
+  "id": "2026-12-25-el-nino-2026-sicaklik",
+  "published_at": "2026-12-25T14:41:00Z",
+  "title": "El Niño 2026’da sıcaklık rekorlarını zorladı, etkisi 2027’ye uzanıyor",
+  "summary": "Copernicus verilerine göre ağustosta küresel ortalama yüzey sıcaklığı 16,96°C ile 2023 ve 2024’ün ağustos rekorlarını geride bıraktı. Dünya Meteoroloji Örgütü, olayın Şubat 2027’ye kadar sürmesini neredeyse kesin görüyor.",
+  "region": "Dünya",
+  "topic": "Çevre",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/gundem/el-nino-hava-olayi-2026da-rekor-sicakliklar-ve-afetlerle-etkisini-gosterdi/4170706"
  }
 ]
