@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-07-salamis-iyilik-yuruyusu",
-  "published_at": "2026-12-07T14:45:00Z",
-  "title": "Kanser tedavisi gören çocuklar için Salamis’te iyilik yürüyüşü",
-  "summary": "Dokuz sivil toplum örgütünün ortak etkinliği bu pazar 09.30’da Salamis Harabeleri’nden başlayacak; Patika Doğa Sporları Derneği rehberliğindeki 5 km’lik parkur yaklaşık iki saat sürecek. Gönüllü bağışlar, kanser tedavisi gören çocukların ihtiyaçları için kullanılacak.",
-  "region": "KKTC",
-  "topic": "Toplum",
-  "source": "Haber Kıbrıs",
-  "source_url": "https://haberkibris.com/iyilik-icin-yuruyor-dogada-bulusuyoruz-farkindalik-yuruyusu-pazar-gunu-duzenlenecek-1027-2026-12-07.html"
- },
- {
   "id": "2026-12-07-ingiltere-meta-cocuk-hesaplari",
   "published_at": "2026-12-07T15:52:00Z",
   "title": "İngiltere’de Instagram ve Facebook’ta çocuk hesaplarına yeni kalkan",
@@ -3224,5 +3214,15 @@
   "topic": "Hava",
   "source": "Kıbrıs Postası",
   "source_url": "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n623511-denizlerde-firtina-uyarisi-bugun-saat-1800e-kadar-surecek"
+ },
+ {
+  "id": "2026-12-25-bilge-yapay-zeka-yarismalari",
+  "published_at": "2026-12-25T09:41:00Z",
+  "title": "TÜBİTAK, yerli yapay zekâ BİLGE için iki ulusal yarışma açıyor",
+  "summary": "Yarışmacılar 9 milyar parametreli BİLGE-9B’yi geliştirecek ya da 1 milyar parametreli BİLGE Embedding ile uygulama yapacak. Ücretsiz başvurular 2027’nin ilk aylarında açılacak.",
+  "region": "Türkiye",
+  "topic": "Teknoloji",
+  "source": "TRT Haber, AA",
+  "source_url": "https://www.trthaber.com/haber/bilim-teknoloji/bilgeden-yeni-yapay-zeka-modelleri-dogacak-967855.html"
  }
 ]
