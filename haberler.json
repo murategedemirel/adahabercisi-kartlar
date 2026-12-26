@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-08-stratonikeia-494-depremi",
-  "published_at": "2026-12-08T10:47:00Z",
-  "title": "Stratonikeia’da MS 494 depreminin izleri kazıda doğrulandı",
-  "summary": "Muğla Yatağan’daki antik kentte bu sezon yapılan kazılar, yalnızca tarihi kaynaklardan bilinen depremi arkeolojik olarak da belgeledi. Güney Cadde’de yıkılarak kalan sütunlar, çalışmalar bitince eski yerlerine dikilecek.",
-  "region": "Türkiye",
-  "topic": "Kültür",
-  "source": "AA, TRT Haber",
-  "source_url": "https://www.trthaber.com/haber/kultur-sanat/stratonikeia-antik-kentinde-1500-yillik-depremin-izleri-ortaya-cikarildi-965830.html",
-  "quote": "Antik kentte daha önce milattan sonra 142, 365 ve 610 yıllarında ciddi depremler yaşandığını biliyorduk.",
-  "quote_by": "Prof. Dr. Bilal Söğüt",
-  "quote_role": "Stratonikeia ve Lagina Kazı Başkanı",
-  "quote_where": "AA"
- },
- {
   "id": "2026-12-08-ab-bulut-amazon-microsoft-esik-bekcisi",
   "published_at": "2026-12-08T11:43:00Z",
   "title": "AB, bulutta Amazon ve Microsoft’u “eşik bekçisi” ilan etti",
@@ -3228,5 +3214,19 @@
   "topic": "Teknoloji",
   "source": "TRT Haber, AA",
   "source_url": "https://www.trthaber.com/haber/bilim-teknoloji/ingilizlerin-yuzde-60i-akilli-gozluk-kullanimindan-rahatsiz-oluyor-967920.html"
+ },
+ {
+  "id": "2026-12-26-duzce-magnezyum-tesisi",
+  "published_at": "2026-12-26T05:41:00Z",
+  "title": "Düzce’de 737 milyon liralık magnezyum döküm tesisi açıldı",
+  "summary": "Volta Motor’un Gümüşova’daki tesisi 150 kişiye iş verecek; yıllık kapasitesi 500 bin şasi ve 100 bin elektrikli bisiklet. Açılışta konuşan Bakan Kacır, AB’nin Türkiye’yi dışarıda bırakan düzenlemesine tepki gösterdi.",
+  "region": "Türkiye",
+  "topic": "Ekonomi",
+  "source": "TRT Haber, AA",
+  "source_url": "https://www.trthaber.com/haber/ekonomi/bakan-kacir-made-in-turkiyeyi-kapsamayan-bir-made-in-europe-eksik-kalacaktir-967930.html",
+  "quote": "Made in Türkiye'yi kapsamayan bir 'Made in Europe' kesinlikle eksik kalacaktır.",
+  "quote_by": "Mehmet Fatih Kacır",
+  "quote_role": "Sanayi ve Teknoloji Bakanı",
+  "quote_where": "Düzce"
  }
 ]
