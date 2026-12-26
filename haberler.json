@@ -1,19 +1,5 @@
 [
   {
-    "id": "2026-12-08-ytu-marmara-yapay-deri-yamasi",
-    "published_at": "2026-12-08T18:47:00Z",
-    "title": "Ağır yanıklar için üç katmanlı yapay deri yaması geliştiriliyor",
-    "summary": "Yıldız Teknik ve Marmara üniversitelerinden araştırmacılar, canlı hücreli GelMA biyomalzemesiyle katman katman basılan bir deri yaması üzerinde çalışıyor. TÜBİTAK destekli projede yama koruyucu, kolajen üreten ve damar ağı içeren üç katmandan oluşuyor.",
-    "region": "Türkiye",
-    "topic": "Sağlık",
-    "source": "AA",
-    "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/agir-yaniklarda-insan-derisiyle-uyumlu-yapay-deri-yamasi-gelistiriliyor/4151431",
-    "quote": "Yapay deri greftinin hasarlı bölgeye uygulanmasıyla dokunun yenilenmesinin hızlandırılmasını hedefliyoruz.",
-    "quote_by": "Dr. Meryem Yıldırım",
-    "quote_role": "YTÜ SABİOTEK araştırmacısı, proje yürütücüsü",
-    "quote_where": "AA"
-  },
-  {
     "id": "2026-12-08-whatsapp-dolandiricilik-uyarisi",
     "published_at": "2026-12-08T19:47:00Z",
     "title": "WhatsApp, şüpheli mesajlarda sohbeti durduran uyarıyı başlattı",
@@ -3228,5 +3214,15 @@
     "topic": "Bilim",
     "source": "AA, Havadis",
     "source_url": "https://www.havadiskibris.com/dunya-genelinde-2026daki-arkeolojik-bulgular-insanligin-gecmisine-dair-yeni-ipuclari-sundu/"
+  },
+  {
+    "id": "2026-12-26-agrotur-vakif-arazileri",
+    "published_at": "2026-12-26T12:41:00Z",
+    "title": "EVKAF: Ağrotur üssünde 3 bin dönümü aşkın Türk vakıf arazisi var",
+    "summary": "Vakıflar İdaresi, Güney Kıbrıs’taki İngiliz Ağrotur üssünde kalan Osmanlı dönemi vakıf arazilerini eski tapu kayıtlarıyla eşleştirip haritaladı. Genel Müdür Prof. Dr. Mustafa Tümer, arazilerin yönetimini geri almak için hukuki yollara gidileceğini söyledi.",
+    "region": "Güney Kıbrıs",
+    "topic": "Gündem",
+    "source": "İHA, Kıbrıs Objektif",
+    "source_url": "https://www.haberler.com/politika/evkaf-muduru-agrotur-da-3-bin-donumu-askin-turk-20563138-haberi/"
   }
 ]
