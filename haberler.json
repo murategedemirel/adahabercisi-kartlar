@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-08-tl-ile-dis-ticaret-11-ay",
-  "published_at": "2026-12-08T12:53:00Z",
-  "title": "Türk lirasıyla yapılan dış ticaret 11 ayda yüzde 13,9 büyüdü",
-  "summary": "Ticaret Bakanlığı verilerine göre ocak-kasım döneminde TL cinsinden ihracat yüzde 26,8 artışla 391 milyar liraya, ithalat yüzde 10,1 artışla 1,13 trilyon liraya ulaştı. Böylece TL ile yapılan toplam dış ticaret 1,52 trilyon lirayı buldu.",
-  "region": "Türkiye",
-  "topic": "Ekonomi",
-  "source": "AA",
-  "source_url": "https://www.aa.com.tr/tr/ekonomi/turk-lirasiyla-dis-ticaret-hacmi-11-ayda-1-5-trilyon-lirayi-asti/4151441"
- },
- {
   "id": "2026-12-08-omar-artan-uefa-ilk-avrupa-disi-hakem",
   "published_at": "2026-12-08T13:43:00Z",
   "title": "Somalili Omar Artan, UEFA lig aşamasında ilk Avrupa dışı hakem olacak",
@@ -3228,5 +3218,15 @@
   "topic": "Gündem",
   "source": "Kıbrıs Haberci",
   "source_url": "https://www.kibrishaberci.com/cevre-koruma-dairesinden-alinan-muzik-izinleri-yilbasinda-da-gecerli-olacak/"
+ },
+ {
+  "id": "2026-12-26-endonezya-deprem",
+  "published_at": "2026-12-26T07:41:00Z",
+  "title": "Endonezya’nın Sulawesi açıklarında 5,5’lik deprem",
+  "summary": "Sarsıntı, Minahasa açıklarında yerel saatle 05.52’de 35 km derinlikte meydana geldi. İlk belirlemelerde ölü ya da yaralı bildirilmedi; BMKG artçıların sürdüğünü açıkladı.",
+  "region": "Dünya",
+  "topic": "Gündem",
+  "source": "TRT Haber, AA",
+  "source_url": "https://www.trthaber.com/haber/dunya/endonezyada-55-buyuklugunde-deprem-967941.html"
  }
 ]
