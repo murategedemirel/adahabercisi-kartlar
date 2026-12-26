@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-09-okandan-hayat-pahaliligi-yuzde-14-15",
-  "published_at": "2026-12-09T06:43:00Z",
-  "title": "Okandan: Ocak maaşlarına yansıyacak hayat pahalılığı yüzde 14-15 olabilir",
-  "summary": "Eski müsteşar Erkan Okandan, 2026’nın ikinci yarısında beş aylık birikimli hayat pahalılığının yüzde 12,94’e ulaştığını belirtti. Okandan, aralık verisiyle oranın yüzde 14-15 civarına çıkabileceğini ve ocak artışının mevcut Eşel Mobil Yasası’na göre belirleneceğini söyledi.",
-  "region": "KKTC",
-  "topic": "Ekonomi",
-  "source": "Kıbrıs Postası",
-  "source_url": "https://www.kibrispostasi.com/c50-EKONOMI/n622355-okandan-bes-aylik-birikimli-hayat-pahaliligi-yuzde-1415-civarinda-olabilir"
- },
- {
   "id": "2026-12-09-galatasaray-aek-3-3",
   "published_at": "2026-12-09T07:48:00Z",
   "title": "Galatasaray, Atina’da son dakikada yediği golle 3-3’e razı oldu",
@@ -3224,5 +3214,15 @@
   "topic": "Bilim",
   "source": "Kıbrıs Postası",
   "source_url": "https://www.kibrispostasi.com/c117-DOGA_ve_CEVRE/n623664-dunyanin-mevsim-takvimi-sanilandan-cok-daha-karmasik-cikti"
+ },
+ {
+  "id": "2026-12-26-muradiye-okul-tatili",
+  "published_at": "2026-12-26T17:41:00Z",
+  "title": "Van Muradiye’de depremler sonrası okullara 5 günlük ara",
+  "summary": "20 ve 21 Aralık’ta yaşanan 5,7 ve 5,4 büyüklüğündeki depremler nedeniyle Muradiye Kaymakamlığı, ilçedeki okulları 28 Aralık-1 Ocak arasında tatil etti. Engelli, kronik hasta ve hamile kamu çalışanları ile 0-6 yaş çocuğu olan anneler de idari izinli sayılacak.",
+  "region": "Türkiye",
+  "topic": "Gündem",
+  "source": "TRT Haber",
+  "source_url": "https://www.trthaber.com/haber/turkiye/vanin-muradiye-ilcesinde-okullar-2-ocaka-kadar-tatil-edildi-967992.html"
  }
 ]
