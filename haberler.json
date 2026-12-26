@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-09-guney-kibris-cinsiyet-esitligi-son-sira",
-  "published_at": "2026-12-09T09:42:00Z",
-  "title": "Cinsiyet eşitliği endeksinde Güney Kıbrıs AB’de son sırada",
-  "summary": "2026 Toplumsal Cinsiyet Eşitliği Endeksi’nde 46,7 puan alan Güney Kıbrıs, 64,5’lik AB ortalamasının çok altında kaldı. 30-34 yaş grubunda kadınların yüzde 75’i yükseköğrenim görmüşken, en büyük borsa şirketlerinin yönetim kurullarında kadınların payı yüzde 9’da kalıyor.",
-  "region": "Güney Kıbrıs",
-  "topic": "Toplum",
-  "source": "Cyprus Mail",
-  "source_url": "https://cyprus-mail.com/2026/12/09/cyprus-has-no-shortage-of-qualified-women-so-where-are-the-female-bosses"
- },
- {
   "id": "2026-12-09-tubitak-bilge-acik-model",
   "published_at": "2026-12-09T10:47:00Z",
   "title": "Türkçe yapay zekâ BİLGE cuma günü herkesin kullanımına açılıyor",
@@ -3224,5 +3214,15 @@
   "quote_by": "Abdulkadir Uraloğlu",
   "quote_role": "Ulaştırma ve Altyapı Bakanı",
   "quote_where": "Yazılı açıklama"
+ },
+ {
+  "id": "2026-12-26-hinton-yapay-zeka",
+  "published_at": "2026-12-26T20:41:00Z",
+  "title": "Hinton: Yapay zekânın nasıl akıl yürüttüğünü izlemek zorlaşıyor",
+  "summary": "Nobel ödüllü Geoffrey Hinton, CBC News’e yeni modellerin adımlarını artık tek tek açıklamadığını söyledi. MIT’den Jacob Andreas da modellerin “neuralese” denen sayısal bir makine diline kayabileceği uyarısında bulundu.",
+  "region": "Dünya",
+  "topic": "Teknoloji",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/nobel-odullu-bilim-insani-geoffrey-hinton-yapay-zekayi-anlamanin-giderek-zorlastigini-soyledi/4171972"
  }
 ]
