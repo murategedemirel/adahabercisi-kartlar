@@ -1,19 +1,5 @@
 [
   {
-    "id": "2026-12-08-asgari-ucret-ilk-toplanti",
-    "published_at": "2026-12-08T20:47:00Z",
-    "title": "2027 asgari ücreti için ilk toplantı yarın",
-    "summary": "Asgari Ücret Tespit Komisyonu 9 Aralık’ta Çalışma Bakanlığı’nda ilk kez toplanacak. Yeni tutarın 31 Aralık’a kadar açıklanması ve 1 Ocak 2027’de yürürlüğe girmesi bekleniyor.",
-    "region": "Türkiye",
-    "topic": "Ekonomi",
-    "source": "TRT Haber",
-    "source_url": "https://trthaber.com/haber/ekonomi/asgari-ucret-icin-ilk-toplanti-yarin-tum-taraflara-davet-gonderdik-965790.html",
-    "quote": "Tüm taraflarımıza yazılı davet gönderdik.",
-    "quote_by": "Vedat Işıkhan",
-    "quote_role": "Çalışma ve Sosyal Güvenlik Bakanı",
-    "quote_where": "Kabine toplantısı sonrası açıklama"
-  },
-  {
     "id": "2026-12-09-microsoft-yapay-zeka-2027-uyarisi",
     "published_at": "2026-12-09T04:48:00Z",
     "title": "Microsoft’tan uyarı: Denetimsiz yapay zekâ 2027’de su şebekelerini tehdit edebilir",
@@ -3224,5 +3210,19 @@
     "topic": "Hava",
     "source": "Kıbrıs Haberci",
     "source_url": "https://www.kibrishaberci.com/kktcde-yagisli-hava-pazartesiye-kadar-surecek-firtinamsi-ruzgar-bekleniyor/"
+  },
+  {
+    "id": "2026-12-26-sanayide-klasik-muzik",
+    "published_at": "2026-12-26T14:41:00Z",
+    "title": "İstanbul’da oto tamirhanesinde klasik müzik konseri",
+    "summary": "“Sanayide Sanat Var” projesi kapsamında bir orkestra, Can Otomotiv atölyesinde sanayi çalışanları için çaldı. Mozart’la başlayıp tango ve popüler şarkılarla süren konser “Yarim İstanbul” ile kapandı.",
+    "region": "Türkiye",
+    "topic": "Kültür",
+    "source": "AA",
+    "source_url": "https://www.aa.com.tr/tr/kultur/sanayi-calisanlari-motor-seslerine-klasik-muzik-molasi-verdi/4171816",
+    "quote": "Sanatın, sınıfın ve sınırının olmadığını anlatmak için bugün buradayız.",
+    "quote_by": "Alican Akkaya",
+    "quote_role": "Orkestra koordinatörü ve solist",
+    "quote_where": "İstanbul’daki konserde"
   }
 ]
