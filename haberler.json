@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-08-anayasa-mahkemesi-ihale-tuzugu-iptal",
-  "published_at": "2026-12-08T14:50:00Z",
-  "title": "Anayasa Mahkemesi, ihale tüzüğündeki değişikliği oybirliğiyle iptal etti",
-  "summary": "KTMMOB’un 2023’te açtığı davada mahkeme, Türkiye’den talep edilen kamu görevlilerinin geçici ve kesin kabul heyetlerinde yer almasını sağlayan değişikliği Anayasa’nın 122. maddesine aykırı buldu. Düzenleme 16 Haziran 2023’te Resmi Gazete’de yayımlanmıştı; davayı Bertan Özerdağ başkanlığındaki beş yargıçlı heyet karara bağladı.",
-  "region": "KKTC",
-  "topic": "Gündem",
-  "source": "Bugün Kıbrıs, Kıbrıs Postası",
-  "source_url": "https://bugunkibris.com/ktmmobnin-hukuk-mucadelesi-sonuc-verdi-anayasa-mahkemesi-ihale-tuzugunu-oybirligiyle-iptal-etti/"
- },
- {
   "id": "2026-12-08-erhurman-uclu-zirve-new-york",
   "published_at": "2026-12-08T15:47:00Z",
   "title": "Erhürman, üçlü zirve için yarın New York’a gidiyor",
@@ -3228,5 +3218,15 @@
   "topic": "Spor",
   "source": "AA",
   "source_url": "https://www.aa.com.tr/tr/spor/trendyol-1-ligde-ilk-devrede-813-sari-47-kirmizi-kart-cikti/4171540"
+ },
+ {
+  "id": "2026-12-26-karsiliksiz-cek-uyarisi",
+  "published_at": "2026-12-26T09:41:00Z",
+  "title": "KKTC’de karşılıksız çek uyarısı: Ödeme riskleri haziranda tırmandı",
+  "summary": "Ekonomist Şükrü Umarbeyli’ye göre çek kullanması yasaklanan kişi sayısı 2026’nın ilk dokuz ayında 1.442’ye ulaştı. Haziranda iade edilen çek sayısı, mayısa göre yüzde 63,94 artarak 3.069 oldu.",
+  "region": "KKTC",
+  "topic": "Ekonomi",
+  "source": "Kıbrıs Postası",
+  "source_url": "https://www.kibrispostasi.com/c50-EKONOMI/n623611-umarbeyli-karsiliksiz-ceklerde-alarm-veren-artis-odeme-riskleri-hazirandan-itibaren-yukseldi"
  }
 ]
