@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-08-ab-bulut-amazon-microsoft-esik-bekcisi",
-  "published_at": "2026-12-08T11:43:00Z",
-  "title": "AB, bulutta Amazon ve Microsoft’u “eşik bekçisi” ilan etti",
-  "summary": "Avrupa Komisyonu, Dijital Piyasalar Yasası kapsamında AWS ve Azure’a ek yükümlülükler getirdi; bulut bilişimde bu statüyü alan ilk şirketler oldular. İki şirketin hizmetlerini uyumlu hale getirmek için 6 ayı var.",
-  "region": "Dünya",
-  "topic": "Teknoloji",
-  "source": "AA",
-  "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/ab-bulut-bilisim-hizmetlerinde-amazon-ve-microsoftu-esik-bekcisi-olarak-belirledi/4151625"
- },
- {
   "id": "2026-12-08-tl-ile-dis-ticaret-11-ay",
   "published_at": "2026-12-08T12:53:00Z",
   "title": "Türk lirasıyla yapılan dış ticaret 11 ayda yüzde 13,9 büyüdü",
@@ -3228,5 +3218,15 @@
   "quote_by": "Mehmet Fatih Kacır",
   "quote_role": "Sanayi ve Teknoloji Bakanı",
   "quote_where": "Düzce"
+ },
+ {
+  "id": "2026-12-26-yilbasi-muzik-izinleri",
+  "published_at": "2026-12-26T06:41:00Z",
+  "title": "Yılbaşı gecesi müzik için ek izin gerekmeyecek",
+  "summary": "Çevre Koruma Dairesi’ne göre süresi dolmamış müzik izni olan eğlence mekânları, 31 Aralık Perşembe gecesi izin koşullarına uyarak yayın yapabilecek. İzinsiz ya da koşullara aykırı yayına 18/2012 sayılı Çevre Yasası’na göre yaptırım uygulanacak.",
+  "region": "KKTC",
+  "topic": "Gündem",
+  "source": "Kıbrıs Haberci",
+  "source_url": "https://www.kibrishaberci.com/cevre-koruma-dairesinden-alinan-muzik-izinleri-yilbasinda-da-gecerli-olacak/"
  }
 ]
