@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-09-kibris-don-riski-trodos-kar",
-  "published_at": "2026-12-09T05:58:00Z",
-  "title": "Soğuk hava çekiliyor, sabah don riski sürüyor",
-  "summary": "Kuzeyde bu sabah iç kesimlerde en düşük sıcaklığın 1 ile 4 derece arasında olması ve yer yer don beklenirken Trodos’un zirvesinde kar 21 santimetreye ulaştı. Perşembe ve cuma ada genelinde yer yer yağmur, cuma itibarıyla da mevsim normallerine yakın sıcaklıklar bekleniyor.",
-  "region": "KKTC",
-  "topic": "Hava",
-  "source": "Bugün Kıbrıs",
-  "source_url": "https://bugunkibris.com/kibrista-soguk-hava-cekiliyor-don-riski-suruyor-trodosta-21-santimetre-kar/"
- },
- {
   "id": "2026-12-09-okandan-hayat-pahaliligi-yuzde-14-15",
   "published_at": "2026-12-09T06:43:00Z",
   "title": "Okandan: Ocak maaşlarına yansıyacak hayat pahalılığı yüzde 14-15 olabilir",
@@ -3224,5 +3214,15 @@
   "quote_by": "Turgut Akçın",
   "quote_role": "Kuzey Kıbrıs Narenciye Üreticiler Birliği Derneği Başkanı",
   "quote_where": "Kıbrıs Postası’na açıklamasında"
+ },
+ {
+  "id": "2026-12-26-mevsim-takvimi",
+  "published_at": "2026-12-26T16:41:00Z",
+  "title": "Doğanın takvimi dört mevsimden ibaret değil",
+  "summary": "UC Berkeley’den Drew Terasaki Hart’ın yürüttüğü ve Nature’da yayımlanan araştırma, 20 yıllık uydu verisiyle karadaki ekosistemlerin mevsim döngülerini haritaladı. Birbirine yakın bölgelerin bile farklı ritimleri olabildiği, Akdeniz iklimindeki ormanların ise yaklaşık iki ay geç zirve yaptığı görüldü.",
+  "region": "Dünya",
+  "topic": "Bilim",
+  "source": "Kıbrıs Postası",
+  "source_url": "https://www.kibrispostasi.com/c117-DOGA_ve_CEVRE/n623664-dunyanin-mevsim-takvimi-sanilandan-cok-daha-karmasik-cikti"
  }
 ]
