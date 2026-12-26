@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-09-galatasaray-aek-3-3",
-  "published_at": "2026-12-09T07:48:00Z",
-  "title": "Galatasaray, Atina’da son dakikada yediği golle 3-3’e razı oldu",
-  "summary": "Şampiyonlar Ligi’nin 6. haftasında Barış Alper Yılmaz iki, Lucas Torreira bir gol attı; AEK’de Zini 90+2’de skoru eşitledi. Puanını 10’a çıkaran Galatasaray, tüm kulvarlarda 11 maçtır yenilmiyor.",
-  "region": "Türkiye",
-  "topic": "Spor",
-  "source": "AA",
-  "source_url": "https://www.aa.com.tr/tr/spor/galatasaray-aek-deplasmaninda-son-dakikada-yedigi-golle-galibiyeti-kacirdi/4152517",
-  "quote": "Maçın geneline baktığımızda tabii ki son dakika yediğimiz golden dolayı çok üzgünüz.",
-  "quote_by": "Okan Buruk",
-  "quote_role": "Galatasaray Teknik Direktörü",
-  "quote_where": "maç sonu açıklaması"
- },
- {
   "id": "2026-12-09-turkiye-ar-ge-harcamasi-2025",
   "published_at": "2026-12-09T09:05:00Z",
   "title": "Türkiye’de Ar-Ge harcaması 2025’te yüzde 50 artışla 980 milyar liraya çıktı",
@@ -3224,5 +3210,19 @@
   "topic": "Gündem",
   "source": "TRT Haber",
   "source_url": "https://www.trthaber.com/haber/turkiye/vanin-muradiye-ilcesinde-okullar-2-ocaka-kadar-tatil-edildi-967992.html"
+ },
+ {
+  "id": "2026-12-26-kuzucuk-noel-pazari",
+  "published_at": "2026-12-26T18:41:00Z",
+  "title": "Kuzucuk’ta köy derneğinin Noel pazarı yoğun ilgi gördü",
+  "summary": "İskele’ye bağlı Kuzucuk’ta KAKSAD ile muhtarlığın birlikte kurduğu Christmas market, köyün dernek lokalinde açıldı. Ev yapımı tatlılar, el işi ürünler ve çocuk etkinlikleri ziyaretçilerle buluştu.",
+  "region": "KKTC",
+  "topic": "Kültür",
+  "source": "Yenidüzen",
+  "source_url": "https://www.yeniduzen.com/kuzucukta-christmas-market-coskusu-yasandi-203177h.htm",
+  "quote": "Köylerimizde böyle güzel etkinliklerimiz olduğu sürece memleketimiz her zaman bir adım öne gidecektir",
+  "quote_by": "Sermet Nereli",
+  "quote_role": "İskele Belediye Başkanı",
+  "quote_where": "Kuzucuk etkinliği"
  }
 ]
