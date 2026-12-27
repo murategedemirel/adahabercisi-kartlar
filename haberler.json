@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-10-lapta-gunnasir-konagi-noel-pazari",
-  "published_at": "2026-12-10T10:02:00Z",
-  "title": "Lapta’daki 105 yıllık Günnasır Konağı Noel pazarıyla kapılarını açıyor",
-  "summary": "Yaklaşık 20 yıl kapalı kalan ve restore edilen konakta pazar, 11 Aralık’tan itibaren üç hafta sonu boyunca toplam dokuz gün sürecek. Programda alışveriş stantları, Noel Baba, konserler, dans ve ışık gösterileri var.",
-  "region": "KKTC",
-  "topic": "Kültür",
-  "source": "Kıbrıs Postası",
-  "source_url": "https://www.kibrispostasi.com/c107-LAPTA/n622438-laptadaki-105-yillik-gunnasir-konagi-noel-pazariyla-yeniden-aciliyor"
- },
- {
   "id": "2026-12-10-aia-insansi-robot",
   "published_at": "2026-12-10T10:41:00Z",
   "title": "3,5 metrelik yapay zekâ destekli insansı robot Türkiye’de yapılıyor",
@@ -3228,5 +3218,19 @@
   "topic": "Teknoloji",
   "source": "AA (The Guardian/YouGov)",
   "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/anket-bati-avrupalilar-ve-abdliler-sirketlerin-yapay-zekayi-sorumlu-sekilde-gelistirecegine-guvenmiyor/4172710"
+ },
+ {
+  "id": "2026-12-27-grip-ocak-artis-serakinci",
+  "published_at": "2026-12-27T20:41:00Z",
+  "title": "Serakıncı: Grip vakalarında ocak ortasında artış bekleniyor",
+  "summary": "Cumhurbaşkanlığı Sağlık Danışmanı Prof. Dr. Nedime Serakıncı, yılbaşı kutlamaları ve kapalı alan kalabalıklarının ardından ocak ortasında grip vakalarında kısmi artış öngörüyor. Serakıncı, COVID-19’un yeniden salgın düzeyine çıkmasını beklemiyor.",
+  "region": "KKTC",
+  "topic": "Sağlık",
+  "source": "Kıbrıs Postası",
+  "source_url": "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n623708-nedime-serakincidan-grip-uyarisi-ocak-ayi-ortalarinda-vakalarda-artis-bekleniyor",
+  "quote": "Grip veya influenza vakalarında paniğe sebep olabilecek bir artış söz konusu değil.",
+  "quote_by": "Nedime Serakıncı",
+  "quote_role": "Cumhurbaşkanlığı Sağlık Danışmanı",
+  "quote_where": "Kıbrıs Postası"
  }
 ]
