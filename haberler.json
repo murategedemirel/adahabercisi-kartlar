@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-09-avustralya-okullarda-akilli-gozluk-yasagi",
-  "published_at": "2026-12-09T12:43:00Z",
-  "title": "Avustralya’da bir eyalet okullarda akıllı gözlüğü yasaklıyor",
-  "summary": "New South Wales’te yasak, 2027’de yeni öğretim döneminin başlamasıyla devreye girecek; amaç sınıfta dikkat dağınıklığını azaltmak ve öğrenci ile personelin gizlice kaydedilmesini önlemek. Sağlık nedeni ya da engeli olan öğrencilere duruma göre istisna tanınabilecek.",
-  "region": "Dünya",
-  "topic": "Eğitim",
-  "source": "AA",
-  "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/avustralyanin-new-south-wales-eyaletindeki-okullarda-akilli-gozluk-kullanimi-yasaklanacak/4153007"
- },
- {
   "id": "2026-12-09-sendikalar-uclu-zirve-ortak-cagri",
   "published_at": "2026-12-09T13:48:00Z",
   "title": "Kıbrıslı Türk ve Rum sendikalardan üçlü zirve öncesi ortak çağrı",
@@ -3224,5 +3214,15 @@
   "topic": "Spor",
   "source": "AA",
   "source_url": "https://www.aa.com.tr/tr/spor/dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ilk-gun-tamamlandi/4172095"
+ },
+ {
+  "id": "2026-12-27-geespace-12-iot-uydusu",
+  "published_at": "2026-12-27T06:41:00Z",
+  "title": "Geely’nin uzay birimi 12 yeni IoT uydusunu yörüngeye taşıdı",
+  "summary": "Çinli otomobil devi Geely’ye bağlı Geespace, nesnelerin interneti uydularının yedinci grubunu Sarı Deniz’deki yüzer bir platformdan fırlattı. Akıllı Ejderha-3 roketi bu görevle 13. başarılı fırlatmasını yaptı.",
+  "region": "Dünya",
+  "topic": "Teknoloji",
+  "source": "TRT Haber, AA",
+  "source_url": "https://www.trthaber.com/haber/dunya/geespace-nesnelerin-interneti-uydularinin-yeni-grubunu-firlatti-968009.html"
  }
 ]
