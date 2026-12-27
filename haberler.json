@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-10-tcmb-yilin-son-faiz-karari",
-  "published_at": "2026-12-10T08:00:00Z",
-  "title": "Merkez Bankası yılın son faiz kararını bugün 14.00’te açıklıyor",
-  "summary": "Ekimde politika faizini 1 puan indirerek yüzde 36’ya çeken TCMB, yılın son toplantısını Başkan Fatih Karahan yönetiminde yapıyor. Ankete katılan ekonomistlerin 19’u faizin sabit kalmasını, biri 100 baz puanlık indirim bekliyor.",
-  "region": "Türkiye",
-  "topic": "Ekonomi",
-  "source": "TRT Haber",
-  "source_url": "https://www.trthaber.com/haber/ekonomi/yilin-son-faiz-karari-bugun-aciklanacak-966020.html"
- },
- {
   "id": "2026-12-10-tapu-dijital-gecis-aksakliklari",
   "published_at": "2026-12-10T08:53:00Z",
   "title": "Tapuda dijital sisteme geçiş aksaklıkları sürüyor",
@@ -3228,5 +3218,15 @@
   "topic": "Teknoloji",
   "source": "AA",
   "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/deneyap-ogrencilerinin-gelistirdigi-yenilikci-projeler-havacilik-ve-uzay-bilimleri-senliginde-sergilendi/4172498"
+ },
+ {
+  "id": "2026-12-27-zeki-erkut-kafesteki-ruzgar",
+  "published_at": "2026-12-27T18:41:00Z",
+  "title": "Zeki Erkut’tan gerilim odaklı yeni kitap: Kafesteki Rüzgâr",
+  "summary": "Kıbrıslı Türk yazar Zeki Erkut’un yeni kitabı Işık Kitabevi’nden çıktı ve bu kez kurgunun merkezinde gerilim ile psikoloji var. Kitabın editörü Ceyhan Özyıldız, kapak tasarımı Nilgün Güney’e ait.",
+  "region": "KKTC",
+  "topic": "Kültür",
+  "source": "Kıbrıs Postası",
+  "source_url": "https://www.kibrispostasi.com/c49-KULTUR-SANAT/n623715-zeki-erkutun-yeni-kitabi-kafesteki-ruzgr-yayimlandi"
  }
 ]
