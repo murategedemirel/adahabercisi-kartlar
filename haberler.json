@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-09-guney-kibris-butce-fazlasi-10-ay",
-  "published_at": "2026-12-09T20:52:00Z",
-  "title": "Güney Kıbrıs’ın bütçe fazlası 10 ayda 1,54 milyar euroya çıktı",
-  "summary": "Ocak-ekim döneminde genel yönetim bütçesi, GSYH’nin yüzde 3,8’i kadar fazla verdi; geçen yılın aynı döneminde fazla 1,21 milyar euroydu. Gelirler yüzde 5,3 artışla 13,2 milyar euroya ulaştı.",
-  "region": "Güney Kıbrıs",
-  "topic": "Ekonomi",
-  "source": "Kıbrıs Haberci (Politis)",
-  "source_url": "https://www.kibrishaberci.com/guney-kibrista-butce-fazlasi-154-milyar-euroya-yukseldi/"
- },
- {
   "id": "2026-12-10-fed-faiz-artisi",
   "published_at": "2026-12-10T04:48:00Z",
   "title": "Fed yılın son toplantısında faizi yüzde 4-4,25 aralığına çıkardı",
@@ -3232,5 +3222,15 @@
   "quote_by": "Mehmet Nuri Ersoy",
   "quote_role": "Kültür ve Turizm Bakanı",
   "quote_where": "sosyal medya paylaşımı"
+ },
+ {
+  "id": "2026-12-27-narenciye-birligi-alioglu",
+  "published_at": "2026-12-27T14:41:00Z",
+  "title": "Narenciye Üreticileri Birliği’nin yeni başkanı Ali Alioğlu",
+  "summary": "Birliğin 13. dönem yönetiminde başkanlığa Ali Alioğlu, başkan yardımcılığına Saadettin Büyükhoca getirildi. Genel kurul sonrası açıklanan listede genel sekreter Tevfik Direnç, sayman Fahri Darbaz oldu.",
+  "region": "KKTC",
+  "topic": "Ekonomi",
+  "source": "Kıbrıs Postası",
+  "source_url": "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n623707-kibris-turk-narenciye-ureticileri-birligi-baskani-ali-alioglu-oldu"
  }
 ]
