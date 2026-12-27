@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-10-tapu-dijital-gecis-aksakliklari",
-  "published_at": "2026-12-10T08:53:00Z",
-  "title": "Tapuda dijital sisteme geçiş aksaklıkları sürüyor",
-  "summary": "İçişleri Bakanı Dursun Oğuz, yeni tapu sistemindeki sorunların geçiş sürecinden kaynaklandığını ve teknik ekiplerin çalışmaya devam ettiğini söyledi. KTİMB Başkanı Cafer Gürcafer ise devir işlemlerinin durma noktasına geldiğini savundu.",
-  "region": "KKTC",
-  "topic": "Gündem",
-  "source": "Kıbrıs Gazetesi, Haber Kıbrıs",
-  "source_url": "https://haberkibris.com/oguz-tapuda-dijital-donusume-hazirliksiz-yakalandik-0832-2026-12-10.html"
- },
- {
   "id": "2026-12-10-lapta-gunnasir-konagi-noel-pazari",
   "published_at": "2026-12-10T10:02:00Z",
   "title": "Lapta’daki 105 yıllık Günnasır Konağı Noel pazarıyla kapılarını açıyor",
@@ -3228,5 +3218,15 @@
   "topic": "Kültür",
   "source": "Kıbrıs Postası",
   "source_url": "https://www.kibrispostasi.com/c49-KULTUR-SANAT/n623715-zeki-erkutun-yeni-kitabi-kafesteki-ruzgr-yayimlandi"
+ },
+ {
+  "id": "2026-12-27-yapay-zeka-guven-anketi",
+  "published_at": "2026-12-27T19:41:00Z",
+  "title": "Altı Batı ülkesinde çoğunluk yapay zekâ şirketlerine güvenmiyor",
+  "summary": "YouGov’un ABD ve beş Avrupa ülkesinde aralıkta yaptığı ankette, şirketlerin yapay zekâyı sorumlu geliştireceğine güvenmeyenlerin oranı yüzde 62 ile 80 arasında çıktı. Katılımcıların yüzde 54-61’i gelişimin yavaşlatılmasından yana.",
+  "region": "Dünya",
+  "topic": "Teknoloji",
+  "source": "AA (The Guardian/YouGov)",
+  "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/anket-bati-avrupalilar-ve-abdliler-sirketlerin-yapay-zekayi-sorumlu-sekilde-gelistirecegine-guvenmiyor/4172710"
  }
 ]
