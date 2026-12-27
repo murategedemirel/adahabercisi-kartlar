@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-09-okul-sporlari-oyunlari-21-madalya",
-  "published_at": "2026-12-09T14:47:00Z",
-  "title": "Genç milliler Rio’daki okul oyunlarında 21 madalya kazandı",
-  "summary": "Türkiye, Dünya Okul Sporları Oyunları’nda 7 branşta 48 sporcuyla yarıştı ve 3 altın, 9 gümüş, 9 bronz kazandı. 46 ülkeden 2.372 sporcunun katıldığı organizasyonda ülke sıralamasını 7. bitirdi.",
-  "region": "Türkiye",
-  "topic": "Spor",
-  "source": "AA",
-  "source_url": "https://www.aa.com.tr/tr/spor/milli-sporcular-dunya-okul-sporlari-oyunlarinda-21-madalya-elde-etti/4152807"
- },
- {
   "id": "2026-12-09-nasa-imap-gunes-sistemi-siniri",
   "published_at": "2026-12-09T15:55:00Z",
   "title": "NASA’nın IMAP sondası Güneş Sistemi’nin sınırında ince bir yapı saptadı",
@@ -3224,5 +3214,19 @@
   "topic": "Ekonomi",
   "source": "AA",
   "source_url": "https://www.haberler.com/ekonomi/epdk-2027-de-elektrikte-serbest-tuketici-limitini-20565330-haberi/"
+ },
+ {
+  "id": "2026-12-27-kuba-reform-abd-tehdit",
+  "published_at": "2026-12-27T08:41:00Z",
+  "title": "Díaz-Canel: Küba, ABD baskısına karşı ekonomiyle direnecek",
+  "summary": "Küba Devlet Başkanı Santa Clara’daki meclis oturumunda, ABD’nin adaya yakın askeri hareketliliğinin farkında olduklarını söyledi. Ekonomiyi serbestleştiren 176 reformun 2027’de de süreceğini açıkladı.",
+  "region": "Dünya",
+  "topic": "Gündem",
+  "source": "TRT Haber, AA",
+  "source_url": "https://www.trthaber.com/haber/dunya/kuba-lideri-diaz-canel-abdnin-olasi-mudahale-tehditlerinin-farkindayiz-968010.html",
+  "quote": "Burada ne teslimiyet ne de sürpriz olacak.",
+  "quote_by": "Miguel Díaz-Canel",
+  "quote_role": "Küba Devlet Başkanı",
+  "quote_where": "Santa Clara’daki meclis oturumu (çeviri)"
  }
 ]
