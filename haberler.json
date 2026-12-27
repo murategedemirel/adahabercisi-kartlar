@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-09-cso-sekizinci-alim-sinavlari",
-  "published_at": "2026-12-09T16:46:00Z",
-  "title": "Senfoni Orkestrası iki yeni sanatçısını seçiyor",
-  "summary": "KKTC Cumhurbaşkanlığı Senfoni Orkestrası’nın 8. alım sınavları 8-10 Aralık’ta yapılıyor. Sınavla bir korno grup şefi ve bir viyolonsel sanatçısı belirlenecek.",
-  "region": "KKTC",
-  "topic": "Kültür",
-  "source": "Havadis",
-  "source_url": "https://www.havadiskibris.com/kktc-cso-enstruman-sanatcisi-sinavlari-basladi/"
- },
- {
   "id": "2026-12-09-guney-kibris-gayrimenkul-satislari-11-ay",
   "published_at": "2026-12-09T17:46:00Z",
   "title": "Güney Kıbrıs’ta 11 ayda 18.669 gayrimenkul satış sözleşmesi imzalandı",
@@ -3228,5 +3218,15 @@
   "topic": "Ekonomi",
   "source": "Havadis",
   "source_url": "https://www.havadiskibris.com/dau-kadin-kooperatiflerine-yonelik-mentorluk-ve-dayanisma-agi-kuracak/"
+ },
+ {
+  "id": "2026-12-27-universite-yapay-zeka-proje",
+  "published_at": "2026-12-27T10:41:00Z",
+  "title": "Üniversitelerde yapay zekâ projesi sayısı 4 bine dayandı",
+  "summary": "YÖK’ün 2026 izleme raporuna göre 171 üniversitede geçen yıl 3 bin 985 yapay zekâ temalı proje yürütüldü. 75 üniversitedeki doktoralı araştırmacı sayısı ise yaklaşık 2,7 kat artışla 640 oldu.",
+  "region": "Türkiye",
+  "topic": "Eğitim",
+  "source": "AA (YÖK raporu)",
+  "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/universitelerde-yapay-zeka-temali-proje-sayisi-4-bine-yaklasti/4172309"
  }
 ]
