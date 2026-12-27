@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-09-nasa-imap-gunes-sistemi-siniri",
-  "published_at": "2026-12-09T15:55:00Z",
-  "title": "NASA’nın IMAP sondası Güneş Sistemi’nin sınırında ince bir yapı saptadı",
-  "summary": "2025’te fırlatılan sonda, Güneş Sistemi ile yıldızlararası uzayın buluştuğu bölgede “filament” adı verilen ince bir yapı gözlemledi. Bilim insanları bunun, helyosfer sınırını dalgalandıran dev girdapların ilk gözlemsel kanıtı olabileceğini düşünüyor.",
-  "region": "Dünya",
-  "topic": "Bilim",
-  "source": "TRT Haber",
-  "source_url": "https://www.trthaber.com/haber/dunya/nasa-sondasi-gunes-sisteminin-sinirinda-gizemli-bir-yapi-tespit-etti-965917.html"
- },
- {
   "id": "2026-12-09-cso-sekizinci-alim-sinavlari",
   "published_at": "2026-12-09T16:46:00Z",
   "title": "Senfoni Orkestrası iki yeni sanatçısını seçiyor",
@@ -3228,5 +3218,15 @@
   "quote_by": "Miguel Díaz-Canel",
   "quote_role": "Küba Devlet Başkanı",
   "quote_where": "Santa Clara’daki meclis oturumu (çeviri)"
+ },
+ {
+  "id": "2026-12-27-dau-kadin-kooperatif-mentorluk",
+  "published_at": "2026-12-27T09:41:00Z",
+  "title": "DAÜ’den kadın kooperatiflerine bire bir mentorluk ağı",
+  "summary": "Doğu Akdeniz Üniversitesi, kadın kooperatiflerine iş modeli, finansal okuryazarlık, pazarlama ve dijitalleşmede danışmanlık verecek bir ağ kuruyor. KAEM ile GİMER’in birlikte yürüttüğü proje, KKTC’de bu alanda bir ilk.",
+  "region": "KKTC",
+  "topic": "Ekonomi",
+  "source": "Havadis",
+  "source_url": "https://www.havadiskibris.com/dau-kadin-kooperatiflerine-yonelik-mentorluk-ve-dayanisma-agi-kuracak/"
  }
 ]
