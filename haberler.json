@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-09-tubitak-bilge-acik-model",
-  "published_at": "2026-12-09T10:47:00Z",
-  "title": "Türkçe yapay zekâ BİLGE cuma günü herkesin kullanımına açılıyor",
-  "summary": "TÜBİTAK BİLGEM’in yaklaşık 1 trilyon Türkçe kelimeyle eğittiği model ailesi 11 Aralık’ta saat 12.00’de bilge.gov.tr üzerinden indirilebilecek. Ailede 1, 9 ve 27 milyar parametreli modeller ile Türkçe-İngilizce çeviri modeli yer alıyor.",
-  "region": "Türkiye",
-  "topic": "Teknoloji",
-  "source": "AA",
-  "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/5-soruda-turk-yapay-zekasi-bilge-ve-acik-model-sistemi/4152763"
- },
- {
   "id": "2026-12-09-ercan-11-ayda-5-6-milyon-yolcu",
   "published_at": "2026-12-09T11:48:00Z",
   "title": "Ercan’dan ocak-kasım döneminde 5,6 milyon yolcu geçti",
@@ -3224,5 +3214,15 @@
   "topic": "Teknoloji",
   "source": "AA",
   "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/nobel-odullu-bilim-insani-geoffrey-hinton-yapay-zekayi-anlamanin-giderek-zorlastigini-soyledi/4171972"
+ },
+ {
+  "id": "2026-12-27-ramazan-imsakiye-2027",
+  "published_at": "2026-12-27T04:41:00Z",
+  "title": "2027 ramazan imsakiyeleri yayımlandı: İlk oruç 8 Şubat’ta",
+  "summary": "Diyanet İşleri Başkanlığı, Din İşleri Yüksek Kurulunun ülke ve şehirlere göre hazırladığı imsakiyeleri internette erişime açtı. Takvime göre 29 gün sürecek ramazanın ardından bayram 9-11 Mart’ta kutlanacak.",
+  "region": "Türkiye",
+  "topic": "Gündem",
+  "source": "TRT Haber, AA, Milliyet",
+  "source_url": "https://www.trthaber.com/haber/gundem/ramazan-imsakiyeleri-erisime-acildi-967996.html"
  }
 ]
