@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-10-fed-faiz-artisi",
-  "published_at": "2026-12-10T04:48:00Z",
-  "title": "Fed yılın son toplantısında faizi yüzde 4-4,25 aralığına çıkardı",
-  "summary": "ABD Merkez Bankası politika faizini oy birliğiyle 25 baz puan artırdı. Yetkililerin medyan tahmini, faizin 2027’de yüzde 4,6’ya çıkabileceğine işaret ediyor.",
-  "region": "Dünya",
-  "topic": "Ekonomi",
-  "source": "AA",
-  "source_url": "https://www.aa.com.tr/tr/ekonomi/fed-faiz-oranini-25-baz-puan-artirdi/4153605"
- },
- {
   "id": "2026-12-10-jwst-otegezegen-uydu-adayi",
   "published_at": "2026-12-10T05:49:00Z",
   "title": "James Webb, Güneş Sistemi dışındaki ilk uyduların izine rastlamış olabilir",
@@ -3232,5 +3222,15 @@
   "topic": "Ekonomi",
   "source": "Kıbrıs Postası",
   "source_url": "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n623707-kibris-turk-narenciye-ureticileri-birligi-baskani-ali-alioglu-oldu"
+ },
+ {
+  "id": "2026-12-27-acil-saglik-600-arac",
+  "published_at": "2026-12-27T15:41:00Z",
+  "title": "Acil sağlık filosuna 600 yeni ambulans ve UMKE aracı katılıyor",
+  "summary": "Sağlık Bakanlığı, 81 ilde görev yapacak 600 kara ambulansı ve UMKE aracını 28 Aralık’ta Ankara’daki törenle hizmete alıyor. Teslimle birlikte kara ambulansı sayısı 7 bini aşacak.",
+  "region": "Türkiye",
+  "topic": "Sağlık",
+  "source": "AA (Sağlık Bakanlığı)",
+  "source_url": "https://www.aa.com.tr/tr/gundem/turkiyenin-acil-saglik-filosuna-600-yeni-arac-katilacak/4172554"
  }
 ]
