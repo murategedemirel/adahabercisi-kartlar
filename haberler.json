@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-10-kktc-hava-don-hafif-yagmur",
-  "published_at": "2026-12-10T06:55:00Z",
-  "title": "KKTC’de sabah yer yer don, öğlen hafif yağmur bekleniyor",
-  "summary": "Meteoroloji Dairesi’ne göre ülke alçak basınç ve buna bağlı cephenin etkisinde; öğle saatlerinde bazı bölgelerde hafif yağmur görülebilir. Lefkoşa’da sıcaklık öğlen 16 dereceye çıkacak, en düşük değerin ise 4 derece olması bekleniyor.",
-  "region": "KKTC",
-  "topic": "Hava",
-  "source": "Meteoroloji Dairesi, Kıbrıs Gerçek",
-  "source_url": "https://www.kibrisgercek.com/kktcde-bugun-yer-yer-hafif-yagmur-bekleniyor"
- },
- {
   "id": "2026-12-10-tcmb-yilin-son-faiz-karari",
   "published_at": "2026-12-10T08:00:00Z",
   "title": "Merkez Bankası yılın son faiz kararını bugün 14.00’te açıklıyor",
@@ -3228,5 +3218,15 @@
   "topic": "Spor",
   "source": "Kıbrıs Postası",
   "source_url": "https://www.kibrispostasi.com/c41-SPOR/n623705-dogukan-ulactan-turkiye-sampiyonasinda-iki-kisisel-rekor"
+ },
+ {
+  "id": "2026-12-27-deneyap-bolu-sergi",
+  "published_at": "2026-12-27T17:41:00Z",
+  "title": "Bolulu öğrencilerden yangın uyaran bileklik ve sesle yön veren ayakkabı",
+  "summary": "DENEYAP Teknoloji Atölyesi’nin Bolu’daki final sergisinde 33 takımdan 135 ortaokul ve lise öğrencisi projelerini tanıttı. Sensörlü “ağaç bilekliği” yangını erken fark edip konumu ekiplere iletiyor; NFC etiketli ayakkabı ise görme engellilere bulundukları yeri sesle bildiriyor.",
+  "region": "Türkiye",
+  "topic": "Teknoloji",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/deneyap-ogrencilerinin-gelistirdigi-yenilikci-projeler-havacilik-ve-uzay-bilimleri-senliginde-sergilendi/4172498"
  }
 ]
