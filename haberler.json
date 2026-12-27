@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-09-sendikalar-uclu-zirve-ortak-cagri",
-  "published_at": "2026-12-09T13:48:00Z",
-  "title": "Kıbrıslı Türk ve Rum sendikalardan üçlü zirve öncesi ortak çağrı",
-  "summary": "KTÖS, KTAMS, DEV-İŞ ve PEO’nun da aralarında bulunduğu sekiz sendika, ara bölgedeki Dayanışma Evi’nde birlikte basın toplantısı yaptı. Sendikalar, New York’taki görüşme öncesinde BM Genel Sekreteri’nin müzakereleri yeniden başlatma çabasına destek verdi.",
-  "region": "KKTC",
-  "topic": "Gündem",
-  "source": "Haber Kıbrıs",
-  "source_url": "https://haberkibris.com/kibrisli-turk-ve-rum-sendikacilardan-uclu-gorusme-aciklamasi-1341-2026-12-09.html"
- },
- {
   "id": "2026-12-09-okul-sporlari-oyunlari-21-madalya",
   "published_at": "2026-12-09T14:47:00Z",
   "title": "Genç milliler Rio’daki okul oyunlarında 21 madalya kazandı",
@@ -3224,5 +3214,15 @@
   "topic": "Teknoloji",
   "source": "TRT Haber, AA",
   "source_url": "https://www.trthaber.com/haber/dunya/geespace-nesnelerin-interneti-uydularinin-yeni-grubunu-firlatti-968009.html"
+ },
+ {
+  "id": "2026-12-27-serbest-tuketici-limiti-2027",
+  "published_at": "2026-12-27T07:41:00Z",
+  "title": "Elektrikte serbest tüketici sınırı 2027’de 300 kWh’ye iniyor",
+  "summary": "EPDK Kurulu, 2026’da 500 kilovatsaat olan serbest tüketici limitini 2027 için 300 kilovatsaate çekti. Tüketimi bu sınırı aşan aboneler elektriği alacağı tedarikçiyi kendisi seçebiliyor.",
+  "region": "Türkiye",
+  "topic": "Ekonomi",
+  "source": "AA",
+  "source_url": "https://www.haberler.com/ekonomi/epdk-2027-de-elektrikte-serbest-tuketici-limitini-20565330-haberi/"
  }
 ]
