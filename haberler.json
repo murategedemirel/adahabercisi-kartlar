@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-09-guney-kibris-gayrimenkul-satislari-11-ay",
-  "published_at": "2026-12-09T17:46:00Z",
-  "title": "Güney Kıbrıs’ta 11 ayda 18.669 gayrimenkul satış sözleşmesi imzalandı",
-  "summary": "Tapu ve Kadastro Dairesi verilerine göre ocak-kasım döneminde sözleşme sayısı geçen yılın aynı dönemine kıyasla yüzde 13,5 arttı. Bu sözleşmelerin yaklaşık yüzde 41,6’sı yurt dışından alıcıları kapsıyor.",
-  "region": "Güney Kıbrıs",
-  "topic": "Ekonomi",
-  "source": "Cyprus Mail",
-  "source_url": "https://www.cyprus-mail.com/2026/12/09/foreign-buyers-snap-up-4-out-of-10-properties-in-cyprus"
- },
- {
   "id": "2026-12-09-istanbul-barajlari-yuzde-74-5",
   "published_at": "2026-12-09T18:41:00Z",
   "title": "İstanbul barajları aralıkta yüzde 74,5 dolulukla son 10 yılın zirvesinde",
@@ -3228,5 +3218,15 @@
   "topic": "Eğitim",
   "source": "AA (YÖK raporu)",
   "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/universitelerde-yapay-zeka-temali-proje-sayisi-4-bine-yaklasti/4172309"
+ },
+ {
+  "id": "2026-12-27-kktc-kuvvetli-yagis-uyarisi",
+  "published_at": "2026-12-27T11:41:00Z",
+  "title": "Meteoroloji uyardı: Gece boyunca metrekareye 50 kiloya varan yağış",
+  "summary": "Meteoroloji Dairesi, bugün 15.00’ten yarın sabah 06.00’ya kadar yer yer metrekareye 21-50 kilogram kuvvetli yağış bekliyor. Sel, taşkın, dolu, yıldırım ve sağanak anında sert rüzgâra karşı tedbir çağrısı yapıldı.",
+  "region": "KKTC",
+  "topic": "Hava",
+  "source": "Haber Kıbrıs (Meteoroloji Dairesi)",
+  "source_url": "https://haberkibris.com/meteoroloji-dairesinden-kuvvetli-yagis-uyarisi-1120-2026-12-27.html"
  }
 ]
