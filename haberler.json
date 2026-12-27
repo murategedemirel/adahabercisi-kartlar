@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-09-ercan-11-ayda-5-6-milyon-yolcu",
-  "published_at": "2026-12-09T11:48:00Z",
-  "title": "Ercan’dan ocak-kasım döneminde 5,6 milyon yolcu geçti",
-  "summary": "T&T Havalimanı İşletmeciliği’nin verilerine göre yolcu sayısı geçen yılın aynı dönemine kıyasla yüzde 5,83 artarak 5 milyon 603 bin 979’a çıktı. Uçak trafiği de yüzde 6,87 yükselişle 36 bin 706 sefere ulaştı.",
-  "region": "KKTC",
-  "topic": "Ekonomi",
-  "source": "Kıbrıs Gerçek, Kıbrıs Genç TV",
-  "source_url": "https://www.kibrisgercek.com/ercan-havalimani-11-ayda-56-milyon-yolcuya-hizmet-verdi"
- },
- {
   "id": "2026-12-09-avustralya-okullarda-akilli-gozluk-yasagi",
   "published_at": "2026-12-09T12:43:00Z",
   "title": "Avustralya’da bir eyalet okullarda akıllı gözlüğü yasaklıyor",
@@ -3224,5 +3214,15 @@
   "topic": "Gündem",
   "source": "TRT Haber, AA, Milliyet",
   "source_url": "https://www.trthaber.com/haber/gundem/ramazan-imsakiyeleri-erisime-acildi-967996.html"
+ },
+ {
+  "id": "2026-12-27-satranc-istanbul-ilk-gun",
+  "published_at": "2026-12-27T05:41:00Z",
+  "title": "Dünya hızlı satranç şampiyonası İstanbul’da: Carlsen ilk günü 5. bitirdi",
+  "summary": "Türkiye’nin ilk kez ev sahipliği yaptığı şampiyona, Bakırköy’deki WOW Kongre Merkezi’nde 30 Aralık’a kadar sürecek. Açık kategoride 5 tur oynanan ilk günde son şampiyon Magnus Carlsen 4 puan topladı; Türk oyuncular arasında en iyi sıra 3 puanla 48. olan Vahap Şanal’ın.",
+  "region": "Dünya",
+  "topic": "Spor",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/spor/dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ilk-gun-tamamlandi/4172095"
  }
 ]
