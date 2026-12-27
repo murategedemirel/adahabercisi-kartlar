@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-09-lau-cezerifest-ilk-10",
-  "published_at": "2026-12-09T19:43:00Z",
-  "title": "LAÜ öğrencilerinin akıllı arı kovanı CezeriFest’te ilk 10’a girdi",
-  "summary": "Lefke Avrupa Üniversitesi’nin UrbANiK takımı, TİKA’nın Ankara’daki 3D tasarım yarışmasında 40 takım arasından finale kaldı. Kent parkları için tasarlanan kovan, elektrik kullanmadan iç sıcaklığı 34,5–35,5 °C’de tutuyor.",
-  "region": "KKTC",
-  "topic": "Eğitim",
-  "source": "Haber Kıbrıs",
-  "source_url": "https://haberkibris.com/lau-urbanik-takimi-cezerifest-2026da-ilk-10a-girdi-1558-2026-12-09.html"
- },
- {
   "id": "2026-12-09-guney-kibris-butce-fazlasi-10-ay",
   "published_at": "2026-12-09T20:52:00Z",
   "title": "Güney Kıbrıs’ın bütçe fazlası 10 ayda 1,54 milyar euroya çıktı",
@@ -3228,5 +3218,19 @@
   "topic": "Gündem",
   "source": "Kıbrıs Postası (Fileleftheros)",
   "source_url": "https://www.kibrispostasi.com/c58-GUNEY_KIBRIS/n623725-hristodulidis-guterrese-mektubunda-taleplerini-siraladi-yakinlasmalar-listesi-tek-zemin-olmali"
+ },
+ {
+  "id": "2026-12-27-muzelere-11-bin-300-eser",
+  "published_at": "2026-12-27T13:41:00Z",
+  "title": "2026’da 795 kazı yapıldı, müzelere 11 bin 300 eser girdi",
+  "summary": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, yıl boyunca süren arkeolojik çalışmaların bilançosunu paylaştı. Sivas Kayalıpınar’da bulunan 131 çivi yazılı tablet ve parçayla buradaki Hitit arşivi 184’e ulaştı.",
+  "region": "Türkiye",
+  "topic": "Kültür",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/kultur/muzelere-bu-yil-11-bin-300-eser-kazandirildi/4172316",
+  "quote": "2026'da 795 arkeolojik kazı ve araştırma gerçekleştirdik, müzelerimize 11 bin 300 eser kazandırdık.",
+  "quote_by": "Mehmet Nuri Ersoy",
+  "quote_role": "Kültür ve Turizm Bakanı",
+  "quote_where": "sosyal medya paylaşımı"
  }
 ]
