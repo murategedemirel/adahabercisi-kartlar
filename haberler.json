@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-10-met-office-2027-sicaklik-rekoru",
-  "published_at": "2026-12-10T20:41:00Z",
-  "title": "Met Office: 2027 büyük olasılıkla kayıtların en sıcak yılı olacak",
-  "summary": "İngiltere Meteoroloji Ofisi, güçlenen El Niño ile 2027’de dünya ortalamasının 1850-1900 dönemine göre yaklaşık 1,7°C yüksek seyredeceğini öngörüyor. Mevcut rekor, 1,5°C eşiğini aşan ilk yıl olan 2024’te.",
-  "region": "Dünya",
-  "topic": "İklim",
-  "source": "Reuters",
-  "source_url": "https://cyprus-mail.com/2026/12/10/earth-faces-a-near-certain-heat-record-in-2027-as-el-nino-intensifies-met-office-warns",
-  "quote": "Mevcut El Niño, gözlem kayıtlarındaki en güçlü olay.",
-  "quote_by": "Adam Scaife",
-  "quote_role": "Met Office uzun vadeli tahmin sorumlusu",
-  "quote_where": "Reuters'a açıklama (çeviri)"
- },
- {
   "id": "2026-12-11-uclu-zirve-gecis-noktalari",
   "published_at": "2026-12-11T04:47:00Z",
   "title": "New York’taki üçlü zirveden iki yeni geçiş noktası kararı çıktı",
@@ -3240,5 +3226,15 @@
   "topic": "Teknoloji",
   "source": "Kıbrıs Postası (Alithia)",
   "source_url": "https://www.kibrispostasi.com/c58-GUNEY_KIBRIS/n623773-guney-kibrista-siber-saldiri-alarmi-bankanin-bes-dijital-kanali-durduruldu"
+ },
+ {
+  "id": "2026-12-28-turkiye-kupasi-son-16",
+  "published_at": "2026-12-28T14:41:00Z",
+  "title": "Türkiye Kupası’nda son 16 turu 12-14 Ocak’ta oynanacak",
+  "summary": "TFF’nin açıkladığı programa göre Galatasaray 12 Ocak’ta Gaziantep FK deplasmanına gidecek. Fenerbahçe 13 Ocak’ta Kocaelispor’u ağırlarken Beşiktaş 14 Ocak’ta Kasımpaşa ile karşılaşacak.",
+  "region": "Türkiye",
+  "topic": "Spor",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/spor/ziraat-turkiye-kupasinda-son-16-turu-maclarinin-programi-aciklandi/4173640"
  }
 ]
