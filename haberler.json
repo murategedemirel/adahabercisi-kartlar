@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-10-japonya-ucus-iptalleri",
-  "published_at": "2026-12-10T15:41:00Z",
-  "title": "Japonya’da sistem arızası 110’dan fazla uçuşu iptal ettirdi",
-  "summary": "Check-in ve bagaj sistemlerindeki arıza, aralarında JAL ve ANA’nın da olduğu 5 havayolunu etkiledi; yaklaşık 14 bin yolcu mağdur oldu. Sistemi sağlayan Amadeus, sorunun siber saldırı değil yapılandırma değişikliği olduğunu açıkladı.",
-  "region": "Dünya",
-  "topic": "Gündem",
-  "source": "TRT Haber (Independent)",
-  "source_url": "https://www.trthaber.com/haber/dunya/japonya-genelinde-ucuslar-yazilim-sirketindeki-kesintinin-ardindan-iptal-edildi-966035.html"
- },
- {
   "id": "2026-12-10-gazimagusa-aylik-sanat-bulusmalari",
   "published_at": "2026-12-10T16:41:00Z",
   "title": "Gazimağusa’da KTÖS Lokali her ay sanat buluşmalarına ev sahipliği yapacak",
@@ -3244,5 +3234,19 @@
   "quote_by": "Firuz Bağlıkaya",
   "quote_role": "TÜRSAB Başkanı",
   "quote_where": "AA Finans Masası"
+ },
+ {
+  "id": "2026-12-28-turksat-6a-ikinci-yil",
+  "published_at": "2026-12-28T09:41:00Z",
+  "title": "Türksat 6A görevdeki ikinci yılında 732 tur tamamladı",
+  "summary": "Yerlilik oranı yüzde 80’i aşan uydu, 28 Aralık 2024’te 42 derece doğudaki yörüngesine yerleşmişti. Uydunun kapsama alanı Pakistan’dan Endonezya’ya Güney Asya’ya uzandı.",
+  "region": "Türkiye",
+  "topic": "Bilim",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/turksat-6a-iki-yilda-dunyanin-cevresinde-732-tur-atti/4173089",
+  "quote": "Türksat 6A ile Türkiye'nin uydu haberleşme hizmetlerinin kapsama alanı Güney Asya'ya genişledi.",
+  "quote_by": "Abdulkadir Uraloğlu",
+  "quote_role": "Ulaştırma ve Altyapı Bakanı",
+  "quote_where": "yazılı açıklama"
  }
 ]
