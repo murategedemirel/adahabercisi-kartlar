@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-10-gazimagusa-aylik-sanat-bulusmalari",
-  "published_at": "2026-12-10T16:41:00Z",
-  "title": "Gazimağusa’da KTÖS Lokali her ay sanat buluşmalarına ev sahipliği yapacak",
-  "summary": "Farklı disiplinlerden sanatçıları bir araya getirecek aylık buluşmaların ilki 17 Aralık Perşembe saat 19.00’da yapılacak. İlk buluşmaya 7 Bent Kadın Şiir Grubu da katkı sunacak.",
-  "region": "KKTC",
-  "topic": "Kültür",
-  "source": "Kıbrıs Postası",
-  "source_url": "https://www.kibrispostasi.com/c88-GAZIMAGUSA/n622439-gazimagusada-her-ay-sanat-bulusmalari-duzenlenecek"
- },
- {
   "id": "2026-12-10-turk-kadin-fizikciler-ilk-100",
   "published_at": "2026-12-10T17:52:00Z",
   "title": "Dört Türk kadın fizikçi dünyanın ilk 100 bilim insanı listesinde",
@@ -3248,5 +3238,15 @@
   "quote_by": "Abdulkadir Uraloğlu",
   "quote_role": "Ulaştırma ve Altyapı Bakanı",
   "quote_where": "yazılı açıklama"
+ },
+ {
+  "id": "2026-12-28-kiyi-emniyeti-96-isci",
+  "published_at": "2026-12-28T10:41:00Z",
+  "title": "Kıyı Emniyeti 96 daimi işçi alacak",
+  "summary": "İkinci kaptan, ikinci mühendis, gemici ve yağcı kadrolarının her biri için 24 kişi alınacak; başvurular İŞKUR üzerinden yapılıyor. Gemici ve yağcı adayları noter kurasıyla, kaptan ve mühendis adayları sınavla belirlenecek.",
+  "region": "Türkiye",
+  "topic": "İstihdam",
+  "source": "TRT Haber, AA",
+  "source_url": "https://www.trthaber.com/haber/turkiye/kiyi-emniyeti-96-isci-alacak-968077.html"
  }
 ]
