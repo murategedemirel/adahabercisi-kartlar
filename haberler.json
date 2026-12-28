@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-10-nijer-altin-uretimi",
-  "published_at": "2026-12-10T18:54:00Z",
-  "title": "Türkiye, yurt dışındaki ilk kamu altın üretimine Nijer’de başladı",
-  "summary": "Niamey’nin yaklaşık 120 km kuzeybatısındaki Liptako bölgesinde kurulan tesis törenle açıldı. Sahada yaklaşık 450 kişi çalışıyor ve ekipmanın neredeyse yüzde 90’ı Türk menşeli.",
-  "region": "Türkiye",
-  "topic": "Ekonomi",
-  "source": "TRT Haber, AA",
-  "source_url": "https://www.trthaber.com/haber/ekonomi/bakan-bayraktar-turkiyenin-yurt-disinda-kamu-eliyle-gerceklestirdigi-ilk-altin-uretimi-nijerde-966101.html",
-  "quote": "Hedefimiz 1 milyon onsun üzerinde altın üretmek",
-  "quote_by": "Alparslan Bayraktar",
-  "quote_role": "Enerji ve Tabii Kaynaklar Bakanı",
-  "quote_where": "Niamey'deki açılış töreni (AA)"
- },
- {
   "id": "2026-12-10-lefkosa-aritilmis-su-tarim",
   "published_at": "2026-12-10T19:41:00Z",
   "title": "Lefkoşa’nın iki yakasında arıtılmış su tarlalara taşınacak",
@@ -3244,5 +3230,19 @@
   "topic": "Hava",
   "source": "Gündem Kıbrıs (Meteoroloji Dairesi)",
   "source_url": "https://www.gundemkibris.com/en-fazla-yagis-sipahiye-dustu-1"
+ },
+ {
+  "id": "2026-12-28-uyuyan-kadin-fantasporto",
+  "published_at": "2026-12-28T12:41:00Z",
+  "title": "Yapay zekâyla üretilen “Uyuyan Kadın” Fantasporto’da yarışacak",
+  "summary": "Gizem Avcıoğlu’nun iki yılda, 50 binden fazla plandan kurguladığı film, Portekiz’deki 47. Fantasporto’nun Yönetmenler Haftası’na seçildi. Festival 26 Şubat-7 Mart’ta yapılacak; film 2027 ilkbaharında Türkiye’de vizyona girecek.",
+  "region": "Türkiye",
+  "topic": "Kültür",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/kultur/turk-yapay-zeka-filmi-uyuyan-kadin-47-fantasportoda-yarisacak/4173306",
+  "quote": "Bir filmin sanatsal değerini hangi araçla yapıldığı değil filmin kendisi belirler.",
+  "quote_by": "Gizem Avcıoğlu",
+  "quote_role": "yönetmen",
+  "quote_where": "AA"
  }
 ]
