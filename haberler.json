@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-11-fdic-sabitcoin-kurali",
-  "published_at": "2026-12-11T06:41:00Z",
-  "title": "ABD’de sabitcoin kuralları netleşiyor: FDIC nihai düzenlemeyi onayladı",
-  "summary": "FDIC yönetim kurulu, GENIUS Yasası’nın dolar sabitcoinlerine dair şartlarını uygulayan nihai kuralı kabul etti; denetlediği bankaların iştirakleri bu çerçevede sabitcoin çıkarabilecek. Rezervler için tutulan mevduat, sabitcoin sahiplerine doğrudan sigorta sağlamayacak; kuralın 18 Ocak’ta yürürlüğe girmesi bekleniyor.",
-  "region": "Dünya",
-  "topic": "Ekonomi",
-  "source": "AA",
-  "source_url": "https://www.aa.com.tr/tr/ekonomi/abdde-fdic-genius-yasasi-kapsamindaki-sabitcoin-duzenlemesini-onayladi/4155037"
- },
- {
   "id": "2026-12-11-erhurman-game-changer-onerisi",
   "published_at": "2026-12-11T08:00:00Z",
   "title": "Erhürman “game changer” önerisini ilk kez açıkladı: Ticarete karşılık liman",
@@ -3228,5 +3218,19 @@
   "topic": "Toplum",
   "source": "Kıbrıs Postası (Politis, Eurostat)",
   "source_url": "https://www.kibrispostasi.com/c58-GUNEY_KIBRIS/n623762-guney-kibris-nufusuna-oranla-en-fazla-ukraynalinin-yasadigi-ikinci-ab-ulkesi-27-bin-430-kisi-bulunuyor"
+ },
+ {
+  "id": "2026-12-28-copernicus-2026-sicak-yil",
+  "published_at": "2026-12-28T17:41:00Z",
+  "title": "Copernicus: 2026, kayıtların en sıcak ikinci yılı olmaya aday",
+  "summary": "Kasım 2026, sanayi öncesi döneme göre 2°C’den fazla sıcak geçen ilk ay olarak kayda geçti. İngiltere Meteoroloji Ofisi, 2027’de ortalamanın 1,7°C yukarıda seyredip 2024 rekorunu geçmesini bekliyor.",
+  "region": "Dünya",
+  "topic": "Bilim",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/en/world/year-ender-climate-overshoot-comes-into-focus-as-scientists-warn-of-hotter-2027/4173907",
+  "quote": "Isınmadaki her artış ve eşiğin aşıldığı her yıl, kritik dönüm noktalarını geçme riskini artırıyor.",
+  "quote_by": "Alexandra Jahn",
+  "quote_role": "Climate Analytics Yer Sistemi Bilimi Başkanı",
+  "quote_where": "AA (çeviri)"
  }
 ]
