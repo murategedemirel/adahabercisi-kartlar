@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-11-mars-yasanabilirlik-pencereleri",
-  "published_at": "2026-12-11T08:41:00Z",
-  "title": "Mars’ta yaşama elverişli dönemler sanılandan çok kez açılıp kapanmış",
-  "summary": "Science’ta yayımlanan derlemeye göre Mars, en az ilk 2 milyar yılında nehir, göl ve yeraltı suyu gibi bir düzineden fazla yaşanabilir ortama tekrar tekrar sahne oldu. Bazı modeller, az miktarda karın yaklaşık 500 bin yıl önce bile erimiş olabileceğini gösteriyor.",
-  "region": "Dünya",
-  "topic": "Bilim",
-  "source": "TRT Haber, SciTechDaily",
-  "source_url": "https://www.trthaber.com/haber/bilim-teknoloji/mars-tamamen-olu-bir-gezegen-olmayabilir-966171.html"
- },
- {
   "id": "2026-12-11-ankara-kar-okullar-tatil",
   "published_at": "2026-12-11T09:41:00Z",
   "title": "Ankara’da kar yağışı başladı, okullar bir gün tatil edildi",
@@ -3228,5 +3218,15 @@
   "topic": "Kültür",
   "source": "Kıbrıs Postası",
   "source_url": "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n623819-ayse-turala-2026-kibatek-turk-diline-hizmet-odulu"
+ },
+ {
+  "id": "2026-12-28-belcika-solunum-yolu-yatislari",
+  "published_at": "2026-12-28T19:41:00Z",
+  "title": "Belçika’da solunum yolu enfeksiyonu yatışları kırmızı eşiği aştı",
+  "summary": "Sciensano verilerine göre 20 Aralık’ta biten haftada ağır solunum yolu enfeksiyonu yatışları 100 binde 24,5’ten 27,5’e çıktı. Kırmızı alarm eşiği 23,2 iken genel uyarı seviyesi turuncuda kalıyor.",
+  "region": "Dünya",
+  "topic": "Sağlık",
+  "source": "TRT Haber, AA",
+  "source_url": "https://www.trthaber.com/haber/dunya/belcikada-grip-covid-19-ve-rsvnin-ayni-donemde-yayilmasi-saglik-sistemini-zorluyor-968151.html"
  }
 ]
