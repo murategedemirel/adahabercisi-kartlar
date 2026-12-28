@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-10-tcmb-faiz-sabit-36",
-  "published_at": "2026-12-10T11:47:00Z",
-  "title": "Merkez Bankası politika faizini yüzde 36’da sabit bıraktı",
-  "summary": "Yılın son PPK toplantısında gecelik borç verme faizi yüzde 39, borçlanma faizi yüzde 34,5’te tutuldu. Kurul, enflasyon görünümü belirgin ve kalıcı biçimde bozulursa politikanın sıkılaştırılacağını bildirdi.",
-  "region": "Türkiye",
-  "topic": "Ekonomi",
-  "source": "Forbes Türkiye",
-  "source_url": "https://www.forbes.com.tr/ekonomi/merkez-bankasi-yilin-son-toplantisinda-politika-faizini-yuzde-36-da-sabit-tuttu"
- },
- {
   "id": "2026-12-10-alperen-menc-yuzme",
   "published_at": "2026-12-10T13:00:00Z",
   "title": "Down sendromlu yüzücü Alperen Menç’in gözü altın madalyada",
@@ -3236,5 +3226,19 @@
   "quote_by": "Mustafa Tümer",
   "quote_role": "Evkaf Müdürü",
   "quote_where": "İHA"
+ },
+ {
+  "id": "2026-12-28-trump-cip-ihracat-yasasi",
+  "published_at": "2026-12-28T05:41:00Z",
+  "title": "Trump, çip ihracatı kısıtlamalarını imzasız yasalaştıracak",
+  "summary": "Senato’nun oybirliğiyle, Temsilciler Meclisi’nin 331’e 0 oyla kabul ettiği tasarı, gelişmiş yapay zekâ çiplerinin Çin’e ulaşmasını engellemeyi amaçlıyor. Trump düzenlemenin ABD-Çin ilişkilerine ve çiftçilere zarar vereceğini savunsa da yasalaşmasına izin verecek.",
+  "region": "Dünya",
+  "topic": "Ekonomi",
+  "source": "TRT Haber, AA",
+  "source_url": "https://www.trthaber.com/haber/dunya/trump-cip-ihracatina-yonelik-kisitlamalari-sikilastiran-yasa-tasarisini-imzalamayacak-968063.html",
+  "quote": "İlerlemesine izin vereceğim ancak imzalamayacağım.",
+  "quote_by": "Donald Trump",
+  "quote_role": "ABD Başkanı",
+  "quote_where": "Truth Social paylaşımı (çeviri)"
  }
 ]
