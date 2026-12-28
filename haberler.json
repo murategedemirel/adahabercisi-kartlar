@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-10-turk-kadin-fizikciler-ilk-100",
-  "published_at": "2026-12-10T17:52:00Z",
-  "title": "Dört Türk kadın fizikçi dünyanın ilk 100 bilim insanı listesinde",
-  "summary": "AD Scientific Index 2027 sıralamasında Hatice Duran Yıldız 10., Aysel Kayış Topaksu 29., Deniz Sunar Çerçi 50., Gülsen Önengüt 73. oldu. Dördü de CERN deneylerinde çalışıyor; Türkiye ülkeler arasında 6. sırada.",
-  "region": "Türkiye",
-  "topic": "Bilim",
-  "source": "AA, TRT Haber",
-  "source_url": "https://www.trthaber.com/haber/bilim-teknoloji/4-turk-fizikci-dunya-listesinde-ilk-100e-girdi-966097.html",
-  "quote": "Kendinize inanın ve merakınıza güvenin.",
-  "quote_by": "Hatice Duran Yıldız",
-  "quote_role": "Prof. Dr., Ankara Üniversitesi Hızlandırıcı Teknolojileri Enstitüsü",
-  "quote_where": "AA'ya açıklama"
- },
- {
   "id": "2026-12-10-nijer-altin-uretimi",
   "published_at": "2026-12-10T18:54:00Z",
   "title": "Türkiye, yurt dışındaki ilk kamu altın üretimine Nijer’de başladı",
@@ -3248,5 +3234,15 @@
   "topic": "İstihdam",
   "source": "TRT Haber, AA",
   "source_url": "https://www.trthaber.com/haber/turkiye/kiyi-emniyeti-96-isci-alacak-968077.html"
+ },
+ {
+  "id": "2026-12-28-sipahi-yagis-25-kg",
+  "published_at": "2026-12-28T11:41:00Z",
+  "title": "Son 24 saatin yağış lideri Sipahi oldu",
+  "summary": "Meteoroloji Dairesi’ne göre dün 08.00’den bu sabah 08.00’e kadar en çok yağış metrekareye 25 kilogramla Sipahi’de ölçüldü. Boğaz 22, Yenierenköy ve Beylerbeyi 21 kilogramla onu izledi.",
+  "region": "KKTC",
+  "topic": "Hava",
+  "source": "Gündem Kıbrıs (Meteoroloji Dairesi)",
+  "source_url": "https://www.gundemkibris.com/en-fazla-yagis-sipahiye-dustu-1"
  }
 ]
