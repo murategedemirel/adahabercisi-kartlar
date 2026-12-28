@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-10-alperen-menc-yuzme",
-  "published_at": "2026-12-10T13:00:00Z",
-  "title": "Down sendromlu yüzücü Alperen Menç’in gözü altın madalyada",
-  "summary": "24 yaşındaki milli sporcu, Portekiz’deki Down Sendromlular Dünya Yüzme Şampiyonası’nda 50 metre kelebekte üçüncü oldu. 150’den fazla altın madalyası bulunan Menç, günde iki saat çalışıyor.",
-  "region": "Türkiye",
-  "topic": "Spor",
-  "source": "AA",
-  "source_url": "https://www.aa.com.tr/tr/spor/down-sendromlu-yuzucu-alperen-mencin-yeni-hedefi-avrupa-ve-dunya-sampiyonlugu/4154146",
-  "quote": "Hedefim çok büyük, bir dahakine altın madalya alıp Milli Marşı okutmak…",
-  "quote_by": "Alperen Menç",
-  "quote_role": "milli yüzücü",
-  "quote_where": "AA"
- },
- {
   "id": "2026-12-10-ab-urun-pasaportu",
   "published_at": "2026-12-10T13:52:00Z",
   "title": "AB, internetten satılan ürünlere dijital pasaport denetimi getiriyor",
@@ -3240,5 +3226,19 @@
   "quote_by": "Donald Trump",
   "quote_role": "ABD Başkanı",
   "quote_where": "Truth Social paylaşımı (çeviri)"
+ },
+ {
+  "id": "2026-12-28-tekin-ara-tatil",
+  "published_at": "2026-12-28T06:41:00Z",
+  "title": "Tekin: Ara tatillerin kaldırılması şimdilik gündemde değil",
+  "summary": "Milli Eğitim Bakanı Yusuf Tekin, ara tatil takviminde ve LGS-YKS sisteminde değişiklik planlanmadığını söyledi. Bakan, 2027’de Milli Eğitim Akademisi’ne 15 bin öğretmen adayı alınacağını açıkladı.",
+  "region": "Türkiye",
+  "topic": "Eğitim",
+  "source": "TRT Haber, AA",
+  "source_url": "https://www.trthaber.com/haber/gundem/bakan-tekin-su-an-icin-ara-tatilleri-kaldirmak-gundemimizde-yok-968059.html",
+  "quote": "Sınav sisteminde herhangi bir değişiklik yok. Değişen tek şey, müfredata göre soru.",
+  "quote_by": "Yusuf Tekin",
+  "quote_role": "Milli Eğitim Bakanı",
+  "quote_where": "Ülke TV canlı yayını"
  }
 ]
