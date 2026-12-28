@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-11-trabzonspor-jablonec-2-0",
-  "published_at": "2026-12-11T05:48:00Z",
-  "title": "Trabzonspor, Jablonec’i 2-0 geçip 12 puana ulaştı",
-  "summary": "Konferans Ligi’nin 5. haftasında Onuachu 34’te kafayla, Fabinho 90+2’de penaltıdan gol attı. Bordo-mavililer beş maçta dördüncü galibiyetini aldı.",
-  "region": "Türkiye",
-  "topic": "Spor",
-  "source": "AA",
-  "source_url": "https://www.aa.com.tr/tr/spor/trabzonspor-uefa-konferans-liginde-ilk-8-yolunda/4155047",
-  "quote": "Herkes iyi performanslar göstermeye, takım için mücadele etmeye çalışıyor.",
-  "quote_by": "Thomas Reis",
-  "quote_role": "Trabzonspor Teknik Direktörü",
-  "quote_where": "maç sonrası açıklama"
- },
- {
   "id": "2026-12-11-fdic-sabitcoin-kurali",
   "published_at": "2026-12-11T06:41:00Z",
   "title": "ABD’de sabitcoin kuralları netleşiyor: FDIC nihai düzenlemeyi onayladı",
@@ -3232,5 +3218,15 @@
   "topic": "Ekonomi",
   "source": "Kıbrıs Postası",
   "source_url": "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n623687-2027-yilbasi-sofrasi-20-bin-tlye-dayandi-evde-kutlamak-bile-luks-oldu"
+ },
+ {
+  "id": "2026-12-28-guney-kibris-ukraynali-nufus",
+  "published_at": "2026-12-28T16:41:00Z",
+  "title": "Güney Kıbrıs’ta geçici korumadaki Ukraynalı sayısı 27 bin 430",
+  "summary": "Eurostat verilerine göre Güney Kıbrıs, nüfusuna oranla en çok Ukraynalının yaşadığı ikinci AB ülkesi. Bu sıralamada ilk yerde Slovakya bulunuyor.",
+  "region": "Güney Kıbrıs",
+  "topic": "Toplum",
+  "source": "Kıbrıs Postası (Politis, Eurostat)",
+  "source_url": "https://www.kibrispostasi.com/c58-GUNEY_KIBRIS/n623762-guney-kibris-nufusuna-oranla-en-fazla-ukraynalinin-yasadigi-ikinci-ab-ulkesi-27-bin-430-kisi-bulunuyor"
  }
 ]
