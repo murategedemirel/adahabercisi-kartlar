@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-10-erhurman-new-york-uclu-zirve",
-  "published_at": "2026-12-10T14:41:00Z",
-  "title": "Erhürman, Guterres ve Hristodulidis ile New York’ta üçlü zirvede",
-  "summary": "Cumhurbaşkanı Tufan Erhürman, zirveden önce BM Genel Sekreteri Guterres ile baş başa görüşecek; üçlü toplantı Kıbrıs saatiyle 01.10–02.40 arasında yapılacak. Ardından liderler akşam yemeğinde buluşacak, Erhürman’ın cumartesi adaya dönmesi bekleniyor.",
-  "region": "KKTC",
-  "topic": "Gündem",
-  "source": "Kıbrıs Postası",
-  "source_url": "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n622441-cumhurbaskani-erhurman-uclu-zirve-icin-new-yorkta-01100240-arasinda-gorusulecek"
- },
- {
   "id": "2026-12-10-japonya-ucus-iptalleri",
   "published_at": "2026-12-10T15:41:00Z",
   "title": "Japonya’da sistem arızası 110’dan fazla uçuşu iptal ettirdi",
@@ -3240,5 +3230,19 @@
   "topic": "Teknoloji",
   "source": "AA",
   "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/google-gemininin-kriptografik-yontemlerin-guvenligini-zayiflatmak-icin-kullanimini-kisitlayacak/4172829"
+ },
+ {
+  "id": "2026-12-28-tursab-turizm-birincilik-hedefi",
+  "published_at": "2026-12-28T08:41:00Z",
+  "title": "TÜRSAB’ın 10 yıllık hedefi: Turizmde dünya birinciliği",
+  "summary": "TÜRSAB Başkanı Firuz Bağlıkaya, Türkiye’nin yaklaşık 53 milyon yabancı ziyaretçi ve 65 milyar dolar civarında turizm geliri düzeyine ulaştığını söyledi. Bağlıkaya’ya göre yasal komisyon oranı yüzde 17 iken yabancı platformlar yüzde 35-40 alıyor.",
+  "region": "Türkiye",
+  "topic": "Ekonomi",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/ekonomi/turkiye-seyahat-acentalari-birligi-baskani-baglikaya-rakiplerimizle-rekabet-edebilecek-gucteyiz/4173110",
+  "quote": "Hedefimizin bundan sonraki 10 yılda kesinlikle birincilik olması lazım.",
+  "quote_by": "Firuz Bağlıkaya",
+  "quote_role": "TÜRSAB Başkanı",
+  "quote_where": "AA Finans Masası"
  }
 ]
