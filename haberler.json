@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-11-ankara-kar-okullar-tatil",
-  "published_at": "2026-12-11T09:41:00Z",
-  "title": "Ankara’da kar yağışı başladı, okullar bir gün tatil edildi",
-  "summary": "Gece başlayan kar sabah yüksek kesimleri beyaza bürüdü; Meteoroloji kentin kuzeyinde yoğun kar ve buzlanma uyarısı yaptı. Valilik okullarda eğitime bir gün ara verirken bazı kamu personeline idari izin tanıdı.",
-  "region": "Türkiye",
-  "topic": "Hava",
-  "source": "Kıbrıs Postası",
-  "source_url": "https://www.kibrispostasi.com/c36-TURKIYE/n622526-ankarada-kar-etkili-oluyor"
- },
- {
   "id": "2026-12-11-bellapais-kadinlar-sergisi",
   "published_at": "2026-12-11T10:52:00Z",
   "title": "Bellapais Manastırı’nda kadınların kültürel mirası 55 fotoğrafta",
@@ -3228,5 +3218,15 @@
   "topic": "Sağlık",
   "source": "TRT Haber, AA",
   "source_url": "https://www.trthaber.com/haber/dunya/belcikada-grip-covid-19-ve-rsvnin-ayni-donemde-yayilmasi-saglik-sistemini-zorluyor-968151.html"
+ },
+ {
+  "id": "2026-12-28-borsa-gunu-dususle-kapatti",
+  "published_at": "2026-12-28T20:41:00Z",
+  "title": "Borsa İstanbul günü yüzde 0,27 düşüşle 11.043 puanda kapattı",
+  "summary": "BIST 100 endeksi 30,17 puan gerileyerek 11.043,34 puana indi, toplam işlem hacmi 96,5 milyar lira oldu. Bankacılık endeksi yüzde 0,65, holding endeksi yüzde 2,04 değer kaybederken spor sektörü yüzde 6,73 ile en çok kazandıran oldu.",
+  "region": "Türkiye",
+  "topic": "Ekonomi",
+  "source": "Kıbrıs Postası",
+  "source_url": "https://www.kibrispostasi.com/c50-EKONOMI/n623825-borsa-gunu-dususle-tamamladi"
  }
 ]
