@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-10-lefkosa-aritilmis-su-tarim",
-  "published_at": "2026-12-10T19:41:00Z",
-  "title": "Lefkoşa’nın iki yakasında arıtılmış su tarlalara taşınacak",
-  "summary": "1980’de yapılan birinci kanalizasyon hattı yenilendi, aynı güzergâha arıtılmış suyu tarıma götürecek iletim hattı döşendi. Proje, Harmancı ile Yorgacis’in ortak çalışmasıyla şimdi pompa sistemlerinin kurulması aşamasında.",
-  "region": "KKTC",
-  "topic": "Çevre",
-  "source": "Haber Kıbrıs, Kıbrıs Gerçek",
-  "source_url": "https://haberkibris.com/lefkosada-40-yillik-hayal-gercege-donusuyor-1248-2026-12-10.html",
-  "quote": "Bugün 40 yıllık bir rüya daha gerçeğe dönüyor.",
-  "quote_by": "Mehmet Harmancı",
-  "quote_role": "Lefkoşa Türk Belediyesi Başkanı",
-  "quote_where": "sosyal medya açıklaması"
- },
- {
   "id": "2026-12-10-met-office-2027-sicaklik-rekoru",
   "published_at": "2026-12-10T20:41:00Z",
   "title": "Met Office: 2027 büyük olasılıkla kayıtların en sıcak yılı olacak",
@@ -3244,5 +3230,15 @@
   "quote_by": "Gizem Avcıoğlu",
   "quote_role": "yönetmen",
   "quote_where": "AA"
+ },
+ {
+  "id": "2026-12-28-bank-of-cyprus-dijital-kanal",
+  "published_at": "2026-12-28T13:41:00Z",
+  "title": "Bank of Cyprus, şüpheli hareket sonrası 5 dijital kanalını geçici kapattı",
+  "summary": "Alithia’ya dayanan habere göre bankanın sistemlerinde şüpheli bir hareket fark edildi ve beş dijital kanal geçici olarak durduruldu. Banka, herhangi bir veri sızıntısı yaşanmadığını açıkladı.",
+  "region": "Güney Kıbrıs",
+  "topic": "Teknoloji",
+  "source": "Kıbrıs Postası (Alithia)",
+  "source_url": "https://www.kibrispostasi.com/c58-GUNEY_KIBRIS/n623773-guney-kibrista-siber-saldiri-alarmi-bankanin-bes-dijital-kanali-durduruldu"
  }
 ]
