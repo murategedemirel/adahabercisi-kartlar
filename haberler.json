@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-11-kaspersky-otonom-yapay-zeka-saldiri",
-  "published_at": "2026-12-11T12:41:00Z",
-  "title": "Kaspersky: İnsansız yapay zekâ saldırıları çoğalacak",
-  "summary": "Eugene Kaspersky, Dubai’deki GITEX Global’de bilgisayar korsanlarının yapay zekâyı tamamen otomatik saldırılarda daha çok kullanacağını söyledi. Şirket, iç yapay zekâ altyapısını dış bulut modellerinden ayıran “AI Firewall” ürününü tanıttı.",
-  "region": "Dünya",
-  "topic": "Teknoloji",
-  "source": "AA",
-  "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/kasperskyden-insan-mudahalesiz-yapay-zeka-saldirisi-uyarisi/4155403"
- },
- {
   "id": "2026-12-11-guney-kibris-ticaret-acigi-ekim",
   "published_at": "2026-12-11T13:41:00Z",
   "title": "Güney Kıbrıs’ın ticaret açığı 10 ayda 7,7 milyar euroya çıktı",
@@ -3236,5 +3226,15 @@
   "quote_by": "Elvan Kuzucu Hıdır",
   "quote_role": "T3 Vakfı Yönetim Kurulu Başkanı",
   "quote_where": "İstanbul, DENEYAP final sergisi"
+ },
+ {
+  "id": "2026-12-29-yilbasi-yagis-yok",
+  "published_at": "2026-12-29T06:41:00Z",
+  "title": "Yılbaşı gecesi yağmur beklenmiyor",
+  "summary": "Meteoroloji Dairesi, bugünkü yer yer sağanağın ardından yılbaşında yağış öngörmüyor; hava parçalı bulutlu ile açık arasında geçecek. Gündüz iç kesim ve kıyılarda 16–19°C, gece iç kesimlerde 5–8°C bekleniyor.",
+  "region": "KKTC",
+  "topic": "Hava",
+  "source": "Kıbrıs Gerçek (Meteoroloji Dairesi)",
+  "source_url": "https://www.kibrisgercek.com/kktcde-bugun-yer-yer-saganak-yagmur-bekleniyor-1"
  }
 ]
