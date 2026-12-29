@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-11-bellapais-kadinlar-sergisi",
-  "published_at": "2026-12-11T10:52:00Z",
-  "title": "Bellapais Manastırı’nda kadınların kültürel mirası 55 fotoğrafta",
-  "summary": "Ahu Akbaş ve Ayhatun Ateşin’in “Zamanı Üzerinde Taşıyan Kadınlar” sergisi, Kıbrıs Türk Girişimci Kadınlar Derneği ev sahipliğinde dün açıldı. Sergi 10 Ocak 2027’ye kadar gezilebilecek.",
-  "region": "KKTC",
-  "topic": "Kültür",
-  "source": "Yenidüzen",
-  "source_url": "https://www.yeniduzen.com/zamani-uzerinde-tasiyan-kadinlar-fotograf-sergisi-bellapais-manastirinda-acildi-202645h.htm"
- },
- {
   "id": "2026-12-11-rekabet-cezasi-alt-siniri-2027",
   "published_at": "2026-12-11T11:43:00Z",
   "title": "Rekabet ihlallerinde en düşük ceza 2027’de 386 bin lirayı aşıyor",
@@ -3228,5 +3218,19 @@
   "topic": "Ekonomi",
   "source": "Kıbrıs Postası",
   "source_url": "https://www.kibrispostasi.com/c50-EKONOMI/n623825-borsa-gunu-dususle-tamamladi"
+ },
+ {
+  "id": "2026-12-29-arda-guler-maradona-odulu",
+  "published_at": "2026-12-29T04:41:00Z",
+  "title": "Globe Soccer gecesinde Maradona Ödülü Arda Güler’in",
+  "summary": "Real Madrid’in 21 yaşındaki milli oyuncusu, Elche’ye yaklaşık 70 metreden attığı golle LaLiga’da yılın golünün de sahibi oldu. Dubai’deki törende yılın erkek oyuncusu ödülü Kylian Mbappe’ye gitti.",
+  "region": "Dünya",
+  "topic": "Spor",
+  "source": "AA",
+  "source_url": "https://www.haberler.com/spor/arda-guler-dubai-de-duzenlenen-torende-maradona-20570204-haberi/",
+  "quote": "Müthiş bir gurur. Çok mutlu ve onurlu hissediyorum.",
+  "quote_by": "Arda Güler",
+  "quote_role": "Real Madrid oyuncusu",
+  "quote_where": "Dubai, Globe Soccer Awards töreni"
  }
 ]
