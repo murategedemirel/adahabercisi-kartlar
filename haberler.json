@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-11-kktc-yagis-persembe-firtina",
-  "published_at": "2026-12-11T19:41:00Z",
-  "title": "KKTC’de yağmur perşembeye dek sürecek, pazar ve pazartesi fırtına var",
-  "summary": "Meteoroloji Dairesi’nin 12–18 Aralık tahminine göre pazar ve pazartesi gök gürültülü sağanakla birlikte yer yer fırtına bekleniyor. Yağışlar cuma günü son bulacak, en yüksek sıcaklıklar 16–19 derece olacak.",
-  "region": "KKTC",
-  "topic": "Hava",
-  "source": "Meteoroloji Dairesi, Haber Kıbrıs",
-  "source_url": "https://haberkibris.com/yagisli-hava-persembeye-kadar-etkisini-surdurecek-1623-2026-12-11.html"
- },
- {
   "id": "2026-12-11-ab-sigara-asgari-vergi",
   "published_at": "2026-12-11T20:41:00Z",
   "title": "AB bakanları sigara vergisinin tabanını iki katından fazla artırmada uzlaştı",
@@ -3236,5 +3226,19 @@
   "topic": "Ekonomi",
   "source": "AA (TÜİK verileri)",
   "source_url": "https://www.karar.com/ekonomi-haberleri/turizmde-tuketim-degeri-2025te-5-trilyon-165-milyar-lirayi-asti-2093330"
+ },
+ {
+  "id": "2026-12-29-salah-caddesi-yomra",
+  "published_at": "2026-12-29T13:41:00Z",
+  "title": "Yomra’da Salah’ın yaşadığı sokak artık onun adını taşıyor",
+  "summary": "Yomra Belediye Meclisi, Kaşüstü Mahallesi’ndeki Selvi Sokak’ın adını “Mohamed Salah Caddesi” olarak değiştirdi ve sokağı bulvara çevirdi. Girişlere yıldız oyuncunun 10 numaralı formasıyla görseller kondu.",
+  "region": "Türkiye",
+  "topic": "Spor",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/spor/trabzonsporun-yildizi-muhammed-salahin-ismi-yasadigi-sokaga-verildi/4174641",
+  "quote": "Hem futbolcumuz hem şehrimiz hem de mahallemiz açısından memnunuz, mutluyuz.",
+  "quote_by": "Mustafa Bıyık",
+  "quote_role": "Yomra Belediye Başkanı",
+  "quote_where": "AA"
  }
 ]
