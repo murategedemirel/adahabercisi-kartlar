@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-12-ab-guvensiz-urun-yasasi",
-  "published_at": "2026-12-12T09:41:00Z",
-  "title": "AB, internetten satılan güvensiz ürünlere karşı yeni yasa önerdi",
-  "summary": "Avrupa Komisyonu’nun Avrupa Ürün Yasası, kurallara uymayan ürünlerin özellikle çevrim içi pazar yerleri üzerinden tüketiciye ulaşmasını engellemeyi amaçlıyor. AB’ye giren gönderi sayısı 2022-2025 arasında üç katına çıktı; düşük değerli gönderiler yılda 5,9 milyara ulaştı.",
-  "region": "Dünya",
-  "topic": "Ekonomi",
-  "source": "Cyprus Mail",
-  "source_url": "https://cyprus-mail.com/2026/12/12/eu-moves-to-crack-down-on-unsafe-products-sold-online-including-in-cyprus",
-  "quote": "Avrupa Ürün Yasası ile denetimi güçlendiriyor ve adil rekabeti güvence altına alıyoruz.",
-  "quote_by": "Ursula von der Leyen",
-  "quote_role": "Avrupa Komisyonu Başkanı",
-  "quote_where": "Avrupa Ürün Yasası açıklaması (çeviri)"
- },
- {
   "id": "2026-12-12-elektromanyetik-alan-arilar",
   "published_at": "2026-12-12T10:41:00Z",
   "title": "Elektromanyetik alanlar arıların yön bulmasını bozuyor",
@@ -3252,5 +3238,19 @@
   "topic": "Ekonomi",
   "source": "Kıbrıs Postası (Haravgi)",
   "source_url": "https://www.kibrispostasi.com/c58-GUNEY_KIBRIS/n623874-guney-kibrista-elektrik-faturalari-2026da-yuzde-281-artti"
+ },
+ {
+  "id": "2026-12-29-fenerbahce-panathinaikos-76-72",
+  "published_at": "2026-12-29T20:41:00Z",
+  "title": "Fenerbahçe Tarfin, Panathinaikos’u 76-72 yenip seriyi 7 maça çıkardı",
+  "summary": "EuroLeague’in 20. haftasında Ülker Spor ve Etkinlik Salonu’nda ilk çeyreği 20-16 geride kapatan sarı-lacivertliler, devreye 34-27 önde girdi. Fenerbahçe, bu sezon EuroLeague’de evindeki 12 maçın tamamını kazandı.",
+  "region": "Türkiye",
+  "topic": "Spor",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-yunanistan-temsilcisi-panathinaikosu-76-72-yendi/4175083",
+  "quote": "Bu maçı kazandığımız için mutlu olmalıyız.",
+  "quote_by": "Sarunas Jasikevicius",
+  "quote_role": "Fenerbahçe Tarfin Başantrenörü",
+  "quote_where": "maç sonu açıklaması (çeviri)"
  }
 ]
