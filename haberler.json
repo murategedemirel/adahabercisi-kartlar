@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-12-abd-senato-gecici-butce",
-  "published_at": "2026-12-12T07:41:00Z",
-  "title": "ABD Senatosu geçici bütçeye 82’ye karşı 14 oyla onay verdi",
-  "summary": "Temsilciler Meclisi’nden 9 Aralık’ta geçen tasarı, federal kurumların çoğunu 19 Mart 2027’ye kadar mevcut düzeyde finanse ediyor. Oylamayı yaz saati talebiyle geciktiren Senatör Rick Scott itirazından vazgeçti; tasarı Trump’ın imzasına gidiyor.",
-  "region": "Dünya",
-  "topic": "Gündem",
-  "source": "AA",
-  "source_url": "https://www.aa.com.tr/tr/ekonomi/abd-senatosu-hukumetin-kapanmasini-onlemeye-yonelik-gecici-butce-tasarisini-onayladi/4156440"
- },
- {
   "id": "2026-12-12-turkiye-iha-pilotu-1-9-milyon",
   "published_at": "2026-12-12T08:48:00Z",
   "title": "Türkiye’de lisanslı İHA pilotu 1,9 milyonu geçti",
@@ -3252,5 +3242,15 @@
   "quote_by": "Orçun Kamalı",
   "quote_role": "KKTC MOK Başkanı",
   "quote_where": "Kıbrıs Postası"
+ },
+ {
+  "id": "2026-12-29-sahali-disisleri-devir",
+  "published_at": "2026-12-29T18:41:00Z",
+  "title": "Dışişleri Bakanlığı’nda devir teslim: Görev artık Erkut Şahali’de",
+  "summary": "CTP Gazimağusa Milletvekili Erkut Şahali, bakanlıkta yapılan törenle görevi Tahsin Ertuğruloğlu’ndan teslim aldı. Şahali daha önce iki farklı hükümette tarım bakanlığı yapmıştı.",
+  "region": "KKTC",
+  "topic": "Gündem",
+  "source": "Kıbrıs Postası",
+  "source_url": "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n623920-erkut-sahali-disisleri-bakanligi-gorevini-devraldi"
  }
 ]
