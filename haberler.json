@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-12-bm-yeni-gecis-kapilari",
-  "published_at": "2026-12-12T06:41:00Z",
-  "title": "BM: Yeni geçiş kapıları iki toplumun temasını artıracak",
-  "summary": "BM Barış Gücü Sözcüsü Alim Sıddık, önerilen kapıların ulaşımı kolaylaştırıp izolasyonu azaltacağını ve güveni güçlendirebileceğini açıkladı. Guterres ise Hristodulidis ve Erhürman’ın üç ay sonra ilerleme hakkında bilgi vereceğini bildirdi.",
-  "region": "KKTC",
-  "topic": "Gündem",
-  "source": "Kıbrıs Postası",
-  "source_url": "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n622585-bm-yeni-gecis-kapilari-iki-toplum-arasindaki-temasi-artiracak"
- },
- {
   "id": "2026-12-12-abd-senato-gecici-butce",
   "published_at": "2026-12-12T07:41:00Z",
   "title": "ABD Senatosu geçici bütçeye 82’ye karşı 14 oyla onay verdi",
@@ -3248,5 +3238,19 @@
   "quote_by": "Satya Nadella",
   "quote_role": "Microsoft CEO’su",
   "quote_where": "AA (çeviri)"
+ },
+ {
+  "id": "2026-12-29-tmok-kktc-mok-protokol",
+  "published_at": "2026-12-29T17:41:00Z",
+  "title": "TMOK ile KKTC MOK arasında spor iş birliği protokolü imzalandı",
+  "summary": "Protokolle KKTC’li sporcuların Türkiye’deki tesislerden yararlanması ve gençlerin uluslararası yarışma, kamp ve eğitimlerde desteklenmesi hedefleniyor. Sporcu, antrenör ve yöneticiler için değişim ve gelişim programları da düzenlenecek.",
+  "region": "KKTC",
+  "topic": "Spor",
+  "source": "Kıbrıs Postası",
+  "source_url": "https://www.kibrispostasi.com/c41-SPOR/n623895-tmok-ile-kktc-mok-arasinda-sportif-is-birligi-protokolu-imzalandi",
+  "quote": "KKTC sporunun gelişimine doğrudan ivme kazandıracaktır.",
+  "quote_by": "Orçun Kamalı",
+  "quote_role": "KKTC MOK Başkanı",
+  "quote_where": "Kıbrıs Postası"
  }
 ]
