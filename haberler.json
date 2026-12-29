@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-11-kibrisli-matematikci-ay-gelgit-makalesi",
-  "published_at": "2026-12-11T17:41:00Z",
-  "title": "Kıbrıslı Türk matematikçi, Ay gelgitlerinde Einstein’ın izini arıyor",
-  "summary": "Berlin Özgür Üniversitesi’nden Muhittin Cenk Eser’in The Astrophysical Journal’da yayımlanan makalesi, Newton’un kütleçekimiyle Einstein’ın genel göreliliğini Dünya-Ay gelgit sistemi üzerinden bir araya getiriyor. Çalışma, Ay gelgit verilerindeki küçük göreli etkileri hassas ölçümlerle aramak için matematiksel bir çerçeve öneriyor.",
-  "region": "KKTC",
-  "topic": "Bilim",
-  "source": "Kıbrıs Postası",
-  "source_url": "https://www.kibrispostasi.com/c39-BILIM_TEKNOLOJI/n622532-kibrisli-turk-matematikciden-uluslararasi-bilim-dunyasinda-onemli-basari"
- },
- {
   "id": "2026-12-11-turk-sporu-2026-27-altin",
   "published_at": "2026-12-11T18:41:00Z",
   "title": "Türk sporuna 2026’da Avrupa ve dünya şampiyonalarından 27 altın",
@@ -3236,5 +3226,15 @@
   "topic": "Kültür",
   "source": "AA",
   "source_url": "https://www.aa.com.tr/tr/kultur/kazim-yarim-kalan-filmi-1-ocakta-sinemaseverlerle-bulusacak/4174279"
+ },
+ {
+  "id": "2026-12-29-guney-baraj-doluluk",
+  "published_at": "2026-12-29T11:41:00Z",
+  "title": "Güney Kıbrıs’ta yağışlar barajları yüzde 38,1’e taşıdı",
+  "summary": "Son beş günde barajlara toplam 1 milyon 770 bin metreküp su girdi; Kliru Barajı taştı, Kalopanayoti’de taşma sürüyor. Geçen yıl aynı dönemde doluluk yüzde 10,2’ydi.",
+  "region": "Güney Kıbrıs",
+  "topic": "Çevre",
+  "source": "Kıbrıs Gerçek (Rum basını)",
+  "source_url": "https://www.kibrisgercek.com/guney-kibrista-yagislar-barajlari-doldurdu-doluluk-orani-yuzde-381e-cikti"
  }
 ]
