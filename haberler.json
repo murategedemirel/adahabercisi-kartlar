@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-12-ege-erulku-isvicre-gumus",
-  "published_at": "2026-12-12T04:53:00Z",
-  "title": "Ege Erülkü, İsviçre’de puan yarışını ikinci sırada bitirdi",
-  "summary": "Kıbrıslı Türk bisikletçi, Grenchen’deki 11-12 Aralık UCI uluslararası pist yarışlarında gümüş madalya kazandı. Erülkü, 12 Aralık’ta omnium yarışında da pist başında olacak.",
-  "region": "KKTC",
-  "topic": "Spor",
-  "source": "Kıbrıs Gerçek",
-  "source_url": "https://www.kibrisgercek.com/ege-erulku-isvicre-gumus-madalya-kazandi"
- },
- {
   "id": "2026-12-12-muzelerde-dna-kodlama-2028",
   "published_at": "2026-12-12T05:55:00Z",
   "title": "Müzelerdeki 2 milyon eser, 2028’e kadar DNA koduna kavuşacak",
@@ -3240,5 +3230,19 @@
   "topic": "Tarım",
   "source": "Kıbrıs Postası",
   "source_url": "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n623879-genel-tarim-sigortasi-fonundan-5-ureticiye-1716-bin-tl-tazminat"
+ },
+ {
+  "id": "2026-12-29-kacir-2027-ay-gorevi-kuantum",
+  "published_at": "2026-12-29T15:41:00Z",
+  "title": "Türkiye’nin 2027 bilim gündeminde Ay görevi ve kuantum bilgisayar var",
+  "summary": "Bakan Mehmet Fatih Kacır, TÜBA ve TÜBİTAK Bilim Ödülleri Töreni’nde 2027’de yerli teknolojiyle bir Ay araştırma görevi ile İMECE-2 ve İMECE-3 uydularının hayata geçeceğini söyledi. Bilim insanlarının 54 kübitlik bir kuantum bilgisayara erişeceğini de duyurdu.",
+  "region": "Türkiye",
+  "topic": "Bilim",
+  "source": "AA",
+  "source_url": "https://uzmanpara.milliyet.com.tr/uzmanpara/bakan-kacir-2027de-bilim-ve-teknoloji-yolculugunda-yeni-adimlar-atacagiz-7833373",
+  "quote": "Milli yapay zeka modellerimizin kabiliyetlerini geliştirecek, kritik teknolojilerde yeni projeleri hayata geçireceğiz.",
+  "quote_by": "Mehmet Fatih Kacır",
+  "quote_role": "Sanayi ve Teknoloji Bakanı",
+  "quote_where": "AA"
  }
 ]
