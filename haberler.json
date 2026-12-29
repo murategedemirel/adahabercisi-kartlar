@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-11-of-ahsap-oymali-cami",
-  "published_at": "2026-12-11T15:41:00Z",
-  "title": "Of’taki 180 yıllık cami, çivisiz ahşap işçiliğiyle ziyaretçi çekiyor",
-  "summary": "Trabzon’un Of ilçesinde 1846’da yapılan Müderris Mahmut Sabri Efendi Camisi’nde kapıdan minbere kestane ve ceviz oymalar göze çarpıyor. İki katlı yapı 1990’da korunması gerekli kültür varlığı olarak tescillendi.",
-  "region": "Türkiye",
-  "topic": "Kültür",
-  "source": "AA",
-  "source_url": "https://www.aa.com.tr/tr/kultur/asirlik-cami-zarif-ahsap-oymalariyla-on-plana-cikiyor/4155630",
-  "quote": "UNESCO Dünya Kültür Mirası'na girmeye aday birçok camimiz var.",
-  "quote_by": "Reşat Asrak",
-  "quote_role": "Trabzon Vakıflar Bölge Müdürü",
-  "quote_where": "AA'ya açıklama"
- },
- {
   "id": "2026-12-11-brent-petrol-agustos-dibi",
   "published_at": "2026-12-11T16:41:00Z",
   "title": "Brent petrolün varili 85,89 dolara indi",
@@ -3236,5 +3222,19 @@
   "topic": "Gündem",
   "source": "Yenidüzen",
   "source_url": "https://www.yeniduzen.com/incirli-yeni-kabineyi-erhurmana-sundu-203246h.htm"
+ },
+ {
+  "id": "2026-12-29-aksa-kompozit-2027",
+  "published_at": "2026-12-29T09:41:00Z",
+  "title": "Aksa Kompozit 2027’de tam kapasiteye ulaşmayı bekliyor",
+  "summary": "Baykar’ın TB2, AKINCI ve KIZILELMA gövdelerini üreten şirket, Airbus A320 ailesinin center spar parçasının tek tedarikçisi. Genel Müdür Abdullah Ocak’a göre Tunus fabrikası 2028 başında üretime geçecek.",
+  "region": "Türkiye",
+  "topic": "Ekonomi",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/ekonomi/savunma-ve-havaciligin-govdesindeki-turk-imzasi-2027de-cok-yonlu-buyuyecek/4174284",
+  "quote": "Center spar için tek kaynağız.",
+  "quote_by": "Abdullah Ocak",
+  "quote_role": "Aksa Kompozit Genel Müdürü",
+  "quote_where": "AA"
  }
 ]
