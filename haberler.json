@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-11-ab-sigara-asgari-vergi",
-  "published_at": "2026-12-11T20:41:00Z",
-  "title": "AB bakanları sigara vergisinin tabanını iki katından fazla artırmada uzlaştı",
-  "summary": "1000 sigara için 90 avroluk asgari referans vergi, 2028-2032 arasında kademeli olarak 200 avroya çıkacak. Elektronik sigara likitleri, ısıtılmış tütün ve nikotin poşetleri de ilk kez kapsama giriyor.",
-  "region": "Dünya",
-  "topic": "Ekonomi",
-  "source": "TRT Haber, AA",
-  "source_url": "https://www.trthaber.com/haber/dunya/ab-ulkeleri-sigaradan-alinan-asgari-verginin-iki-katindan-fazla-artirilmasinda-anlasti-966257.html"
- },
- {
   "id": "2026-12-12-ege-erulku-isvicre-gumus",
   "published_at": "2026-12-12T04:53:00Z",
   "title": "Ege Erülkü, İsviçre’de puan yarışını ikinci sırada bitirdi",
@@ -3240,5 +3230,15 @@
   "quote_by": "Mustafa Bıyık",
   "quote_role": "Yomra Belediye Başkanı",
   "quote_where": "AA"
+ },
+ {
+  "id": "2026-12-29-tarim-sigortasi-dolu-tazminat",
+  "published_at": "2026-12-29T14:41:00Z",
+  "title": "Dolu ve fırtınadan zarar gören 5 üreticiye 171,6 bin TL tazminat",
+  "summary": "Genel Tarım Sigortası Fonu, Ağustos 2026’da Altınova, Balalan ve Mehmetçik’te toplam 8 dönüm arazide oluşan zarar için ödeme yaptı. Banka hesabı bildirmeyen üreticiler çeklerini kimlik kartlarıyla Fon’dan alabilecek.",
+  "region": "KKTC",
+  "topic": "Tarım",
+  "source": "Kıbrıs Postası",
+  "source_url": "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n623879-genel-tarim-sigortasi-fonundan-5-ureticiye-1716-bin-tl-tazminat"
  }
 ]
