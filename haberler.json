@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-11-turk-sporu-2026-27-altin",
-  "published_at": "2026-12-11T18:41:00Z",
-  "title": "Türk sporuna 2026’da Avrupa ve dünya şampiyonalarından 27 altın",
-  "summary": "Olimpik branşlarda gelen 27 altının 25’i Avrupa, 2’si dünya şampiyonalarından çıktı; 7 altınla en verimli branş atıcılık oldu. Rıza Kayaalp, 13. Avrupa şampiyonluğuyla bu alanda Aleksandr Karelin’i geride bıraktı.",
-  "region": "Türkiye",
-  "topic": "Spor",
-  "source": "TRT Haber, AA",
-  "source_url": "https://www.trthaber.com/haber/spor/turk-sporunda-2026da-tarihi-basarilar-27-altin-madalya-966220.html"
- },
- {
   "id": "2026-12-11-kktc-yagis-persembe-firtina",
   "published_at": "2026-12-11T19:41:00Z",
   "title": "KKTC’de yağmur perşembeye dek sürecek, pazar ve pazartesi fırtına var",
@@ -3236,5 +3226,15 @@
   "topic": "Çevre",
   "source": "Kıbrıs Gerçek (Rum basını)",
   "source_url": "https://www.kibrisgercek.com/guney-kibrista-yagislar-barajlari-doldurdu-doluluk-orani-yuzde-381e-cikti"
+ },
+ {
+  "id": "2026-12-29-turizm-uydu-hesabi-2025",
+  "published_at": "2026-12-29T12:41:00Z",
+  "title": "Turizm amaçlı tüketim 2025’te 5,17 trilyon liraya çıktı",
+  "summary": "TÜİK’in Turizm Uydu Hesabı’na göre doğrudan turizm katma değeri 2,82 trilyon lirayla toplamın yüzde 5’ini oluşturdu. Turizmde doğrudan istihdam ise yüzde 1,7 azalarak 1 milyon 185 bin kişiye indi.",
+  "region": "Türkiye",
+  "topic": "Ekonomi",
+  "source": "AA (TÜİK verileri)",
+  "source_url": "https://www.karar.com/ekonomi-haberleri/turizmde-tuketim-degeri-2025te-5-trilyon-165-milyar-lirayi-asti-2093330"
  }
 ]
