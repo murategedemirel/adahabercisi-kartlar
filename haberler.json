@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-12-turkiye-iha-pilotu-1-9-milyon",
-  "published_at": "2026-12-12T08:48:00Z",
-  "title": "Türkiye’de lisanslı İHA pilotu 1,9 milyonu geçti",
-  "summary": "SHGM verilerine göre İHA pilot lisansı sahibi sayısı 1 milyon 900 bin 448’e, kayıtlı İHA sayısı 96 binin üzerine çıktı. 500 gram ve üzerindeki İHA’ların sisteme kaydı ve SHGM onayı zorunlu.",
-  "region": "Türkiye",
-  "topic": "Teknoloji",
-  "source": "AA",
-  "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/turkiyede-iha-pilotu-sayisi-1-9-milyonu-asti/4156518"
- },
- {
   "id": "2026-12-12-ab-guvensiz-urun-yasasi",
   "published_at": "2026-12-12T09:41:00Z",
   "title": "AB, internetten satılan güvensiz ürünlere karşı yeni yasa önerdi",
@@ -3252,5 +3242,15 @@
   "topic": "Gündem",
   "source": "Kıbrıs Postası",
   "source_url": "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n623920-erkut-sahali-disisleri-bakanligi-gorevini-devraldi"
+ },
+ {
+  "id": "2026-12-29-guney-elektrik-zammi",
+  "published_at": "2026-12-29T19:41:00Z",
+  "title": "Güney Kıbrıs’ta elektrik faturaları mayıstan bu yana yüzde 28,1 arttı",
+  "summary": "Haravgi’nin aktardığı AİK verilerine göre üretimde kullanılan yakıtın maliyetindeki yüzde 40’lık artış faturalara yansıdı. İki ayda 800 kWh tüketen bir hanenin faturası mayısta 217,10 avroyken aralıkta 278,01 avroya çıktı.",
+  "region": "Güney Kıbrıs",
+  "topic": "Ekonomi",
+  "source": "Kıbrıs Postası (Haravgi)",
+  "source_url": "https://www.kibrispostasi.com/c58-GUNEY_KIBRIS/n623874-guney-kibrista-elektrik-faturalari-2026da-yuzde-281-artti"
  }
 ]
