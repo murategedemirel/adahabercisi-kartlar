@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-11-takbis-ilk-hafta-kullanici",
-  "published_at": "2026-12-11T14:41:00Z",
-  "title": "Dijital tapu sistemi TAKBİS’e 839 kullanıcı kaydoldu",
-  "summary": "3 Aralık’ta devreye giren sisteme 9 Aralık itibarıyla 839 kullanıcı ve 154 kurum başvurdu; kullanıcıların 725’i onaylandı. Yalnızca 9 Aralık’ta, 14’ü satış olmak üzere 64 tapu işlemi aynı gün başlatılıp tamamlandı.",
-  "region": "KKTC",
-  "topic": "Teknoloji",
-  "source": "Yenidüzen, Gündem Kıbrıs",
-  "source_url": "https://www.yeniduzen.com/takbisin-gelistirilmesine-yonelik-calismalar-suruyor-202655h.htm"
- },
- {
   "id": "2026-12-11-of-ahsap-oymali-cami",
   "published_at": "2026-12-11T15:41:00Z",
   "title": "Of’taki 180 yıllık cami, çivisiz ahşap işçiliğiyle ziyaretçi çekiyor",
@@ -3236,5 +3226,15 @@
   "topic": "Bilim",
   "source": "Kıbrıs Postası (CCTV)",
   "source_url": "https://www.kibrispostasi.com/c39-BILIM_TEKNOLOJI/n623841-taykonot-cu-yangcu-cinin-uzayda-en-uzun-sure-kalma-rekorunu-kirdi"
+ },
+ {
+  "id": "2026-12-29-incirli-kabine-sundu",
+  "published_at": "2026-12-29T08:41:00Z",
+  "title": "İncirli, CTP-TDP kabinesini Cumhurbaşkanı Erhürman’a sundu",
+  "summary": "Hükümeti kurmakla görevlendirilen CTP Genel Başkanı Sıla Usar İncirli, koalisyon kabinesini bugün Erhürman’a teslim etti. Yenidüzen’in aktardığı listeye göre Maliye ve Ekonomi Bakanlığı’na Teberrüken Uluçay, Dışişleri’ne Erkut Şahali geliyor.",
+  "region": "KKTC",
+  "topic": "Gündem",
+  "source": "Yenidüzen",
+  "source_url": "https://www.yeniduzen.com/incirli-yeni-kabineyi-erhurmana-sundu-203246h.htm"
  }
 ]
