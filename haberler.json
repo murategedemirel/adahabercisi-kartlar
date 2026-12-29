@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-12-muzelerde-dna-kodlama-2028",
-  "published_at": "2026-12-12T05:55:00Z",
-  "title": "Müzelerdeki 2 milyon eser, 2028’e kadar DNA koduna kavuşacak",
-  "summary": "Kültür ve Turizm Bakanı Ersoy, müzelerde yaklaşık 3,5 milyon eser bulunduğunu, DNA kodlama programında 2028’e kadar 2 milyonunun tamamlanacağını söyledi. Bakanlığın 2027 bütçesi gece TBMM Genel Kurulunda kabul edildi.",
-  "region": "Türkiye",
-  "topic": "Kültür",
-  "source": "TRT Haber, AA",
-  "source_url": "https://www.trthaber.com/haber/gundem/ticaret-ile-kultur-ve-turizm-bakanliklarinin-2027-yili-butceleri-tbmm-genel-kurulunda-kabul-edildi-966297.html"
- },
- {
   "id": "2026-12-12-bm-yeni-gecis-kapilari",
   "published_at": "2026-12-12T06:41:00Z",
   "title": "BM: Yeni geçiş kapıları iki toplumun temasını artıracak",
@@ -3244,5 +3234,19 @@
   "quote_by": "Mehmet Fatih Kacır",
   "quote_role": "Sanayi ve Teknoloji Bakanı",
   "quote_where": "AA"
+ },
+ {
+  "id": "2026-12-29-nadella-yasayanlar-icin-altin-cag",
+  "published_at": "2026-12-29T16:41:00Z",
+  "title": "Nadella: Yapay zekâda asıl hedef bugün yaşayanların refahı olmalı",
+  "summary": "Microsoft CEO’su Satya Nadella, X’te yayımladığı “Yaşayanlar İçin Bir Altın Çağ” yazısında başarının test puanlarıyla değil gerçek sorunlara bulunan çözümlerle ölçülmesini istedi. Yapay zekâ ajanlarına ayrı kimlik ve herkesin kullanabileceği bir acil durdurma mekanizması önerdi.",
+  "region": "Dünya",
+  "topic": "Teknoloji",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/microsoft-ust-yoneticisi-nadella-yapay-zekanin-gelisiminde-insan-refahi-ve-guvenligin-oncelenmesini-istedi/4174512",
+  "quote": "Altın çağlar, içinde söz hakkı olan insanlar için gerçekten altın çağ olur.",
+  "quote_by": "Satya Nadella",
+  "quote_role": "Microsoft CEO’su",
+  "quote_where": "AA (çeviri)"
  }
 ]
