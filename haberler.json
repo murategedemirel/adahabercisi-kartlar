@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-12-magusa-iklim-adaleti-cagrisi",
-  "published_at": "2026-12-12T19:41:00Z",
-  "title": "Mağusa’dan iklim çağrısı: Yerel yönetimler daha etkin olmalı",
-  "summary": "Her Daim Doğa Dostları ile Karpaz Dostları Derneği, Gazimağusa’daki COP 31 seminerinin sonuç bildirgesini yayımladı. Bildirge; Mağusa ve Karpaz kıyılarının korunması, kuraklıkla mücadele, yenilenebilir enerji ve sıfır atık için yerel adım istiyor.",
-  "region": "KKTC",
-  "topic": "Çevre",
-  "source": "Kıbrıs Postası, Havadis",
-  "source_url": "https://www.havadiskibris.com/her-daim-doga-dostlari-ve-karpaz-dostlari-derneginden-iklim-adaleti-icin-yerel-eylem-cagrisi/"
- },
- {
   "id": "2026-12-12-voyager-1-yeniden-veri",
   "published_at": "2026-12-12T20:41:00Z",
   "title": "Voyager 1 bir ay sessizliğin ardından yeniden veri yolluyor",
@@ -3264,5 +3254,17 @@
   "quote_where": "BBC Türkçe (çeviri)",
   "image": "https://images.unsplash.com/photo-1591051475655-9bf83299edae?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Przemyslaw Marczynski / Unsplash · temsili"
+ },
+ {
+  "id": "2026-12-30-altin-yil-sonu-dusus",
+  "published_at": "2026-12-30T13:41:00Z",
+  "title": "Altın, 2013’ten bu yana en sert yıllık düşüşe hazırlanıyor",
+  "summary": "Gram altın yaklaşık 5.929 TL, ons altın yaklaşık 3.566 dolardan işlem görüyor; değerli metal yılbaşından bu yana yüzde 17’den fazla değer kaybetti. Fed’in faiz artırımı beklentisi ve güçlü dolar fiyatlar üzerindeki baskıyı sürdürüyor.",
+  "region": "Türkiye",
+  "topic": "Ekonomi",
+  "source": "Gündem Kıbrıs",
+  "source_url": "https://www.gundemkibris.com/altin-fiyatlarinda-yil-sonu-hareketliligi",
+  "image": "https://images.unsplash.com/photo-1624365166419-d5d56ee31817?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Zlaťáky.cz / Unsplash · temsili"
  }
 ]
