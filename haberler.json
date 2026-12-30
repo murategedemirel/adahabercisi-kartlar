@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-12-joji-istanbul-konseri-2027",
-  "published_at": "2026-12-12T18:41:00Z",
-  "title": "Joji, 11 Ağustos 2027’de İstanbul’da sahne alacak",
-  "summary": "Japon-Avustralyalı müzisyen, Epifoni organizasyonuyla KüçükÇiftlik Park’ta konser verecek. “Glimpse of Us” ve “Slow Dancing in the Dark” ile tanınan sanatçı, müzik kariyerine 2017’de başladı.",
-  "region": "Türkiye",
-  "topic": "Kültür",
-  "source": "Kıbrıs Postası",
-  "source_url": "https://www.kibrispostasi.com/c36-TURKIYE/n622595-dunyaca-unlu-muzisyen-joji-istanbulda-konser-verecek"
- },
- {
   "id": "2026-12-12-magusa-iklim-adaleti-cagrisi",
   "published_at": "2026-12-12T19:41:00Z",
   "title": "Mağusa’dan iklim çağrısı: Yerel yönetimler daha etkin olmalı",
@@ -3258,5 +3248,21 @@
   "source_url": "https://www.kibrisgercek.com/guney-kibrista-yogun-yagislar-pomo-baraji-tasti",
   "image": "https://images.unsplash.com/photo-1705747894765-51bcd3e453c5?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Tahamie Farooqui / Unsplash · temsili"
+ },
+ {
+  "id": "2026-12-30-harry-potter-dizisi-rekor",
+  "published_at": "2026-12-30T12:41:00Z",
+  "title": "Harry Potter dizisi 46,8 milyon izleyiciyle HBO’nun açılış rekorunu kırdı",
+  "summary": "25 Aralık’ta yayına giren dizi, 2022’de ilk üç günde 28,8 milyon izleyiciye ulaşan House of the Dragon’ı yaklaşık 20 milyon farkla geçti. HBO, dizinin yedi sezonda tüm kitapları yaklaşık 10 yılda anlatmasını planlıyor.",
+  "region": "Dünya",
+  "topic": "Kültür",
+  "source": "BBC Türkçe, TRT Haber",
+  "source_url": "https://www.trthaber.com/haber/kultur-sanat/harry-potter-dizisi-dunya-genelinde-468-milyon-izleyiciye-ulasti-968362.html",
+  "quote": "Bu hikayenin dünya genelinde gördüğü sahiplenme en yüksek beklentilerimizi bile aştı.",
+  "quote_by": "Casey Bloys",
+  "quote_role": "Skydance eş başkanı ve içerik sorumlusu",
+  "quote_where": "BBC Türkçe (çeviri)",
+  "image": "https://images.unsplash.com/photo-1591051475655-9bf83299edae?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Przemyslaw Marczynski / Unsplash · temsili"
  }
 ]
