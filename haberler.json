@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-13-kanada-hindistan-ticaret",
-  "published_at": "2026-12-13T05:41:00Z",
-  "title": "Kanada ile Hindistan serbest ticaret müzakerelerini tamamladı",
-  "summary": "Anlaşma, iki ülke arasındaki ticaretin yüzde 95’inden fazlasında gümrük vergilerini düşürecek ya da kaldıracak. Taraflar metni 2027’de imzalamayı, 2030’a kadar ikili ticareti 70 milyar Kanada dolarına çıkarmayı hedefliyor.",
-  "region": "Dünya",
-  "topic": "Ekonomi",
-  "source": "AA",
-  "source_url": "https://www.aa.com.tr/en/americas/canada-india-conclude-free-trade-talks-to-cut-tariffs-on-over-95-of-trade/4157155",
-  "quote": "Bu anlaşma tarihi.",
-  "quote_by": "Mark Carney",
-  "quote_role": "Kanada Başbakanı",
-  "quote_where": "Ottawa (çeviri)"
- },
- {
   "id": "2026-12-13-bilge-gelistirici-agi",
   "published_at": "2026-12-13T06:41:00Z",
   "title": "Bilge’nin büyük modeli için dünyaya açık geliştirici ağı kuruluyor",
@@ -3270,5 +3256,17 @@
   "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/cin-2026da-uzaya-99-firlatis-yaparak-ulusal-rekorunu-kirdi/4175943",
   "image": "https://images.unsplash.com/photo-1457364887197-9150188c107b?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "SpaceX / Unsplash · temsili"
+ },
+ {
+  "id": "2026-12-30-tdk-yilin-kelimesi-gerceklik",
+  "published_at": "2026-12-30T16:41:00Z",
+  "title": "TDK’nin halk oylamasında 2026’nın kelimesi “gerçeklik” oldu",
+  "summary": "Türk Dil Kurumu’nun 24 Aralık’ta açtığı oylamada 317 binden fazla oy kullanıldı. “Gerçeklik”, erdem, güven, merhamet ve umut kelimelerinin önüne geçti.",
+  "region": "Türkiye",
+  "topic": "Kültür",
+  "source": "Kıbrıs Postası",
+  "source_url": "https://www.kibrispostasi.com/c36-TURKIYE/n623997-2026-yilinin-kelimesi-gerceklik-oldu",
+  "image": "https://images.unsplash.com/photo-1555431189-0fabf2667795?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Brett Jordan / Unsplash · temsili"
  }
 ]
