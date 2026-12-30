@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-13-bilge-gelistirici-agi",
-  "published_at": "2026-12-13T06:41:00Z",
-  "title": "Bilge’nin büyük modeli için dünyaya açık geliştirici ağı kuruluyor",
-  "summary": "Yerli yapay zekâ modeli Bilge’nin çok daha büyük sürümü 13 Haziran 2027’de kullanıma sunulacak. Bakan Kacır, katkı vermek isteyen yerli ve yabancı araştırmacılar için uluslararası bir afiliasyon ağı kurulacağını açıkladı.",
-  "region": "Türkiye",
-  "topic": "Teknoloji",
-  "source": "TRT Haber",
-  "source_url": "https://www.trthaber.com/haber/bilim-teknoloji/bilgenin-daha-buyuk-modeli-icin-gelistirici-agi-genisletilecek-966381.html",
-  "quote": "Sadece Türkiye'den değil, dünyanın dört bir yanından bu sürece katkı sunmak isteyenlere kapımızı açıyoruz.",
-  "quote_by": "Mehmet Fatih Kacır",
-  "quote_role": "Sanayi ve Teknoloji Bakanı",
-  "quote_where": "Sosyal medya paylaşımı"
- },
- {
   "id": "2026-12-13-euroleague-franchise-teklif",
   "published_at": "2026-12-13T07:44:00Z",
   "title": "EuroLeague’e kalıcı üyelik için 1,2 milyar avroluk teklif geldi",
@@ -3268,5 +3254,17 @@
   "source_url": "https://www.kibrispostasi.com/c36-TURKIYE/n623997-2026-yilinin-kelimesi-gerceklik-oldu",
   "image": "https://images.unsplash.com/photo-1555431189-0fabf2667795?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Brett Jordan / Unsplash · temsili"
+ },
+ {
+  "id": "2026-12-30-tapu-harc-tuzugu-uzatma",
+  "published_at": "2026-12-30T17:41:00Z",
+  "title": "Tapu sisteminde aksaklık: Harç tüzüğünün süresi uzatılacak",
+  "summary": "İçişleri Bakanlığı, Tapu ve Kadastro Dairesi’nin elektronik sistemindeki sorunlar nedeniyle Harç ve Ücretler Tüzüğü’nün uygulama süresini uzatacağını açıkladı. Tüzükteki indirimli tapu harçları 5 Ocak 2027’ye kadar geçerliydi; yeni süre henüz belli değil.",
+  "region": "KKTC",
+  "topic": "Gündem",
+  "source": "Gündem Kıbrıs, Haber Kıbrıs, Kıbrıs Postası",
+  "source_url": "https://www.gundemkibris.com/tapu-islemlerinde-harc-ve-ucretler-tuzugunun-suresi-uzatiliyor",
+  "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Tierra Mallorca / Unsplash · temsili"
  }
 ]
