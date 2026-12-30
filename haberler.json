@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-13-galatasaray-eyupspor-4-0",
-  "published_at": "2026-12-13T04:41:00Z",
-  "title": "Galatasaray, Eyüpspor deplasmanından 4 golle döndü",
-  "summary": "Süper Lig’in 15. haftasında ilk yarıyı Batrakov, Eren Elmalı ve Gabriel Sara’nın golleriyle 3-0 kapatan sarı-kırmızılılar, 83. dakikada Renato Nhaga ile farkı dörde çıkardı. Galatasaray 38 puanla zirvede kalırken Eyüpspor 4 puanla son sırada.",
-  "region": "Türkiye",
-  "topic": "Spor",
-  "source": "AA",
-  "source_url": "https://www.aa.com.tr/tr/spor/galatasaray-konuk-oldugu-eyupsporu-4-0-yendi/4156993"
- },
- {
   "id": "2026-12-13-kanada-hindistan-ticaret",
   "published_at": "2026-12-13T05:41:00Z",
   "title": "Kanada ile Hindistan serbest ticaret müzakerelerini tamamladı",
@@ -3268,5 +3258,17 @@
   "source_url": "https://www.gundemkibris.com/girne-degirmenlik-dag-yolunun-bir-bolumu-trafige-kapatilacak",
   "image": "https://images.unsplash.com/photo-1768675142240-38e11deaaca2?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Kris Tian / Unsplash · temsili"
+ },
+ {
+  "id": "2026-12-30-cin-99-firlatis-rekoru",
+  "published_at": "2026-12-30T15:41:00Z",
+  "title": "Çin 2026’da 99 uzay fırlatışıyla rekor kırdı",
+  "summary": "Çin Ulusal Uzay Ajansı’na göre ülke bu yıl 99 fırlatış yaptı; 2025’teki 92 fırlatışlık rekor geride kaldı. Ajans 2027 için 100’ü aşan fırlatış ve Chang’e 7’nin Ay’ın güney kutbuna gönderilmesini planlıyor.",
+  "region": "Dünya",
+  "topic": "Bilim",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/cin-2026da-uzaya-99-firlatis-yaparak-ulusal-rekorunu-kirdi/4175943",
+  "image": "https://images.unsplash.com/photo-1457364887197-9150188c107b?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "SpaceX / Unsplash · temsili"
  }
 ]
