@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-12-para-masa-tenisi-ligi",
-  "published_at": "2026-12-12T14:41:00Z",
-  "title": "Para masa tenisinde Avrupa’da bir ilk: Türkiye 27 kulüplü lig kurdu",
-  "summary": "Ligde 9’u tekerlekli sandalye, 18’i ayakta kategorisinde olmak üzere 27 kulüp yarışıyor. Federasyon bu ligle birlikte yıllık etkinlik sayısını dörde çıkardı.",
-  "region": "Türkiye",
-  "topic": "Spor",
-  "source": "TRT Haber, AA",
-  "source_url": "https://www.trthaber.com/haber/gundem/avrupada-ilk-para-masa-tenisi-ligi-turkiyede-kuruldu-966339.html",
-  "quote": "Bu ligin özelliği şu, Avrupa'da ilk defa yapılan bir organizasyon.",
-  "quote_by": "Kerim Koç",
-  "quote_role": "Türkiye Masa Tenisi Federasyonu Başkanı",
-  "quote_where": "TRT Haber / AA"
- },
- {
   "id": "2026-12-12-hazine-bonosu-ic-borclanma-87-5-milyar",
   "published_at": "2026-12-12T15:41:00Z",
   "title": "Hazine bonosu ihalelerinden 4 milyar 78 milyon TL yeni borç",
@@ -3254,5 +3240,17 @@
   "source_url": "https://www.aa.com.tr/tr/ekonomi/issizlik-rakamlari-aciklandi/4175338",
   "image": "https://images.unsplash.com/photo-1718220216044-006f43e3a9b1?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Bernd Dittrich / Unsplash · temsili"
+ },
+ {
+  "id": "2026-12-30-gemikonagi-kambos-tek-serit",
+  "published_at": "2026-12-30T08:41:00Z",
+  "title": "Gemikonağı–Kambos kapısı için tek şeritli yol seçeneği masada",
+  "summary": "Phileleftheros’un haberine göre Rum yönetimi, geçişin 2027’de açılabilmesi için mevcut yolu tek şerit bırakıp trafik ışıklarıyla sırayla geçiş sağlamayı değerlendiriyor. İkinci şerit, ormanlık arazide istimlak ve çevre etki çalışmaları gerektirdiğinden süreci beş yıla kadar uzatabilir.",
+  "region": "Güney Kıbrıs",
+  "topic": "Gündem",
+  "source": "Kıbrıs Postası, Halkın Sesi",
+  "source_url": "https://www.kibrispostasi.com/c58-GUNEY_KIBRIS/n623969-gambogemikonagi-gecis-kapisinin-2027de-acilmasi-icin-tek-seritli-yol-plani",
+  "image": "https://images.unsplash.com/photo-1759061002646-6d5e077f22b4?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Tobias Pfeifer / Unsplash · temsili"
  }
 ]
