@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-13-euroleague-franchise-teklif",
-  "published_at": "2026-12-13T07:44:00Z",
-  "title": "EuroLeague’e kalıcı üyelik için 1,2 milyar avroluk teklif geldi",
-  "summary": "CEO Chus Bueno, franchise sistemi için kulüplerden toplam 1,2 milyar avro teklif aldıklarını açıkladı. Gelirin yüzde 94’ü mevcut kulüplere gidecek; kulüpler kararını 14 Aralık’ta verecek.",
-  "region": "Dünya",
-  "topic": "Spor",
-  "source": "Kıbrıs Postası, AA",
-  "source_url": "https://www.kibrispostasi.com/c41-SPOR/n622636-euroleague-ceosu-bueno-franchise-sistemi-icin-toplam-12-milyar-avroluk-teklif-aldik"
- },
- {
   "id": "2026-12-13-yerli-yapay-zeka-ultrason",
   "published_at": "2026-12-13T08:50:00Z",
   "title": "Ankara’da geliştirilen yapay zekâ 40 ülkede ultrason çekimine yön veriyor",
@@ -3266,5 +3256,17 @@
   "source_url": "https://www.gundemkibris.com/tapu-islemlerinde-harc-ve-ucretler-tuzugunun-suresi-uzatiliyor",
   "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Tierra Mallorca / Unsplash · temsili"
+ },
+ {
+  "id": "2026-12-30-ozbekistan-flamingo",
+  "published_at": "2026-12-30T18:41:00Z",
+  "title": "Özbekistan’ın göllerinde 120’yi aşkın flamingo görüldü",
+  "summary": "Horezm Milli Doğa Parkı araştırmacısı Zakir Rajabov, Hiva bölgesindeki göllerde 120’den fazla flamingo saydı; 15 yıl kadar önce orada yalnızca bir tane görmüştü. Tarım sulamasından beslenen sulak alanlar göçmen kuşların mola yerine dönüştü.",
+  "region": "Dünya",
+  "topic": "Çevre",
+  "source": "Kıbrıs Postası, Euronews",
+  "source_url": "https://www.kibrispostasi.com/c37-DUNYA/n623994-ozbekistanda-flamingo-surusu-goruntulendi-sulak-alanlar-gocmen-kuslara-yuva-oluyor",
+  "image": "https://images.unsplash.com/photo-1553520077-205eb37650fa?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Yucel M / Unsplash · temsili"
  }
 ]
