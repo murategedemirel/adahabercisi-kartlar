@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-12-voyager-1-yeniden-veri",
-  "published_at": "2026-12-12T20:41:00Z",
-  "title": "Voyager 1 bir ay sessizliğin ardından yeniden veri yolluyor",
-  "summary": "14 Kasım’dan beri veri iletmeyen 49 yıllık araçtan, uçuş veri sistemi sıfırlanınca mühendislik verisi gelmeye başladı. NASA, arızanın nedeni netleşene dek bilimsel veri gönderimini kapalı tutacak.",
-  "region": "Dünya",
-  "topic": "Bilim",
-  "source": "TRT Haber",
-  "source_url": "https://www.trthaber.com/haber/dunya/nasanin-voyager-1-uzay-aracindan-yaklasik-bir-ay-sonra-yeniden-veri-sinyali-966352.html"
- },
- {
   "id": "2026-12-13-galatasaray-eyupspor-4-0",
   "published_at": "2026-12-13T04:41:00Z",
   "title": "Galatasaray, Eyüpspor deplasmanından 4 golle döndü",
@@ -3266,5 +3256,17 @@
   "source_url": "https://www.gundemkibris.com/altin-fiyatlarinda-yil-sonu-hareketliligi",
   "image": "https://images.unsplash.com/photo-1624365166419-d5d56ee31817?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Zlaťáky.cz / Unsplash · temsili"
+ },
+ {
+  "id": "2026-12-30-girne-degirmenlik-dag-yolu-kapanis",
+  "published_at": "2026-12-30T14:41:00Z",
+  "title": "Girne–Değirmenlik dağ yolunun bir kısmı yılbaşı gecesi kapanıyor",
+  "summary": "Arapköy 2. Kavşağı ile Değirmenlik Dağ Yolu Kavşağı arasındaki bölüm, 31 Aralık 20.00’den 1 Ocak 08.00’e kadar tüm araçlara kapalı olacak. Karayolları Dairesi, süren yol çalışmaları nedeniyle sürücülerden bu güzergâhı kullanmamalarını istedi.",
+  "region": "KKTC",
+  "topic": "Ulaşım",
+  "source": "Gündem Kıbrıs",
+  "source_url": "https://www.gundemkibris.com/girne-degirmenlik-dag-yolunun-bir-bolumu-trafige-kapatilacak",
+  "image": "https://images.unsplash.com/photo-1768675142240-38e11deaaca2?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Kris Tian / Unsplash · temsili"
  }
 ]
