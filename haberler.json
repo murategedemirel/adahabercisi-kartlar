@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-12-gikad-kadin-zirvesi-12-ulke",
-  "published_at": "2026-12-12T16:41:00Z",
-  "title": "Girişimci kadınlar zirvesi KKTC’de 12 ülkeden katılımcıyı buluşturdu",
-  "summary": "GİKAD’ın 6. “İş’te Kadınlar Zirvede” buluşması bu yıl “Yeni Dünya” temasıyla yapay zekâ ve dijitalleşmeyi ele aldı. 2021’de 35 kadınla kurulan derneğin bugün 150’yi aşkın üyesi var.",
-  "region": "KKTC",
-  "topic": "Toplum",
-  "source": "Kıbrıs Postası",
-  "source_url": "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n622623-6nci-iste-kadinlar-zirvede-kktcde-bes-kitadan-ve-12-ulkeden-katilimciyi-bulusturdu",
-  "quote": "Kadın, yeni dünyanın tam da merkezinde olmalıdır.",
-  "quote_by": "İçim Çağıner Kavuklu",
-  "quote_role": "GİKAD Kurucu Yönetim Kurulu Başkanı",
-  "quote_where": "6. İş’te Kadınlar Zirvede"
- },
- {
   "id": "2026-12-12-turkiye-dogrudan-yatirim-10-ay",
   "published_at": "2026-12-12T17:41:00Z",
   "title": "Türkiye’ye 10 ayda gelen doğrudan yatırım 9,4 milyar dolarda kaldı",
@@ -3254,5 +3240,21 @@
   "source_url": "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n623963-mobilya-sanayicileri-dernegi-mobilya-sektoru-2027de-yuzde-20-kuculebilir",
   "image": "https://images.unsplash.com/photo-1762803841091-c5327f7aed37?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Caroline Badran / Unsplash · temsili"
+ },
+ {
+  "id": "2026-12-30-barcin-ktos-ilk-gorusme",
+  "published_at": "2026-12-30T10:41:00Z",
+  "title": "Barçın’ın bakanlıktaki ilk görüşmesi öğretmen sendikası KTÖS’le oldu",
+  "summary": "Görevi bir gün önce devralan Milli Eğitim ve Spor Bakanı Devrim Barçın, Başkan Mustafa Baybora ve Genel Sekreter Burak Maviş’in yer aldığı KTÖS heyetini kabul etti. Sendika, eğitimde kısa, orta ve uzun vadeli politika önerilerini bakana sundu.",
+  "region": "KKTC",
+  "topic": "Eğitim",
+  "source": "Gündem Kıbrıs",
+  "source_url": "https://www.gundemkibris.com/egitim-bakani-barcin-ilk-gorusmesini-ktosle-yapti-sorunlar-beklemez",
+  "quote": "Sorunlar beklemez. Bu makamlar, mazeret üretme yeri değil çözüm üretme yeridir.",
+  "quote_by": "Devrim Barçın",
+  "quote_role": "Milli Eğitim ve Spor Bakanı",
+  "quote_where": "KTÖS heyetini kabulünde",
+  "image": "https://images.unsplash.com/photo-1727109369808-fbab005cca4b?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "C Cai / Unsplash · temsili"
  }
 ]
