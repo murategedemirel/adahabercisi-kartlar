@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-12-geri-odeme-12-yeni-ilac",
-  "published_at": "2026-12-12T13:41:00Z",
-  "title": "12 yenilikçi ilaç daha geri ödeme listesine girdi, 7’si kanser için",
-  "summary": "Listeye eklenen ilaçların 7’si kanser, 5’i nörolojik ve hematolojik hastalıklarda kullanılıyor; inflamatuvar bağırsak hastalıkları için 1 test de kapsama alındı. Yeni nesil kan sulandırıcılar ve çocukların solunum cihazlarına erişim de kolaylaştırıldı.",
-  "region": "Türkiye",
-  "topic": "Sağlık",
-  "source": "TRT Haber",
-  "source_url": "https://www.trthaber.com/haber/gundem/bakan-isikhan-7si-kanser-12-yenilikci-ilaci-daha-geri-odeme-kapsamina-aldik-966317.html",
-  "quote": "Yeni nesil kan sulandırıcı ilaçlarda tedaviye erişimi kolaylaştırdık.",
-  "quote_by": "Vedat Işıkhan",
-  "quote_role": "Çalışma ve Sosyal Güvenlik Bakanı",
-  "quote_where": "sosyal medya paylaşımı"
- },
- {
   "id": "2026-12-12-para-masa-tenisi-ligi",
   "published_at": "2026-12-12T14:41:00Z",
   "title": "Para masa tenisinde Avrupa’da bir ilk: Türkiye 27 kulüplü lig kurdu",
@@ -3256,5 +3242,17 @@
   "source_url": "https://www.kibrisgercek.com/yeni-yila-yagissiz-ancak-soguk-havayla-girilmesi-bekleniyor",
   "image": "https://images.unsplash.com/photo-1603437873662-dc1f44901825?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "engin akyurt / Unsplash · temsili"
+ },
+ {
+  "id": "2026-12-30-tr-issizlik-kasim",
+  "published_at": "2026-12-30T07:41:00Z",
+  "title": "Türkiye’de işsizlik oranı kasımda yüzde 9,3’e çıktı",
+  "summary": "TÜİK’in mevsim etkisinden arındırılmış verilerine göre oran bir ayda 0,9 puan arttı, işsiz sayısı 361 bin kişi yükselerek 3 milyon 352 bine ulaştı. 15-24 yaş grubunda işsizlik 3 puan artışla yüzde 18,1 oldu.",
+  "region": "Türkiye",
+  "topic": "Ekonomi",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/ekonomi/issizlik-rakamlari-aciklandi/4175338",
+  "image": "https://images.unsplash.com/photo-1718220216044-006f43e3a9b1?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Bernd Dittrich / Unsplash · temsili"
  }
 ]
