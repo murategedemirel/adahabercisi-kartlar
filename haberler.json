@@ -3165,7 +3165,9 @@
   "quote": "Milli yapay zeka modellerimizin kabiliyetlerini geliştirecek, kritik teknolojilerde yeni projeleri hayata geçireceğiz.",
   "quote_by": "Mehmet Fatih Kacır",
   "quote_role": "Sanayi ve Teknoloji Bakanı",
-  "quote_where": "AA"
+  "quote_where": "AA",
+  "image": "https://images.unsplash.com/photo-1522030299830-16b8d3d049fe?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Mike Petrucci / Unsplash · temsili"
  },
  {
   "id": "2026-12-29-nadella-yasayanlar-icin-altin-cag",
@@ -3203,9 +3205,7 @@
   "region": "KKTC",
   "topic": "Gündem",
   "source": "Kıbrıs Postası",
-  "source_url": "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n623920-erkut-sahali-disisleri-bakanligi-gorevini-devraldi",
-  "image": "https://gundemkibriscom.teimg.com/crop/640x375/gundemkibris-com/uploads/2026/12/sahaaaa.jpg",
-  "image_credit": "Gündem Kıbrıs"
+  "source_url": "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n623920-erkut-sahali-disisleri-bakanligi-gorevini-devraldi"
  },
  {
   "id": "2026-12-29-guney-elektrik-zammi",
@@ -3239,7 +3239,9 @@
   "region": "Türkiye",
   "topic": "Sağlık",
   "source": "AA",
-  "source_url": "https://www.aa.com.tr/tr/gundem/hasta-haklari-yonetmeliginde-yapilan-degisiklik-resmi-gazetede/4175135"
+  "source_url": "https://www.aa.com.tr/tr/gundem/hasta-haklari-yonetmeliginde-yapilan-degisiklik-resmi-gazetede/4175135",
+  "image": "https://images.unsplash.com/photo-1777269749032-d8d458ae594d?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Tasha Kostyuk / Unsplash · temsili"
  },
  {
   "id": "2026-12-30-guney-atlantik-manyetik-anomali",
@@ -3249,6 +3251,8 @@
   "region": "Dünya",
   "topic": "Bilim",
   "source": "TRT Haber",
-  "source_url": "https://www.trthaber.com/haber/bilim-teknoloji/nasa-dunyanin-manyetik-alanindaki-dev-ve-buyuyen-anomaliyi-izliyor-968379.html"
+  "source_url": "https://www.trthaber.com/haber/bilim-teknoloji/nasa-dunyanin-manyetik-alanindaki-dev-ve-buyuyen-anomaliyi-izliyor-968379.html",
+  "image": "https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "NASA / Unsplash · temsili"
  }
 ]
