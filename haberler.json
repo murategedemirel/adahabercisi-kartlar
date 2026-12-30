@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-12-guney-kibris-dogal-gaz-28-yil",
-  "published_at": "2026-12-12T12:41:00Z",
-  "title": "Güney Kıbrıs 28 yıldır doğal gazı bekliyor",
-  "summary": "Rum yönetiminin 1998’de başlattığı doğal gaz hedefi, beş hükümet değişmesine karşın hâlâ gerçekleşmedi. Vasiliko’daki LNG terminalinin 2029’da tamamlanması öngörülüyor.",
-  "region": "Güney Kıbrıs",
-  "topic": "Ekonomi",
-  "source": "Kıbrıs Postası, Fileleftheros",
-  "source_url": "https://www.kibrispostasi.com/c58-GUNEY_KIBRIS/n622615-guney-kibrista-28-yildir-dogal-gaz-bekleniyor-bes-hukumet-degisti-tedarik-hl-saglanamadi"
- },
- {
   "id": "2026-12-12-geri-odeme-12-yeni-ilac",
   "published_at": "2026-12-12T13:41:00Z",
   "title": "12 yenilikçi ilaç daha geri ödeme listesine girdi, 7’si kanser için",
@@ -3254,5 +3244,17 @@
   "source_url": "https://www.trthaber.com/haber/bilim-teknoloji/nasa-dunyanin-manyetik-alanindaki-dev-ve-buyuyen-anomaliyi-izliyor-968379.html",
   "image": "https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "NASA / Unsplash · temsili"
+ },
+ {
+  "id": "2026-12-30-yilbasi-hava-yagissiz-soguk",
+  "published_at": "2026-12-30T06:41:00Z",
+  "title": "KKTC yeni yıla yağışsız ama soğuk bir havayla giriyor",
+  "summary": "Meteoroloji Dairesi’nin haftalık tahminine göre yılbaşında yağış beklenmiyor; 1-2 Ocak’ta hava parçalı ve çok bulutlu olacak. Gece sıcaklığı iç kesimlerde 5, dağlık bölgelerde 4 dereceye kadar inecek.",
+  "region": "KKTC",
+  "topic": "Hava",
+  "source": "Kıbrıs Gerçek",
+  "source_url": "https://www.kibrisgercek.com/yeni-yila-yagissiz-ancak-soguk-havayla-girilmesi-bekleniyor",
+  "image": "https://images.unsplash.com/photo-1603437873662-dc1f44901825?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "engin akyurt / Unsplash · temsili"
  }
 ]
