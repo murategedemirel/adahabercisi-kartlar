@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-12-elektromanyetik-alan-arilar",
-  "published_at": "2026-12-12T10:41:00Z",
-  "title": "Elektromanyetik alanlar arıların yön bulmasını bozuyor",
-  "summary": "Türkiye ile Slovenya’nın ortak TÜBİTAK projesinde, elektromanyetik alanların arılarda stres proteinlerini artırdığı ve kovana dönüşü zorlaştırdığı görüldü. Küresel ısınma ise arıları bitki örtüsünü değiştirerek dolaylı yoldan etkiliyor.",
-  "region": "Türkiye",
-  "topic": "Bilim",
-  "source": "AA",
-  "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/elektromanyetik-alanlar-bal-arilarinin-kovana-donusunu-zorlastiriyor/4156533",
-  "quote": "Elektromanyetik alanlar arıları direkt etkiliyor.",
-  "quote_by": "Prof. Dr. Meral Kekeçoğlu",
-  "quote_role": "Düzce Üniversitesi Arıcılık Araştırma Geliştirme ve Uygulama Merkezi Müdürü",
-  "quote_where": "AA'ya açıklama"
- },
- {
   "id": "2026-12-12-kktc-yagis-akdeniz-korucam",
   "published_at": "2026-12-12T11:41:00Z",
   "title": "Son 24 saatte en çok yağış Akdeniz ve Koruçam’a düştü",
@@ -3252,5 +3238,15 @@
   "quote_by": "Sarunas Jasikevicius",
   "quote_role": "Fenerbahçe Tarfin Başantrenörü",
   "quote_where": "maç sonu açıklaması (çeviri)"
+ },
+ {
+  "id": "2026-12-30-hasta-haklari-yonetmeligi",
+  "published_at": "2026-12-30T04:41:00Z",
+  "title": "Hastanelerde hasta ve çalışan hakları için yeni birimler kuruluyor",
+  "summary": "Hasta Hakları Yönetmeliği’ndeki değişiklik Resmi Gazete’de yayımlanarak yürürlüğe girdi; başvurular dijital bir sistemden de yapılabilecek. 200 ve üzeri yataklı hastanelerde kurulacak komisyonlar 30 gün içinde karar verecek, kararlara 10 gün içinde itiraz edilebilecek.",
+  "region": "Türkiye",
+  "topic": "Sağlık",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/gundem/hasta-haklari-yonetmeliginde-yapilan-degisiklik-resmi-gazetede/4175135"
  }
 ]
