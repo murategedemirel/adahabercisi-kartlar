@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-13-yerli-yapay-zeka-ultrason",
-  "published_at": "2026-12-13T08:50:00Z",
-  "title": "Ankara’da geliştirilen yapay zekâ 40 ülkede ultrason çekimine yön veriyor",
-  "summary": "ODTÜ Teknokent’teki SmartAlpha’nın yaklaşık 5 yılda geliştirdiği yazılım, çekim sırasında probun konumu, açısı ve basıncı için anlık uyarı veriyor. Görüntüyü değerlendirip tanı koyan yine hekim oluyor.",
-  "region": "Türkiye",
-  "topic": "Sağlık",
-  "source": "AA",
-  "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/yerli-yapay-zeka-40-ulkede-ultrason-cekimlerine-rehberlik-ediyor/4157236",
-  "quote": "Yapay zekamızı özellikle kas-iskelet sistemi ultrasonografisine göre eğittik.",
-  "quote_by": "Utku Kaya",
-  "quote_role": "SmartAlpha kurucu ortağı",
-  "quote_where": "AA'ya açıklama"
- },
- {
   "id": "2026-12-13-kktc-kuvvetli-yagis-uyarisi",
   "published_at": "2026-12-13T09:41:00Z",
   "title": "Kuzey sahili ve Karpaz için kuvvetli yağış uyarısı",
@@ -3268,5 +3254,21 @@
   "source_url": "https://www.kibrispostasi.com/c37-DUNYA/n623994-ozbekistanda-flamingo-surusu-goruntulendi-sulak-alanlar-gocmen-kuslara-yuva-oluyor",
   "image": "https://images.unsplash.com/photo-1553520077-205eb37650fa?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Yucel M / Unsplash · temsili"
+ },
+ {
+  "id": "2026-12-30-ktto-hukumet-programi-beklenti",
+  "published_at": "2026-12-30T19:41:00Z",
+  "title": "KTTO yeni hükümetten ilk 100 gün için somut adım istedi",
+  "summary": "Ticaret Odası, 4 Ocak’ta Meclis’te okunacak hükümet programında hayat pahalılığını düşürmenin ve rekabet gücünü geri kazanmanın öncelik olmasını istedi. Oda, ilk 100 gün için takvim ve ölçülebilir hedefler beklediğini açıkladı.",
+  "region": "KKTC",
+  "topic": "Ekonomi",
+  "source": "Gündem Kıbrıs",
+  "source_url": "https://www.gundemkibris.com/ktto-hukumet-programina-iliskin-beklentilerini-acikladi",
+  "quote": "Ülkemizin artık zaman kaybetmeye tahammülü yoktur.",
+  "quote_by": "Kıbrıs Türk Ticaret Odası",
+  "quote_role": "yazılı açıklama",
+  "quote_where": "Gündem Kıbrıs",
+  "image": "https://images.unsplash.com/photo-1637729423800-0fbe5923e9f6?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Caroline / Unsplash · temsili"
  }
 ]
