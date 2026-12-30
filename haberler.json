@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-12-hazine-bonosu-ic-borclanma-87-5-milyar",
-  "published_at": "2026-12-12T15:41:00Z",
-  "title": "Hazine bonosu ihalelerinden 4 milyar 78 milyon TL yeni borç",
-  "summary": "Maliye Bakanlığı 10 Aralık’taki üç hazine bonosu ihalesiyle ayrıca 12 milyon 450 bin dolar ve 2 milyon 500 bin sterlin topladı. Böylece 2026’daki iç borçlanma 87,5 milyar TL’ye ulaştı.",
-  "region": "KKTC",
-  "topic": "Ekonomi",
-  "source": "Kıbrıs Postası",
-  "source_url": "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n622604-hukumet-4-milyar-78-milyon-tl-daha-borclandi-2026daki-ic-borclanmanin-toplami-875-milyar-tl"
- },
- {
   "id": "2026-12-12-gikad-kadin-zirvesi-12-ulke",
   "published_at": "2026-12-12T16:41:00Z",
   "title": "Girişimci kadınlar zirvesi KKTC’de 12 ülkeden katılımcıyı buluşturdu",
@@ -3252,5 +3242,17 @@
   "source_url": "https://www.kibrispostasi.com/c58-GUNEY_KIBRIS/n623969-gambogemikonagi-gecis-kapisinin-2027de-acilmasi-icin-tek-seritli-yol-plani",
   "image": "https://images.unsplash.com/photo-1759061002646-6d5e077f22b4?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Tobias Pfeifer / Unsplash · temsili"
+ },
+ {
+  "id": "2026-12-30-mobilya-sektoru-2027-uyari",
+  "published_at": "2026-12-30T09:41:00Z",
+  "title": "Mobilyacılar uyardı: Sektör 2027’de yüzde 20 küçülebilir",
+  "summary": "Mobilya Sanayicileri Derneği Başkanı Hüseyin Ciddi, önlem alınmazsa işletmelerin yaklaşık üçte birinin ayakta kalamayabileceğini söyledi. Dernek, hükümetten ithalata karşı koruma ile enerji ve üretim maliyetlerinin düşürülmesini istedi.",
+  "region": "KKTC",
+  "topic": "Ekonomi",
+  "source": "Kıbrıs Postası",
+  "source_url": "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n623963-mobilya-sanayicileri-dernegi-mobilya-sektoru-2027de-yuzde-20-kuculebilir",
+  "image": "https://images.unsplash.com/photo-1762803841091-c5327f7aed37?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Caroline Badran / Unsplash · temsili"
  }
 ]
