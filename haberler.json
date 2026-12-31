@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-13-tua-8-yil-hedefler",
-  "published_at": "2026-12-13T16:41:00Z",
-  "title": "Türkiye Uzay Ajansı 8 yaşında: Sırada Ay görevi ve uzay limanı var",
-  "summary": "13 Aralık 2018’de kurulan ajans sekizinci yılını doldurdu. Bakan Kacır’ın paylaştığı yeni hedefler arasında ilk Ay görevi, Türk Uzay Limanı’nın faaliyete geçmesi ve İMECE-2 ile İMECE-3 uydularının fırlatılması bulunuyor.",
-  "region": "Türkiye",
-  "topic": "Bilim",
-  "source": "AA",
-  "source_url": "https://www.aa.com.tr/tr/gundem/bakan-kacir-turkiye-uzay-ajansinin-8-yilinda-gelecek-donem-hedeflerini-paylasti/4157429"
- },
- {
   "id": "2026-12-13-ercan-istanbul-bilet-tavan-fiyat",
   "published_at": "2026-12-13T17:41:00Z",
   "title": "Ercan–İstanbul biletleri için tavan fiyat çağrısı",
@@ -3288,5 +3278,21 @@
   "quote_where": "TRT Haber (çeviri)",
   "image": "https://images.unsplash.com/photo-1614314007212-0257d6e2f7d8?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "NASA / Unsplash · temsili"
+ },
+ {
+  "id": "2026-12-31-nsa-sifreleme-algoritmalari",
+  "published_at": "2026-12-31T10:41:00Z",
+  "title": "NSA, yapay zekâ nedeniyle riskli saydığı şifreleme algoritmalarını açıkladı",
+  "summary": "ABD Ulusal Güvenlik Ajansı, aralarında P-256 eğrisi ve eski DSA’nın da bulunduğu algoritmalardan hızla vazgeçilmesini istedi. Ajans, 2 Aralık’taki ilk uyarısında hangi algoritmaların etkilendiğini açıklamamıştı.",
+  "region": "Dünya",
+  "topic": "Teknoloji",
+  "source": "TRT Haber, NBC News",
+  "source_url": "https://www.trthaber.com/haber/dunya/nsa-guvenlik-acigi-barindiran-kriptografik-algoritmalari-acikladi-968544.html",
+  "quote": "Bu, kısa sürede kaydedilmiş kayda değer bir ilerlemeyi temsil ediyor.",
+  "quote_by": "Bart Preneel",
+  "quote_role": "KU Leuven profesörü",
+  "quote_where": "TRT Haber (çeviri)",
+  "image": "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "FlyD / Unsplash · temsili"
  }
 ]
