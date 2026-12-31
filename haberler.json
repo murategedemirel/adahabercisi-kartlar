@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-13-limasol-deprem-4-1",
-  "published_at": "2026-12-13T11:41:00Z",
-  "title": "Limasol’ün güneyinde sabah saatlerinde 4,1’lik deprem",
-  "summary": "Sarsıntı sabah 06.35’te Limasol’ün 36 km güneybatısında, 84 km derinlikte kaydedildi. Deprem kentte ve çevresinde hissedildi; hasar bildirilmedi.",
-  "region": "Güney Kıbrıs",
-  "topic": "Gündem",
-  "source": "Yenidüzen, TAK",
-  "source_url": "https://www.yeniduzen.com/limasol-aciklarinda-41-buyuklugunde-deprem-202690h.htm"
- },
- {
   "id": "2026-12-13-girne-resq-rally-paramedik",
   "published_at": "2026-12-13T12:41:00Z",
   "title": "Girne’de paramedik adayları acil müdahale yarışında buluştu",
@@ -3274,5 +3264,17 @@
   "source_url": "https://haberkibris.com/trump-dogu-akdeniz-ile-ilgili-tartismali-yasayi-onayladi-1944-2026-12-30.html",
   "image": "https://images.unsplash.com/photo-1761060279424-fc79b2e80635?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Nils Huenerfuerst / Unsplash · temsili"
+ },
+ {
+  "id": "2026-12-31-biyolojik-kalp-pili-domuz",
+  "published_at": "2026-12-31T05:41:00Z",
+  "title": "Tayvanlı bilim insanları domuz kalbinde biyolojik kalp pili oluşturdu",
+  "summary": "Nature Communications’ta yayımlanan deneyde kalbe enjekte edilen ipek fibroin jeli, bazı kas hücrelerini pil hücresi gibi çalıştırdı. Biyolojik pil 28 günlük deney süresince çalıştı, hiçbir domuz bayılmadı.",
+  "region": "Dünya",
+  "topic": "Bilim",
+  "source": "TRT Haber, ScienceAlert",
+  "source_url": "https://www.trthaber.com/haber/saglik/bilim-insanlari-atan-bir-kalbin-icinde-biyolojik-kalp-pili-uretti-968546.html",
+  "image": "https://images.unsplash.com/photo-1526930382372-67bf22c0fce2?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Pawel Czerwinski / Unsplash · temsili"
  }
 ]
