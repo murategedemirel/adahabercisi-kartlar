@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-13-magusa-karpaz-iklim-cagrisi",
-  "published_at": "2026-12-13T20:41:00Z",
-  "title": "Mağusa ve Karpaz için beş maddelik iklim önerisi",
-  "summary": "Her Daim Doğa Dostları ile Karpaz Dostları Derneği, Mağusa’daki seminerde COP31 sonrasını masaya yatırdı. İki örgüt kıyıların korunması, modern sulama ve yerel güneş enerjisi dahil beş ilke sıraladı.",
-  "region": "KKTC",
-  "topic": "Çevre",
-  "source": "Bugün Kıbrıs",
-  "source_url": "https://bugunkibris.com/cevre-orgutlerinden-magusa-ve-karpaz-icin-iklim-adaleti-cagrisi/"
- },
- {
   "id": "2026-12-14-siber-guvenlik-personel-alimi",
   "published_at": "2026-12-14T04:53:00Z",
   "title": "Siber Güvenlik Başkanlığı 255 sözleşmeli çalışan alıyor",
@@ -3296,5 +3286,17 @@
   "source_url": "https://www.kibrispostasi.com/c58-GUNEY_KIBRIS/n624069-antonio-guterres-yeni-gecis-noktalarinin-acilmasi-onemli-bir-basari",
   "image": "https://images.unsplash.com/photo-1763811939760-4923aa62d7f6?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "rishi / Unsplash · temsili"
+ },
+ {
+  "id": "2026-12-31-tff-harcama-limitleri",
+  "published_at": "2026-12-31T14:41:00Z",
+  "title": "TFF, ikinci transfer dönemi için kulüplerin harcama limitlerini güncelledi",
+  "summary": "Süper Lig’de en yüksek limit yaklaşık 11,69 milyar lirayla Galatasaray’ın; Fenerbahçe 11,41 milyar, Beşiktaş 7,04 milyar lirayla onu izliyor. Listenin en altında 925,7 milyon lirayla Kasımpaşa var.",
+  "region": "Türkiye",
+  "topic": "Spor",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/spor/tff-super-ligde-guncellenen-takim-harcama-limitlerini-acikladi/4177179",
+  "image": "https://images.unsplash.com/photo-1546717003-caee5f93a9db?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Victor / Unsplash · temsili"
  }
 ]
