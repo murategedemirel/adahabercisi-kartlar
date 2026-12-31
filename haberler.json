@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-13-pentagon-ufo-arsivi",
-  "published_at": "2026-12-13T13:41:00Z",
-  "title": "Pentagon’un UFO arşivine 81 yeni dosya eklendi",
-  "summary": "ABD Savunma Bakanlığı, belge ve ses kayıtlarından oluşan dokuzuncu paketi 11 Aralık’ta kamuoyuna açtı. Arşivde 1952’den 2026’ya uzanan pilot gözlemleri ve resmi raporlar yer alıyor.",
-  "region": "Dünya",
-  "topic": "Gündem",
-  "source": "AA",
-  "source_url": "https://www.aa.com.tr/tr/dunya/pentagonun-ufo-belgelerinde-onlarca-yila-yayilan-gozlemler-ihbarlar-ve-raporlar-one-cikiyor/4157264"
- },
- {
   "id": "2026-12-13-hasder-halkbilimi-sempozyumu",
   "published_at": "2026-12-13T14:41:00Z",
   "title": "Unutulan hesap yöntemlerinden masallara: HASDER sempozyumu Lefkoşa’da",
@@ -3278,5 +3268,17 @@
   "source_url": "https://www.aa.com.tr/tr/ekonomi/sigaranin-otvsinde-yeni-duzenleme/4176387",
   "image": "https://images.unsplash.com/photo-1632094183960-266df564e674?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Haim Charbit / Unsplash · temsili"
+ },
+ {
+  "id": "2026-12-31-dis-ticaret-acigi-kasim",
+  "published_at": "2026-12-31T07:41:00Z",
+  "title": "Dış ticaret açığı kasımda yüzde 30 büyüyerek 10,4 milyar dolar oldu",
+  "summary": "Kasımda ihracat yüzde 9,1 artışla 24,6 milyar dolara, ithalat yüzde 14,6 artışla 35 milyar dolara çıktı. Ocak–kasım döneminde açık yüzde 6,5 genişleyerek 88,1 milyar dolara ulaştı.",
+  "region": "Türkiye",
+  "topic": "Ekonomi",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-ihracati-kasimda-yuzde-9-1-ithalati-yuzde-14-6-artti/4176499",
+  "image": "https://images.unsplash.com/photo-1769837496184-32831581c55a?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Albert Stoynov / Unsplash · temsili"
  }
 ]
