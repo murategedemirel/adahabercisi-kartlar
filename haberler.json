@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-13-elektrik-uretimi-ekim",
-  "published_at": "2026-12-13T15:41:00Z",
-  "title": "Ekimde lisanslı elektrik üretimi yüzde 4,7 yükseldi",
-  "summary": "EPDK’nın ekim raporuna göre lisanslı üretim 26,6 milyon MWh oldu; en büyük pay yüzde 28,5 ile hidroelektrikten geldi. Faturalanan tüketim ise yüzde 2 artışla 23,4 milyon MWh’e çıktı.",
-  "region": "Türkiye",
-  "topic": "Ekonomi",
-  "source": "AA",
-  "source_url": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-elektrik-uretimi-ekimde-yuzde-4-7-artti/4157305"
- },
- {
   "id": "2026-12-13-tua-8-yil-hedefler",
   "published_at": "2026-12-13T16:41:00Z",
   "title": "Türkiye Uzay Ajansı 8 yaşında: Sırada Ay görevi ve uzay limanı var",
@@ -3282,5 +3272,21 @@
   "source_url": "https://www.aa.com.tr/tr/kultur/trt-ortak-yapimi-ve-destekli-filmler-2026da-290-festivalde-109-odul-kazandi/4176654",
   "image": "https://images.unsplash.com/photo-1778654959480-9531f93501fb?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Pierre G / Unsplash · temsili"
+ },
+ {
+  "id": "2026-12-31-uzay-istasyonunda-yilbasi",
+  "published_at": "2026-12-31T09:41:00Z",
+  "title": "Uzay istasyonunda yılbaşı: Menüde hindi, istiridye ve füme somon",
+  "summary": "Uluslararası Uzay İstasyonu’ndaki Expedition 75 ekibi 2027’yi Dünya’nın yaklaşık 400 km üzerinde, UTC saatine göre karşılıyor. Houston’da paketlenen menüde hindi ve patates püresinin yanında çikolata ve badem ezmesi de var.",
+  "region": "Dünya",
+  "topic": "Bilim",
+  "source": "TRT Haber",
+  "source_url": "https://www.trthaber.com/haber/turkiye/dunyanin-400-kilometre-uzerinde-yilbasi-uzay-menusunde-ne-var-968548.html",
+  "quote": "Bu yıl heyecanlıyım çünkü Noel tatilini uzayda geçiriyorum ve bu ilk kez oluyor.",
+  "quote_by": "Joshua Kutryk",
+  "quote_role": "Kanadalı astronot",
+  "quote_where": "TRT Haber (çeviri)",
+  "image": "https://images.unsplash.com/photo-1614314007212-0257d6e2f7d8?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "NASA / Unsplash · temsili"
  }
 ]
