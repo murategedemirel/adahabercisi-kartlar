@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-13-girne-resq-rally-paramedik",
-  "published_at": "2026-12-13T12:41:00Z",
-  "title": "Girne’de paramedik adayları acil müdahale yarışında buluştu",
-  "summary": "Girne Belediyesi’nin ev sahipliğinde Kale Arkası’nda yapılan Kıbrıs ResQ Rally 2026’ya beş üniversiteden öğrenciler katıldı. Takımlar ileri yaşam desteğinden triyaja uzanan beş aşamada gerçekçi senaryolarla sınandı.",
-  "region": "KKTC",
-  "topic": "Eğitim",
-  "source": "Bugün Kıbrıs",
-  "source_url": "https://bugunkibris.com/girnede-gelecegin-paramedikleri-hayat-kurtarmak-icin-yaristi/"
- },
- {
   "id": "2026-12-13-pentagon-ufo-arsivi",
   "published_at": "2026-12-13T13:41:00Z",
   "title": "Pentagon’un UFO arşivine 81 yeni dosya eklendi",
@@ -3276,5 +3266,17 @@
   "source_url": "https://www.trthaber.com/haber/saglik/bilim-insanlari-atan-bir-kalbin-icinde-biyolojik-kalp-pili-uretti-968546.html",
   "image": "https://images.unsplash.com/photo-1526930382372-67bf22c0fce2?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Pawel Czerwinski / Unsplash · temsili"
+ },
+ {
+  "id": "2026-12-31-sigara-otv-duzenlemesi",
+  "published_at": "2026-12-31T06:41:00Z",
+  "title": "Sigarada ÖTV oranı yüzde 40’a iniyor, asgari maktu vergi artıyor",
+  "summary": "Resmi Gazete’deki Cumhurbaşkanı Kararı’yla oran yüzde 42’den 40’a düşüyor, paket başına asgari maktu vergi 23,7404 liradan 28,05 liraya çıkıyor. 4 Ocak’ta yürürlüğe girecek kararla ocak-haziran döneminde Yİ-ÜFE güncellemesi yapılmayacak.",
+  "region": "Türkiye",
+  "topic": "Ekonomi",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/ekonomi/sigaranin-otvsinde-yeni-duzenleme/4176387",
+  "image": "https://images.unsplash.com/photo-1632094183960-266df564e674?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Haim Charbit / Unsplash · temsili"
  }
 ]
