@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-13-hasder-halkbilimi-sempozyumu",
-  "published_at": "2026-12-13T14:41:00Z",
-  "title": "Unutulan hesap yöntemlerinden masallara: HASDER sempozyumu Lefkoşa’da",
-  "summary": "HASDER’in 39. Halkbilimi Sempozyumu, Lefkoşa Türk Belediyesi’nin Merkez Lefkoşa Salonu’nda toplandı. Sunulan bildiriler Halkbilimi Dergisi’nde ve derneğin internet sitesinde yayımlanacak.",
-  "region": "KKTC",
-  "topic": "Kültür",
-  "source": "Bugün Kıbrıs",
-  "source_url": "https://bugunkibris.com/hasderin-39uncu-halkbilimi-sempozyumu-gerceklestirildi/"
- },
- {
   "id": "2026-12-13-elektrik-uretimi-ekim",
   "published_at": "2026-12-13T15:41:00Z",
   "title": "Ekimde lisanslı elektrik üretimi yüzde 4,7 yükseldi",
@@ -3280,5 +3270,17 @@
   "source_url": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-ihracati-kasimda-yuzde-9-1-ithalati-yuzde-14-6-artti/4176499",
   "image": "https://images.unsplash.com/photo-1769837496184-32831581c55a?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Albert Stoynov / Unsplash · temsili"
+ },
+ {
+  "id": "2026-12-31-trt-filmleri-109-odul",
+  "published_at": "2026-12-31T08:41:00Z",
+  "title": "TRT destekli 49 film 2026’da 290 festivalden 109 ödülle döndü",
+  "summary": "TRT’nin ortak yapımcısı olduğu ya da desteklediği 49 film bu yıl yurt içi ve yurt dışında 290 festivale katıldı. Filmlerin 37’si ulusal, 12’si uluslararası yapım; 2027’de 5 filmin vizyona girmesi planlanıyor.",
+  "region": "Türkiye",
+  "topic": "Kültür",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/kultur/trt-ortak-yapimi-ve-destekli-filmler-2026da-290-festivalde-109-odul-kazandi/4176654",
+  "image": "https://images.unsplash.com/photo-1778654959480-9531f93501fb?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Pierre G / Unsplash · temsili"
  }
 ]
