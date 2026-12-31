@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-14-vakifbank-dunya-sampiyonu",
-  "published_at": "2026-12-14T09:41:00Z",
-  "title": "VakıfBank, Türk finalinde 5. kez dünyanın zirvesine çıktı",
-  "summary": "Sarı-siyahlılar, FIVB Kadınlar Dünya Kulüpler Şampiyonası finalinde Eczacıbaşı Peron İstanbul’u 3-0 yendi (25-18, 25-22, 25-19). Türk takımlarının bu turnuvadaki şampiyonluk sayısı 9’a çıktı.",
-  "region": "Türkiye",
-  "topic": "Spor",
-  "source": "AA",
-  "source_url": "https://www.aa.com.tr/tr/spor/vakifbank-fivb-kadinlar-dunya-kulupler-sampiyonasinda-kupayi-5-kez-muzesine-goturdu/4157737"
- },
- {
   "id": "2026-12-14-otelciler-birligi-genel-kurul",
   "published_at": "2026-12-14T11:41:00Z",
   "title": "Otelciler Birliği çarşamba genel kurulda yönetimini seçecek",
@@ -3312,5 +3302,17 @@
   "source_url": "https://www.gundemkibris.com/susam-ve-cilekte-limit-ustu-bitki-koruma-urunu-tespit-edildi",
   "image": "https://images.unsplash.com/photo-1587393855524-087f83d95bc9?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Sviatoslav Huzii / Unsplash · temsili"
+ },
+ {
+  "id": "2026-12-31-avrupa-borsalari-yil-sonu",
+  "published_at": "2026-12-31T20:41:00Z",
+  "title": "Avrupa borsaları 2026’yı karışık kapattı, Euro Stoxx 50 yılda yüzde 9 kazandı",
+  "summary": "Yılbaşı arifesinde işlem hacminin düşük kaldığı son günde Stoxx Europe 600 yüzde 0,05 gerileyerek 662,68 puana indi, Londra’da FTSE 100 ise yüzde 0,11 yükseldi. Almanya, İtalya ve İsviçre borsaları tatil nedeniyle kapalıydı.",
+  "region": "Dünya",
+  "topic": "Ekonomi",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/ekonomi/avrupa-borsalari-yilin-son-islem-gununu-karisik-seyirle-tamamladi/4177408",
+  "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Maxim Hopman / Unsplash · temsili"
  }
 ]
