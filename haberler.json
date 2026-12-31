@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-14-meta-kuresel-erisim-sorunu",
-  "published_at": "2026-12-14T06:41:00Z",
-  "title": "Instagram, Facebook ve WhatsApp’ta dünya genelinde erişim sıkıntısı",
-  "summary": "Türkiye, Hindistan, Pakistan ve Avustralya’dan kullanıcılar giriş yapamadıklarını, mesaj gönderemediklerini ve akışı yenileyemediklerini bildiriyor. Meta, sorunun nedeni ve ne zaman giderileceği konusunda henüz resmi açıklama yapmadı.",
-  "region": "Dünya",
-  "topic": "Teknoloji",
-  "source": "TRT Haber, Kıbrıs Postası",
-  "source_url": "https://www.trthaber.com/haber/dunya/meta-platformlarinda-kuresel-erisim-sorunu-966461.html"
- },
- {
   "id": "2026-12-14-kktc-saganak-firtina-uyarisi",
   "published_at": "2026-12-14T07:41:00Z",
   "title": "Sağanak öğlene kadar sürecek, rüzgâr yer yer fırtınaya dönebilir",
@@ -3302,5 +3292,21 @@
   "source_url": "https://www.sondakika.com/guncel/haber-kktc-ye-gonderileceklerin-2027-gundelikleri-20578392/",
   "image": "https://images.unsplash.com/photo-1637497601387-0cc99a234251?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Nedret Binici / Unsplash · temsili"
+ },
+ {
+  "id": "2026-12-31-milli-sporcular-7027-madalya",
+  "published_at": "2026-12-31T17:41:00Z",
+  "title": "Milli sporcular 2026’da uluslararası arenada 7 bin 27 madalya kazandı",
+  "summary": "Gençlik ve Spor Bakanı Osman Aşkın Bak’ın açıkladığı tabloda 2 bin 151 altın, 2 bin 115 gümüş ve 2 bin 761 bronz madalya yer alıyor. Bak, madalya sayısındaki artışın 2027’de de süreceğine inandığını söyledi.",
+  "region": "Türkiye",
+  "topic": "Spor",
+  "source": "TRT Haber, AA",
+  "source_url": "https://www.trthaber.com/haber/turkiye/milli-sporculardan-2026da-7027-madalya-968672.html",
+  "quote": "2026, tarihi başarıların kazanıldığı, rekorların kırıldığı bir yıl oldu.",
+  "quote_by": "Osman Aşkın Bak",
+  "quote_role": "Gençlik ve Spor Bakanı",
+  "quote_where": "TRT Haber, AA",
+  "image": "https://images.unsplash.com/photo-1706374503312-7a4a4c030d2d?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "George Pisarevsky / Unsplash · temsili"
  }
 ]
