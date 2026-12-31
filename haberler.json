@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-13-mars-heyelan-envanteri",
-  "published_at": "2026-12-13T10:41:00Z",
-  "title": "İTÜ ekibi Mars’ta 411 yeni heyelan haritaladı",
-  "summary": "NASA’nın Mars Reconnaissance Orbiter görüntülerini tarayan araştırmacılar, küresel heyelan envanterini 3.118’den 3.529’a çıkardı. Çalışma Journal of Maps dergisinde açık erişimle yayımlandı.",
-  "region": "Türkiye",
-  "topic": "Bilim",
-  "source": "AA",
-  "source_url": "https://www.gunes.com/teknoloji/mars-yuzeyinde-yeni-kesif-411-heyelan-alani-haritalandi-1231466",
-  "quote": "Dolayısıyla envanteri yüzde 13 genişletti.",
-  "quote_by": "Tolga Görüm",
-  "quote_role": "Prof. Dr., İTÜ Avrasya Yer Bilimleri Enstitüsü",
-  "quote_where": "AA'ya açıklama"
- },
- {
   "id": "2026-12-13-limasol-deprem-4-1",
   "published_at": "2026-12-13T11:41:00Z",
   "title": "Limasol’ün güneyinde sabah saatlerinde 4,1’lik deprem",
@@ -3276,5 +3262,17 @@
   "quote_where": "AA",
   "image": "https://images.unsplash.com/photo-1529699211952-734e80c4d42b?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Randy Fath / Unsplash · temsili"
+ },
+ {
+  "id": "2026-12-31-abd-dogu-akdeniz-yasasi",
+  "published_at": "2026-12-31T04:41:00Z",
+  "title": "Trump, Kıbrıs’ı kilit ortak sayan Doğu Akdeniz yasasını imzaladı",
+  "summary": "Doğu Akdeniz Geçidi Yasası, Kıbrıs Cumhuriyeti, Yunanistan, İsrail ve Mısır’ı bölgede ABD’nin temel ortakları olarak sayıyor. Türkiye stratejideki ülkeler arasında yer almıyor; Dışişleri Bakanlığı bir yıl içinde Kongre’ye rapor sunacak.",
+  "region": "Dünya",
+  "topic": "Gündem",
+  "source": "Haber Kıbrıs",
+  "source_url": "https://haberkibris.com/trump-dogu-akdeniz-ile-ilgili-tartismali-yasayi-onayladi-1944-2026-12-30.html",
+  "image": "https://images.unsplash.com/photo-1761060279424-fc79b2e80635?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Nils Huenerfuerst / Unsplash · temsili"
  }
 ]
