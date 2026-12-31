@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-13-yat-limani-kapasite",
-  "published_at": "2026-12-13T19:41:00Z",
-  "title": "Dört yeni yat limanıyla bağlama kapasitesi 27 bine yaklaşıyor",
-  "summary": "Datça, Tekirdağ, Aydıncık ve Haliç’teki projeler toplam 943 yeni bağlama yeri ekleyecek. Türkiye’nin bugün 25.962 olan yat kapasitesi böylece yaklaşık 27 bine çıkacak.",
-  "region": "Türkiye",
-  "topic": "Turizm",
-  "source": "AA",
-  "source_url": "https://www.aa.com.tr/tr/ekonomi/turkiyede-yat-turizminin-kapasitesi-4-yeni-marinayla-artacak/4157327",
-  "quote": "Turizm faaliyetlerinin 4 mevsime yayılmasını hedefliyoruz.",
-  "quote_by": "Abdulkadir Uraloğlu",
-  "quote_role": "Ulaştırma ve Altyapı Bakanı",
-  "quote_where": "yazılı açıklama"
- },
- {
   "id": "2026-12-13-magusa-karpaz-iklim-cagrisi",
   "published_at": "2026-12-13T20:41:00Z",
   "title": "Mağusa ve Karpaz için beş maddelik iklim önerisi",
@@ -3298,5 +3284,17 @@
   "quote_where": "TRT Haber (çeviri)",
   "image": "https://images.unsplash.com/photo-1724185773486-0b39642e607e?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Jumping Jax / Unsplash · temsili"
+ },
+ {
+  "id": "2026-12-31-guterres-son-kibris-raporu",
+  "published_at": "2026-12-31T13:41:00Z",
+  "title": "Guterres son Kıbrıs raporunda müzakerelerdeki uzlaşılara dikkat çekti",
+  "summary": "Rum gazetesi Haravgi’nin aktardığına göre rapor, yeni geçiş noktaları açılması konusundaki anlaşmayı önemli bir başarı olarak niteliyor. BM Barış Gücü’nün görev süresinin uzatılması önerilirken Güvenlik Konseyi kararının 27 Ocak’ta çıkması bekleniyor.",
+  "region": "KKTC",
+  "topic": "Gündem",
+  "source": "Kıbrıs Postası, Bağımsız",
+  "source_url": "https://www.kibrispostasi.com/c58-GUNEY_KIBRIS/n624069-antonio-guterres-yeni-gecis-noktalarinin-acilmasi-onemli-bir-basari",
+  "image": "https://images.unsplash.com/photo-1763811939760-4923aa62d7f6?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "rishi / Unsplash · temsili"
  }
 ]
