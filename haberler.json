@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-13-ege-erulku-isvicre-madalya",
-  "published_at": "2026-12-13T18:51:00Z",
-  "title": "Kıbrıslı Türk bisikletçi Ege Erülkü İsviçre’de iki madalya kazandı",
-  "summary": "Erülkü, Grenchen’deki UCI C1 pist yarışlarında 11 Aralık’ta puanlı yarışta ikinci, 12 Aralık’ta omniumda üçüncü oldu. Genç sporcu 18-19 Aralık’ta Slovenya’nın Novo Mesto kentinde yeniden piste çıkacak.",
-  "region": "KKTC",
-  "topic": "Spor",
-  "source": "Kıbrıs Postası",
-  "source_url": "https://www.kibrispostasi.com/c41-SPOR/n622650-ege-erulkuden-isvicrede-buyuk-basari-2-gunde-2-madalya"
- },
- {
   "id": "2026-12-13-yat-limani-kapasite",
   "published_at": "2026-12-13T19:41:00Z",
   "title": "Dört yeni yat limanıyla bağlama kapasitesi 27 bine yaklaşıyor",
@@ -3292,5 +3282,21 @@
   "source_url": "https://www.gundemkibris.com/guney-kibrisin-nufusu-9974-bin-kisi",
   "image": "https://images.unsplash.com/photo-1723635453890-b2ade7d26d54?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Athina Vrikki / Unsplash · temsili"
+ },
+ {
+  "id": "2026-12-31-alzheimer-konusma-algoritmasi",
+  "published_at": "2026-12-31T12:41:00Z",
+  "title": "Konuşma kayıtları Alzheimer riskini yüzde 78,5 doğrulukla öngördü",
+  "summary": "Boston Üniversitesi’nin geliştirdiği algoritma, hafif bilişsel bozukluğu olan 166 kişinin ses kayıtlarıyla eğitildi. Model, altı yıl içinde Alzheimer’a ilerlemeyi kan örneği gerekmeden tahmin edebiliyor.",
+  "region": "Dünya",
+  "topic": "Sağlık",
+  "source": "TRT Haber, ScienceAlert",
+  "source_url": "https://www.trthaber.com/haber/dunya/alzheimerin-erken-bir-belirtisi-konusma-biciminde-gizli-olabilir-968545.html",
+  "quote": "Önemli bir tahmin kabiliyeti vardı.",
+  "quote_by": "Ioannis Paschalidis",
+  "quote_role": "Boston Üniversitesi, bilgisayar mühendisi",
+  "quote_where": "TRT Haber (çeviri)",
+  "image": "https://images.unsplash.com/photo-1724185773486-0b39642e607e?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Jumping Jax / Unsplash · temsili"
  }
 ]
