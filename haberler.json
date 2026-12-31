@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-14-online-banka-secimi-rehber",
-  "published_at": "2026-12-14T05:41:00Z",
-  "title": "Online banka seçerken nelere dikkat edilmeli? Merkez Bankası’ndan rehber",
-  "summary": "Kıbrıs Merkez Bankası, Avrupa Bankacılık Otoritesi’nin (EBA) dijital bankacılık kullanıcıları için hazırladığı yeni bilgi notunu öne çıkardı. Notta sağlayıcının lisansını EUCLID kaydından doğrulamak, çok faktörlü kimlik doğrulama kullanmak ve “şimdi al, sonra öde” borçlanmasına karşı dikkatli olmak öneriliyor.",
-  "region": "Güney Kıbrıs",
-  "topic": "Ekonomi",
-  "source": "Cyprus Mail",
-  "source_url": "https://cyprus-mail.com/2026/12/14/cbc-highlights-crucial-advice-on-choosing-digital-banking-services"
- },
- {
   "id": "2026-12-14-meta-kuresel-erisim-sorunu",
   "published_at": "2026-12-14T06:41:00Z",
   "title": "Instagram, Facebook ve WhatsApp’ta dünya genelinde erişim sıkıntısı",
@@ -3300,5 +3290,17 @@
   "source_url": "https://www.kibrispostasi.com/c37-DUNYA/n624095-2027ye-ilk-giren-ulkeler-belli-oldu-yeni-yil-pasifikten-basladi",
   "image": "https://images.unsplash.com/photo-1723071508034-413af037d103?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Benjamin Chambon / Unsplash · temsili"
+ },
+ {
+  "id": "2026-12-31-kktc-gundelikleri-2027",
+  "published_at": "2026-12-31T16:41:00Z",
+  "title": "KKTC’ye görevlendirilecek kamu personelinin 2027 gündelikleri belli oldu",
+  "summary": "KKTC’ye sürekli ya da geçici görevle gidecekler için 1 Ocak 2027’den geçerli gündelikler Cumhurbaşkanı Kararı ile Resmi Gazete’de yayımlandı. En yüksek tutar, TBMM Başkanı ve Cumhurbaşkanı Yardımcısı için günlük 3 bin 277 lira oldu.",
+  "region": "Türkiye",
+  "topic": "Ekonomi",
+  "source": "AA",
+  "source_url": "https://www.sondakika.com/guncel/haber-kktc-ye-gonderileceklerin-2027-gundelikleri-20578392/",
+  "image": "https://images.unsplash.com/photo-1637497601387-0cc99a234251?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Nedret Binici / Unsplash · temsili"
  }
 ]
