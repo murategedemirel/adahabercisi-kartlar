@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-14-siber-guvenlik-personel-alimi",
-  "published_at": "2026-12-14T04:53:00Z",
-  "title": "Siber Güvenlik Başkanlığı 255 sözleşmeli çalışan alıyor",
-  "summary": "Resmi Gazete’deki ilana göre 251 kişi Ankara’daki merkezde, 4 kişi İstanbul İl Temsilciliği’nde görev alacak. Başvurular 25 Aralık’a kadar kariyerkapisi.gov.tr üzerinden yapılıyor.",
-  "region": "Türkiye",
-  "topic": "Ekonomi",
-  "source": "AA",
-  "source_url": "https://www.aa.com.tr/tr/gundem/siber-guvenlik-baskanligi-255-sozlesmeli-personel-alacak/4157710"
- },
- {
   "id": "2026-12-14-online-banka-secimi-rehber",
   "published_at": "2026-12-14T05:41:00Z",
   "title": "Online banka seçerken nelere dikkat edilmeli? Merkez Bankası’ndan rehber",
@@ -3298,5 +3288,17 @@
   "source_url": "https://www.aa.com.tr/tr/spor/tff-super-ligde-guncellenen-takim-harcama-limitlerini-acikladi/4177179",
   "image": "https://images.unsplash.com/photo-1546717003-caee5f93a9db?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Victor / Unsplash · temsili"
+ },
+ {
+  "id": "2026-12-31-yeni-yil-pasifik",
+  "published_at": "2026-12-31T15:41:00Z",
+  "title": "2027 Pasifik’ten başladı: Yeni yılı ilk Kiribati karşıladı",
+  "summary": "Kiribati’yi Samoa Adaları, Yeni Zelanda ve Avustralya izledi; Avustralya 2027’ye KKTC saatiyle 15.00’te girdi. Auckland ve Wellington’da havai fişekler atılırken Auckland’daki Sky Tower ışıklarla süslendi.",
+  "region": "Dünya",
+  "topic": "Gündem",
+  "source": "Kıbrıs Postası",
+  "source_url": "https://www.kibrispostasi.com/c37-DUNYA/n624095-2027ye-ilk-giren-ulkeler-belli-oldu-yeni-yil-pasifikten-basladi",
+  "image": "https://images.unsplash.com/photo-1723071508034-413af037d103?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Benjamin Chambon / Unsplash · temsili"
  }
 ]
