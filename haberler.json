@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-14-kktc-saganak-firtina-uyarisi",
-  "published_at": "2026-12-14T07:41:00Z",
-  "title": "Sağanak öğlene kadar sürecek, rüzgâr yer yer fırtınaya dönebilir",
-  "summary": "Meteoroloji Dairesi’ne göre alçak basınç ve cephe nedeniyle öğle saatlerine dek yer yer gök gürültülü sağanak bekleniyor; öğleden sonra hava parçalı bulutlu olacak. Sıcaklık iç kesim ve kıyılarda 16-19, dağlık bölgelerde 11-14 derece; kuzey ve doğudan esen rüzgâr zaman zaman kuvvetli, yer yer fırtına şeklinde.",
-  "region": "KKTC",
-  "topic": "Hava",
-  "source": "Kıbrıs Gerçek",
-  "source_url": "https://www.kibrisgercek.com/kktcde-bugun-saganak-yagis-ve-yer-yer-firtina-bekleniyor"
- },
- {
   "id": "2026-12-14-iis-guvenlik-acigi-uyarisi",
   "published_at": "2026-12-14T09:01:00Z",
   "title": "Bilgisayar Mühendisleri Odası’ndan kurumlara “güncelleme yapın” çağrısı",
@@ -3308,5 +3298,21 @@
   "quote_where": "TRT Haber, AA",
   "image": "https://images.unsplash.com/photo-1706374503312-7a4a4c030d2d?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "George Pisarevsky / Unsplash · temsili"
+ },
+ {
+  "id": "2026-12-31-erhurman-yeni-yil-mesaji",
+  "published_at": "2026-12-31T18:41:00Z",
+  "title": "Erhürman’dan yeni yıl mesajı: “Biz yapabiliriz”",
+  "summary": "Cumhurbaşkanı Tufan Erhürman, 2027’nin Kıbrıs Türk halkı için her alanda bir yeniden doğuş yılı olmasını diledi. “Yapamayız” anlayışının 2026’da bırakılması çağrısında bulunan Erhürman, barışın temellerinin güçlenmesini istedi.",
+  "region": "KKTC",
+  "topic": "Gündem",
+  "source": "Gündem Kıbrıs, Yenidüzen",
+  "source_url": "https://www.gundemkibris.com/erhurman-biz-yapabiliriz-yapmak-ve-pek-cok-seyi-degistirmek-zorundayiz",
+  "quote": "Yapmak, pek çok şeyi değiştirmek zorundayız! Başka yolumuz yok!",
+  "quote_by": "Tufan Erhürman",
+  "quote_role": "KKTC Cumhurbaşkanı",
+  "quote_where": "Yeni yıl mesajı",
+  "image": "https://images.unsplash.com/photo-1498931299472-f7a63a5a1cfa?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Ray Hennessy / Unsplash · temsili"
  }
 ]
