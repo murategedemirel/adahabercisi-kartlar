@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-13-ercan-istanbul-bilet-tavan-fiyat",
-  "published_at": "2026-12-13T17:41:00Z",
-  "title": "Ercan–İstanbul biletleri için tavan fiyat çağrısı",
-  "summary": "Turizm Bakanlığı eski Müsteşarı İsmet Esenyel, Ercan–İstanbul gidiş-dönüş ekonomi biletinin 11.000 ile 17.050 TL arasında olduğunu hatırlattı. Esenyel, Türkiye iç hatlarındaki 6.990 TL’lik tavanla kıyaslayarak düzenleme istedi.",
-  "region": "KKTC",
-  "topic": "Ekonomi",
-  "source": "Yenidüzen",
-  "source_url": "https://www.yeniduzen.com/esenyel-turkiyeden-kibrisa-ulasim-avrupaya-ucmaktan-pahali-202708h.htm",
-  "quote": "Tavan fiyat uygulaması hem yolcu, hem turist için artık olmaz ise olmazdır.",
-  "quote_by": "İsmet Esenyel",
-  "quote_role": "Turizm Bakanlığı eski Müsteşarı",
-  "quote_where": "Yenidüzen"
- },
- {
   "id": "2026-12-13-ege-erulku-isvicre-madalya",
   "published_at": "2026-12-13T18:51:00Z",
   "title": "Kıbrıslı Türk bisikletçi Ege Erülkü İsviçre’de iki madalya kazandı",
@@ -3294,5 +3280,17 @@
   "quote_where": "TRT Haber (çeviri)",
   "image": "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "FlyD / Unsplash · temsili"
+ },
+ {
+  "id": "2026-12-31-guney-kibris-nufus-2025",
+  "published_at": "2026-12-31T11:41:00Z",
+  "title": "Güney Kıbrıs’ın nüfusu 2025 sonunda 997 bin 400’e ulaştı",
+  "summary": "Rum İstatistik Servisi verilerine göre nüfus bir yılda yüzde 1,5 arttı. 65 yaş üstünün payı yüzde 18,7’ye çıkarken 15 yaş altındakilerin payı yüzde 15’te kaldı.",
+  "region": "Güney Kıbrıs",
+  "topic": "Gündem",
+  "source": "Gündem Kıbrıs (Fileleftheros)",
+  "source_url": "https://www.gundemkibris.com/guney-kibrisin-nufusu-9974-bin-kisi",
+  "image": "https://images.unsplash.com/photo-1723635453890-b2ade7d26d54?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Athina Vrikki / Unsplash · temsili"
  }
 ]
