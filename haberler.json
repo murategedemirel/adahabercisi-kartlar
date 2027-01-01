@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-14-kazakistan-artemis-anlasmalari",
-  "published_at": "2026-12-14T11:48:00Z",
-  "title": "Kazakistan, Artemis Anlaşmaları’nın 79. imzacısı oldu",
-  "summary": "Ay ve Mars’ın barışçıl keşfine yönelik NASA öncülüğündeki anlaşmaya katılım belgesi Miami’de NASA Başkanı Jared Isaacman’a teslim edildi. Cumhurbaşkanı Tokayev adımı önemli ve zamanında buldu.",
-  "region": "Dünya",
-  "topic": "Bilim",
-  "source": "AA",
-  "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/kazakistan-nasanin-artemis-anlasmalarina-katildi/4158214",
-  "quote": "Kazakistan, böylesine önemli bir uzay tarihinin ayrılmaz parçası haline geldi.",
-  "quote_by": "Jared Isaacman",
-  "quote_role": "NASA Başkanı",
-  "quote_where": "AA (çeviri)"
- },
- {
   "id": "2026-12-14-sbtu-metalastik-alasim",
   "published_at": "2026-12-14T12:41:00Z",
   "title": "Sivas’ta basınçla şekil değiştirip eski hâline dönen alaşım üretildi",
@@ -3316,5 +3302,21 @@
   "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/abdden-starcloud-sirketine-yorungede-88-bin-veri-merkezi-isletme-izni/4177611",
   "image": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "NASA / Unsplash · temsili"
+ },
+ {
+  "id": "2027-01-01-litvanya-ab-donem-baskanligi",
+  "published_at": "2027-01-01T05:41:00Z",
+  "title": "AB Konseyi dönem başkanlığı bugünden itibaren Litvanya’da",
+  "summary": "Litvanya, İrlanda’dan devraldığı görevi 30 Haziran 2027’ye kadar yürütecek, ardından başkanlık Yunanistan’a geçecek. Vilnius yönetimi güvenlik, savunma ve Ukrayna’ya desteği önceliklerinin merkezine koydu.",
+  "region": "Dünya",
+  "topic": "Gündem",
+  "source": "AA",
+  "source_url": "https://www.haberler.com/guncel/litvanya-ab-konseyi-donem-baskanligini-irlanda-dan-20578217-haberi/",
+  "quote": "Avrupa'nın güvenlik tartışmalarına değil, gerçek savunma kapasitesine ihtiyacı var.",
+  "quote_by": "Kęstutis Budrys",
+  "quote_role": "Litvanya Dışişleri Bakanı",
+  "quote_where": "AA (çeviri)",
+  "image": "https://images.unsplash.com/photo-1681675896751-10fabe479843?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Yevheniia / Unsplash · temsili"
  }
 ]
