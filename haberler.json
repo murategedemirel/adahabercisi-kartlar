@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-15-asgari-ucret-ikinci-toplanti",
-  "published_at": "2026-12-15T06:56:00Z",
-  "title": "TÜRK-İŞ, 2027 asgari ücretinin ikinci toplantısına da katılmadı",
-  "summary": "Hükümet ve işveren temsilcileri bu sabah Çalışma Bakanlığı’nda buluştu. Net 28.075 lira olan ücretin yeni tutarının 31 Aralık’a kadar belirlenmesi ve 1 Ocak 2027’de yürürlüğe girmesi hedefleniyor.",
-  "region": "Türkiye",
-  "topic": "Ekonomi",
-  "source": "AA, TRT Haber",
-  "source_url": "https://www.haberler.com/guncel/asgari-ucret-tespit-komisyonu-2027-icin-ikinci-kez-20526166-haberi/"
- },
- {
   "id": "2026-12-15-iskele-belediye-meclisi",
   "published_at": "2026-12-15T07:55:00Z",
   "title": "İskele Belediye Meclisi yeni dönemde görev dağılımını yaptı",
@@ -3332,5 +3322,17 @@
   "source_url": "https://www.kibrispostasi.com/c58-GUNEY_KIBRIS/n624147-guney-kibrista-krediler-kasim-ayinda-381-milyon-euro-artti",
   "image": "https://images.unsplash.com/photo-1621280336935-ed7cae618aac?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Ibrahim Boran / Unsplash · temsili"
+ },
+ {
+  "id": "2027-01-01-polonya-500-bin-yillik-aletler",
+  "published_at": "2027-01-01T17:41:00Z",
+  "title": "Polonya’daki mağarada 500 bin yıllık taş aletler bulundu",
+  "summary": "Wrocław Üniversitesi ekibi, Wieluń Platosu’ndaki bir karst mağarasında 400-500 bin yıl öncesine tarihlenen çört aletler çıkardı. Araştırmacılar mağarayı Neandertallerden önceki insan topluluklarının kullanmış olabileceğini düşünüyor.",
+  "region": "Dünya",
+  "topic": "Bilim",
+  "source": "Kıbrıs Postası",
+  "source_url": "https://www.kibrispostasi.com/c37-DUNYA/n624126-polonyada-500-bin-yillik-insan-izleri-kesfedildi",
+  "image": "https://images.unsplash.com/photo-1791522503878-b4cd3be935ea?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Julian Kraus / Unsplash · temsili"
  }
 ]
