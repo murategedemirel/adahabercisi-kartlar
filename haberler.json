@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-14-sbtu-metalastik-alasim",
-  "published_at": "2026-12-14T12:41:00Z",
-  "title": "Sivas’ta basınçla şekil değiştirip eski hâline dönen alaşım üretildi",
-  "summary": "SBTÜ ekibinin geliştirdiği METALASTİK, 2,6 gigapaskal dayanıma ulaştı ve ilk kez 3D yazıcıyla üretildi. TÜBİTAK destekli projenin 18 ayda tamamlanması hedefleniyor.",
-  "region": "Türkiye",
-  "topic": "Bilim",
-  "source": "AA",
-  "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/akademisyenler-basinc-altinda-sekil-degistirebilen-yuksek-dayanimli-alasim-gelistirdi/4158162",
-  "quote": "Bu haliyle dünyanın en güçlü şekil hafızalı alaşımını ürettiğimizi söylemek bilimsel açıdan yanlış olmayacaktır.",
-  "quote_by": "Nazım Babacan",
-  "quote_role": "Doç. Dr., SBTÜ Makine Mühendisliği Bölüm Başkanı",
-  "quote_where": "AA"
- },
- {
   "id": "2026-12-14-guney-akilli-trafik-isiklari",
   "published_at": "2026-12-14T13:52:00Z",
   "title": "Güney Kıbrıs’ta 125 akıllı trafik ışığının önü açıldı",
@@ -3318,5 +3304,17 @@
   "quote_where": "AA (çeviri)",
   "image": "https://images.unsplash.com/photo-1681675896751-10fabe479843?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Yevheniia / Unsplash · temsili"
+ },
+ {
+  "id": "2027-01-01-cikis-harci-imei-2027",
+  "published_at": "2027-01-01T06:41:00Z",
+  "title": "Yurt dışı çıkış harcı 1.590 liraya, IMEI kayıt ücreti 69 bin 358 liraya çıktı",
+  "summary": "Resmi Gazete’nin mükerrer sayısındaki kararla yeni tarifeler bugün uygulanmaya başladı; artışta yüzde 27,83’lük yeniden değerleme oranı esas alındı. 2026’da 1.250 lira harcı ödeyip 10 Ocak’a kadar yurt dışına çıkanlardan fark alınmayacak.",
+  "region": "Türkiye",
+  "topic": "Ekonomi",
+  "source": "Euronews Türkçe",
+  "source_url": "https://tr.euronews.com/2027/01/01/yurt-disi-cikis-harci-ve-imei-kayit-ucretinde-yeni-tarife-uygulanmaya-basladi",
+  "image": "https://images.unsplash.com/photo-1490430657723-4d607c1503fc?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "JESHOOTS.COM / Unsplash · temsili"
  }
 ]
