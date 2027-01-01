@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-14-otelciler-birligi-genel-kurul",
-  "published_at": "2026-12-14T11:41:00Z",
-  "title": "Otelciler Birliği çarşamba genel kurulda yönetimini seçecek",
-  "summary": "Kıbrıs Türk Otelciler Birliği’nin 37. Olağan Genel Kurulu çarşamba saat 10.00’da Girne Dome Otel’de toplanacak. Başkan Dimağ Çağıner’in konuşmasının ardından raporlar oylanacak, başkanlık ve kurullar için seçim yapılacak.",
-  "region": "KKTC",
-  "topic": "Turizm",
-  "source": "TAK, Yenidüzen",
-  "source_url": "https://www.yeniduzen.com/otelciler-birliginin-37nci-olagan-genel-kurulu-carsamba-gunu-yapilacak-202727h.htm"
- },
- {
   "id": "2026-12-14-kazakistan-artemis-anlasmalari",
   "published_at": "2026-12-14T11:48:00Z",
   "title": "Kazakistan, Artemis Anlaşmaları’nın 79. imzacısı oldu",
@@ -3314,5 +3304,17 @@
   "source_url": "https://www.aa.com.tr/tr/ekonomi/avrupa-borsalari-yilin-son-islem-gununu-karisik-seyirle-tamamladi/4177408",
   "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Maxim Hopman / Unsplash · temsili"
+ },
+ {
+  "id": "2027-01-01-starcloud-yorunge-veri-merkezi",
+  "published_at": "2027-01-01T04:41:00Z",
+  "title": "FCC, Starcloud’a yörüngede 88 bin veri merkezi işletme izni verdi",
+  "summary": "ABD Federal İletişim Komisyonu, şirketin alçak Dünya yörüngesinde 88 bine kadar veri merkezinden oluşan uydu ağını onayladı. Konuşlandırma 30 Aralık 2033’e kadar başlamalı, 2040 sonuna kadar tamamlanmalı.",
+  "region": "Dünya",
+  "topic": "Teknoloji",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/bilim-teknoloji/abdden-starcloud-sirketine-yorungede-88-bin-veri-merkezi-isletme-izni/4177611",
+  "image": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "NASA / Unsplash · temsili"
  }
 ]
