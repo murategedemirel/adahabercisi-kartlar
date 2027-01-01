@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-14-arucad-fotograf-sergisi",
-  "published_at": "2026-12-14T15:41:00Z",
-  "title": "ARUCAD mezunu fotoğrafçının sergisi Girne’de açıldı",
-  "summary": "Paris’te yaşayan Ali Ghorbani Moghaddam’ın “The Things We Leave Behind” sergisi Girne’deki Art Rooms’ta izleyiciyle buluştu. Geçmişin bugüne bıraktığı izleri fotoğrafla işleyen sergi 4 Şubat 2027’ye kadar gezilebilecek.",
-  "region": "KKTC",
-  "topic": "Kültür",
-  "source": "Haber Kıbrıs",
-  "source_url": "https://haberkibris.com/arucadda-fotograf-sergisi-acildi-1534-2026-12-14.html"
- },
- {
   "id": "2026-12-14-stm-neta-batik-ucak",
   "published_at": "2026-12-14T16:47:00Z",
   "title": "Yerli insansız denizaltı aracı Kaş açıklarında batık uçağı görüntüledi",
@@ -3320,5 +3310,17 @@
   "source_url": "https://www.aa.com.tr/tr/dunya/kanada-basbakani-carney-abdnin-gumruk-vergisi-artisinin-hicbir-hakli-gerekcesi-olmadigini-belirtti/4177667",
   "image": "https://images.unsplash.com/photo-1770319942638-a5989632f2ad?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Rob Dean / Unsplash · temsili"
+ },
+ {
+  "id": "2027-01-01-kktc-yilin-ilk-gunu-hava",
+  "published_at": "2027-01-01T09:53:00Z",
+  "title": "Yılın ilk günü güneşli, geceler soğuk",
+  "summary": "Meteoroloji Dairesi’ne göre bugün iç kesimlerde ve sahillerde en yüksek sıcaklık 16-19 derece olacak; gece iç kesimlerde 5 dereceye kadar düşecek. Kuzeyden esen rüzgâr zaman zaman kuvvetli hamleler yapacak.",
+  "region": "KKTC",
+  "topic": "Hava",
+  "source": "Gündem Kıbrıs",
+  "source_url": "https://www.gundemkibris.com/hava-durumu-1",
+  "image": "https://images.unsplash.com/photo-1601297183305-6df142704ea2?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Ritam Baishya / Unsplash · temsili"
  }
 ]
