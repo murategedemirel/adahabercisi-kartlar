@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-14-ktsyd-basketbol-kupasi",
-  "published_at": "2026-12-14T19:41:00Z",
-  "title": "KTSYD Basketbol Kupası 17-22 Aralık’ta kadın ve erkeklerde oynanacak",
-  "summary": "Spor Yazarları Derneği ile Basketbol Federasyonu, kupayı bu yıl yeniden düzenleme kararı aldı. Turnuva öncesinde 16 Aralık Çarşamba 11.30’da KTSYD’de basın toplantısı yapılacak.",
-  "region": "KKTC",
-  "topic": "Spor",
-  "source": "Kıbrıs Postası",
-  "source_url": "https://www.kibrispostasi.com/c41-SPOR/n622726-ktsyd-basketbol-kupasi-1722-aralikta-duzenlenecek"
- },
- {
   "id": "2026-12-14-akilli-su-yonetimi",
   "published_at": "2026-12-14T20:41:00Z",
   "title": "Suyun miktarı ve kalitesi sensörlerle anlık takip edilecek",
@@ -3324,5 +3314,21 @@
   "source_url": "https://www.trthaber.com/haber/gundem/dunyada-cocuklara-sosyal-medya-kisitlamalari-yayginlasiyor-968772.html",
   "image": "https://images.unsplash.com/photo-1611926653458-09294b3142bf?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Adem AY / Unsplash · temsili"
+ },
+ {
+  "id": "2027-01-01-viyana-yeni-yil-konseri-2027",
+  "published_at": "2027-01-01T13:41:00Z",
+  "title": "Viyana Yeni Yıl Konseri, Josef Strauss’un 200. yaşına adandı",
+  "summary": "Viyana Filarmoni’nin Musikverein’daki geleneksel 1 Ocak konserinde şefliği ilk kez Tugan Sokhiev üstlendi. Programa Cécile Chaminade’ın bir eseri dahil, konserde daha önce hiç çalınmamış dört parça girdi.",
+  "region": "Dünya",
+  "topic": "Kültür",
+  "source": "ORF",
+  "source_url": "https://wien.orf.at/stories/3385661/",
+  "quote": "Programda ünlü bir şey olmalı, ama yeni bir şey de.",
+  "quote_by": "Tugan Sokhiev",
+  "quote_role": "şef",
+  "quote_where": "ORF (çeviri)",
+  "image": "https://images.unsplash.com/photo-1769782522734-de6fe24b0c63?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Jouwen Wang / Unsplash · temsili"
  }
 ]
