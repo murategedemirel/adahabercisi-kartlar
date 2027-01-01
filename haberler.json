@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-14-akilli-su-yonetimi",
-  "published_at": "2026-12-14T20:41:00Z",
-  "title": "Suyun miktarı ve kalitesi sensörlerle anlık takip edilecek",
-  "summary": "Tarım ve Orman Bakanlığı, 2027-2029 döneminde bir bölgede pilot Akıllı Su Yönetim Sistemi kuracak. Şu an 235 noktada çalışan taşkın tahmin sistemi TATUS’un da 2030’a kadar tüm ülkeye yayılması hedefleniyor.",
-  "region": "Türkiye",
-  "topic": "Çevre",
-  "source": "TRT Haber, AA",
-  "source_url": "https://www.trthaber.com/haber/turkiye/su-kaynaklarinin-miktari-ve-kalitesi-anlik-izlenecek-966502.html"
- },
- {
   "id": "2026-12-15-dortlu-savunma-is-birligi",
   "published_at": "2026-12-15T04:48:00Z",
   "title": "Güney Kıbrıs, Fransa, Yunanistan ve İtalya ortak askerî eğitimi genişletiyor",
@@ -3330,5 +3320,17 @@
   "quote_where": "ORF (çeviri)",
   "image": "https://images.unsplash.com/photo-1769782522734-de6fe24b0c63?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Jouwen Wang / Unsplash · temsili"
+ },
+ {
+  "id": "2027-01-01-alperen-fiba-yilin-avrupali-oyuncusu",
+  "published_at": "2027-01-01T14:41:00Z",
+  "title": "FIBA, Alperen Şengün’ü 2026’nın en iyi Avrupalı oyuncusu seçti",
+  "summary": "NBA’de Houston Rockets forması giyen 24 yaşındaki milli basketbolcunun ödülünü FIBA sosyal medyadan duyurdu. Şengün, Rockets’la çıktığı 30 maçta ortalama 23 sayı, 9,2 ribaund ve 7,3 asist üretti.",
+  "region": "Türkiye",
+  "topic": "Spor",
+  "source": "AA",
+  "source_url": "https://www.memurlar.net/haber/1189131/alperen-2026-nin-yilinin-en-iyi-avrupali-oyuncusu-secildi.html",
+  "image": "https://images.unsplash.com/photo-1546519638-68e109498ffc?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Markus Spiske / Unsplash · temsili"
  }
 ]
