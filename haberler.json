@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-15-dortlu-savunma-is-birligi",
-  "published_at": "2026-12-15T04:48:00Z",
-  "title": "Güney Kıbrıs, Fransa, Yunanistan ve İtalya ortak askerî eğitimi genişletiyor",
-  "summary": "Dört ülkenin savunma yetkilileri 10 Aralık’ta Paris’te buluştu, ortak açıklama dün yayımlandı. Eğitimlerde insansız sistemler, siber savunma ve deniz güvenliği öne çıkacak.",
-  "region": "Güney Kıbrıs",
-  "topic": "Gündem",
-  "source": "Cyprus Mail",
-  "source_url": "https://cyprus-mail.com/2026/12/15/cyprus-france-greece-and-italy-pledge-deeper-defence-cooperation"
- },
- {
   "id": "2026-12-15-yeni-euro-banknotlari",
   "published_at": "2026-12-15T05:47:00Z",
   "title": "Euro banknotlarının yeni yüzü nehirler ve kuşlar olacak",
@@ -3332,5 +3322,17 @@
   "source_url": "https://www.memurlar.net/haber/1189131/alperen-2026-nin-yilinin-en-iyi-avrupali-oyuncusu-secildi.html",
   "image": "https://images.unsplash.com/photo-1546519638-68e109498ffc?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Markus Spiske / Unsplash · temsili"
+ },
+ {
+  "id": "2027-01-01-takata-hava-yastigi-uyarisi",
+  "published_at": "2027-01-01T15:41:00Z",
+  "title": "Bakanlıktan Takata uyarısı: Riskli araç kullanılmasın",
+  "summary": "Bayındırlık ve Ulaştırma Bakanlığı, Takata riski doğrulanıp giderilmemiş araçların kullanılmamasını ve kaynağı belirsiz hava yastığı taktırılmamasını istedi. Bakanlık, doğrulanmamış geri çağırma listelerine değil resmî duyurulara itibar edilmesi çağrısı yaptı.",
+  "region": "KKTC",
+  "topic": "Ulaşım",
+  "source": "Kıbrıs Postası",
+  "source_url": "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n624142-bayindirlik-ve-ulastirma-bakanligindan-takata-hava-yastigi-uyarisi",
+  "image": "https://images.unsplash.com/photo-1604432264352-54fdecccf881?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Rob Scholten / Unsplash · temsili"
  }
 ]
