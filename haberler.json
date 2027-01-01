@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-14-guney-kara-para-dusuk-risk",
-  "published_at": "2026-12-14T17:41:00Z",
-  "title": "Güney Kıbrıs, kara para aklama endeksinde ilk kez “daha düşük risk” grubunda",
-  "summary": "Basel AML Endeksi’nin 2026 sonuçlarında Güney Kıbrıs, kara para aklama riski bakımından ilk kez “daha düşük risk” kategorisinde yer aldı. Hristodulidis, gelişmenin ülkenin uluslararası imajını güçlendireceğini belirtti.",
-  "region": "Güney Kıbrıs",
-  "topic": "Ekonomi",
-  "source": "Kıbrıs Postası",
-  "source_url": "https://www.kibrispostasi.com/c58-GUNEY_KIBRIS/n622700-guney-kibris-kara-para-aklama-riskinde-ilk-kez-daha-dusuk-risk-kategorisinde"
- },
- {
   "id": "2026-12-14-kultur-yolu-lezzet-duraklari",
   "published_at": "2026-12-14T18:41:00Z",
   "title": "Kültür Yolu’ndaki 1470 lezzet durağı yıl boyu rehbere dönüşecek",
@@ -3324,5 +3314,17 @@
   "source_url": "https://www.bagimsiz.com/kktcye-geleceklere-dikkat-1-ocakta-kimlikle-giris-sarti-degisiyor",
   "image": "https://images.unsplash.com/photo-1655722725332-9925c96dd627?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Global Residence Index / Unsplash · temsili"
+ },
+ {
+  "id": "2027-01-01-sulak-alan-cezalari",
+  "published_at": "2027-01-01T11:41:00Z",
+  "title": "Sulak alanlara ve nadir türlere zarar verene ceza 893 bin liraya çıktı",
+  "summary": "Çevre Kanunu’ndaki idari para cezaları yüzde 27,83 yeniden değerleme oranıyla artırıldı. Sulak alanı doldurup ya da kurutup arazi kazanmaya çalışanlara kesilecek ceza ise 4 milyon 469 bin 918 lira oldu.",
+  "region": "Türkiye",
+  "topic": "Çevre",
+  "source": "TRT Haber, AA",
+  "source_url": "https://www.trthaber.com/haber/gundem/biyolojik-cesitliligi-tahrip-edenlere-yonelik-cezalar-artirildi-968712.html",
+  "image": "https://images.unsplash.com/photo-1760548452970-5e4f0f525032?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Jevgeņijs Grigorjevs / Unsplash · temsili"
  }
 ]
