@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-14-stm-neta-batik-ucak",
-  "published_at": "2026-12-14T16:47:00Z",
-  "title": "Yerli insansız denizaltı aracı Kaş açıklarında batık uçağı görüntüledi",
-  "summary": "STM’nin geliştirdiği NETA 300, 2009’da dalış turizmi için batırılan C-47 nakliye uçağını kayda aldı. 300 metreye inebilen araç, Deniz Kuvvetleri’nde görev yapacak.",
-  "region": "Türkiye",
-  "topic": "Teknoloji",
-  "source": "TRT Haber",
-  "source_url": "https://www.trthaber.com/haber/bilim-teknoloji/stm-neta-akdenizde-batik-ucagi-goruntuledi-966523.html"
- },
- {
   "id": "2026-12-14-guney-kara-para-dusuk-risk",
   "published_at": "2026-12-14T17:41:00Z",
   "title": "Güney Kıbrıs, kara para aklama endeksinde ilk kez “daha düşük risk” grubunda",
@@ -3322,5 +3312,17 @@
   "source_url": "https://www.gundemkibris.com/hava-durumu-1",
   "image": "https://images.unsplash.com/photo-1601297183305-6df142704ea2?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Ritam Baishya / Unsplash · temsili"
+ },
+ {
+  "id": "2027-01-01-kktc-kimlik-60-gun-kurali",
+  "published_at": "2027-01-01T10:49:00Z",
+  "title": "KKTC’ye kimlikle girişte yeni kural: Kart en az 60 gün geçerli olmalı",
+  "summary": "Kimlik kartıyla gelen Türkiye vatandaşları için bugünden itibaren kartın girişten sonra en az 60 gün daha geçerli olması aranıyor. Süresi buna yetmeyenlerden geçerli pasaport isteniyor.",
+  "region": "KKTC",
+  "topic": "Gündem",
+  "source": "Bağımsız Gazete, Sözcü",
+  "source_url": "https://www.bagimsiz.com/kktcye-geleceklere-dikkat-1-ocakta-kimlikle-giris-sarti-degisiyor",
+  "image": "https://images.unsplash.com/photo-1655722725332-9925c96dd627?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Global Residence Index / Unsplash · temsili"
  }
 ]
