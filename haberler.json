@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-14-findik-ihracati-11-ay",
-  "published_at": "2026-12-14T14:41:00Z",
-  "title": "Fındıkta ihraç edilen miktar azaldı, gelir 2,5 milyar doları buldu",
-  "summary": "Karadeniz Fındık ve Mamulleri İhracatçıları Birliği’ne göre 1 Ocak-30 Kasım döneminde 212 bin 682 ton fındık yurt dışına satıldı ve 2 milyar 509 milyon 300 bin dolar gelir elde edildi. Geçen yılın aynı döneminde 219 bin 431 tonluk satıştan 1 milyar 909 milyon 888 bin dolar kazanılmıştı.",
-  "region": "Türkiye",
-  "topic": "Ekonomi",
-  "source": "TRT Haber, AA",
-  "source_url": "https://www.trthaber.com/haber/ekonomi/findik-ihracati-11-ayda-25-milyar-dolari-asti-966494.html"
- },
- {
   "id": "2026-12-14-arucad-fotograf-sergisi",
   "published_at": "2026-12-14T15:41:00Z",
   "title": "ARUCAD mezunu fotoğrafçının sergisi Girne’de açıldı",
@@ -3318,5 +3308,17 @@
   "source_url": "https://greekcitytimes.com/2027/01/01/christodoulides-new-year-message-2027/",
   "image": "https://images.unsplash.com/photo-1596993869045-024b958fbe7a?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Maria Krasnova / Unsplash · temsili"
+ },
+ {
+  "id": "2027-01-01-kanada-abd-arac-gumruk-vergisi",
+  "published_at": "2027-01-01T08:41:00Z",
+  "title": "ABD, Kanada araçlarına vergiyi yüzde 35’e çıkardı; Carney karşı çıktı",
+  "summary": "Trump’ın imzaladığı kararla Kanada yapımı binek araçlar ve temel oto parçalarına yüzde 35 gümrük vergisi uygulanacak. Kanada Başbakanı Mark Carney kararın USMCA yükümlülüklerini ihlal ettiğini ve Kanada’nın işçilerini korumak için adım atacağını açıkladı.",
+  "region": "Dünya",
+  "topic": "Ekonomi",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/dunya/kanada-basbakani-carney-abdnin-gumruk-vergisi-artisinin-hicbir-hakli-gerekcesi-olmadigini-belirtti/4177667",
+  "image": "https://images.unsplash.com/photo-1770319942638-a5989632f2ad?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Rob Dean / Unsplash · temsili"
  }
 ]
