@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-15-iskele-belediye-meclisi",
-  "published_at": "2026-12-15T07:55:00Z",
-  "title": "İskele Belediye Meclisi yeni dönemde görev dağılımını yaptı",
-  "summary": "Sermet Nereli başkanlığındaki ilk toplantıda asbaşkanlığa Esat Cemmedo seçildi. İhale Komisyonu’nda Merve Demir, Emine Kömürcügil Güder ve Okşan Şahan yer alacak.",
-  "region": "KKTC",
-  "topic": "Gündem",
-  "source": "Gıynık Gazetesi, Kıbrıs Gerçek",
-  "source_url": "https://giynikgazetesi.com/iskele-belediye-meclisi-ilk-toplantisini-gerceklestirdi/"
- },
- {
   "id": "2026-12-15-vergi-borcu-son-gun",
   "published_at": "2026-12-15T08:47:00Z",
   "title": "Eski vergi borçlarında indirim başvurusu bugün 17.00’de bitiyor",
@@ -3334,5 +3324,17 @@
   "source_url": "https://www.kibrispostasi.com/c37-DUNYA/n624126-polonyada-500-bin-yillik-insan-izleri-kesfedildi",
   "image": "https://images.unsplash.com/photo-1791522503878-b4cd3be935ea?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Julian Kraus / Unsplash · temsili"
+ },
+ {
+  "id": "2027-01-01-kantara-mersinlik-yolu-kapali",
+  "published_at": "2027-01-01T18:41:00Z",
+  "title": "Kantara–Mersinlik yolunda kapanma sürüyor, trafik Kaplıca’dan",
+  "summary": "Bayındırlık ve Ulaştırma Bakanlığı, 3 Kasım’dan beri çalışma nedeniyle kapalı olan Kantara Gençlik Kampı kavşağı ile Mersinlik arasındaki yolun yeni bir duyuruya kadar açılmayacağını bildirdi. Sürücüler bu sürede Kaplıca–Kantara yolunu kullanacak.",
+  "region": "KKTC",
+  "topic": "Ulaşım",
+  "source": "Halkın Sesi, Kıbrıs Gerçek",
+  "source_url": "https://www.halkinsesikibris.com/kantara-mersinlik-guzergahi-kapali-kalmaya-devam-edecek",
+  "image": "https://images.unsplash.com/photo-1739007881929-ea0e9d2bfe0e?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Laura España / Unsplash · temsili"
  }
 ]
