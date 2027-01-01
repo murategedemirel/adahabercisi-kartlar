@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-14-guney-akilli-trafik-isiklari",
-  "published_at": "2026-12-14T13:52:00Z",
-  "title": "Güney Kıbrıs’ta 125 akıllı trafik ışığının önü açıldı",
-  "summary": "Mahkeme, ihaleye yapılan itirazı 30 Kasım’da reddetti; ışıkların 75’i Lefkoşa’ya, 50’si Limasol’a kurulacak. Sözleşmenin Ocak 2027’de imzalanması bekleniyor, kurulum takvimi ise henüz belli değil.",
-  "region": "Güney Kıbrıs",
-  "topic": "Ulaşım",
-  "source": "Kıbrıs Gerçek (Haravgi)",
-  "source_url": "https://www.kibrisgercek.com/guney-kibrista-akilli-sinyalizasyon-sistemi-icin-son-engel-de-asildi"
- },
- {
   "id": "2026-12-14-findik-ihracati-11-ay",
   "published_at": "2026-12-14T14:41:00Z",
   "title": "Fındıkta ihraç edilen miktar azaldı, gelir 2,5 milyar doları buldu",
@@ -3316,5 +3306,17 @@
   "source_url": "https://tr.euronews.com/2027/01/01/yurt-disi-cikis-harci-ve-imei-kayit-ucretinde-yeni-tarife-uygulanmaya-basladi",
   "image": "https://images.unsplash.com/photo-1490430657723-4d607c1503fc?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "JESHOOTS.COM / Unsplash · temsili"
+ },
+ {
+  "id": "2027-01-01-hristodulidis-yeni-yil-mesaji",
+  "published_at": "2027-01-01T07:52:00Z",
+  "title": "Hristodulidis yeni yıl mesajında Kıbrıs sorununu ilk sıraya koydu",
+  "summary": "Rum lider, müzakereleri 2017’de kalınan yerden sürdürmek için çalıştıklarını ancak Türkiye’nin taleplerinin ilerlemeyi engellediğini söyledi. Ekonomide 2026 için GSYH’nin yüzde 3,2’si kadar bütçe fazlası ve yüzde 3,8 işsizlik açıkladı.",
+  "region": "Güney Kıbrıs",
+  "topic": "Gündem",
+  "source": "Greek City Times",
+  "source_url": "https://greekcitytimes.com/2027/01/01/christodoulides-new-year-message-2027/",
+  "image": "https://images.unsplash.com/photo-1596993869045-024b958fbe7a?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Maria Krasnova / Unsplash · temsili"
  }
 ]
