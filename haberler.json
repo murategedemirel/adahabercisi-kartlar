@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-15-vergi-borcu-son-gun",
-  "published_at": "2026-12-15T08:47:00Z",
-  "title": "Eski vergi borçlarında indirim başvurusu bugün 17.00’de bitiyor",
-  "summary": "2024 ve öncesine ait borçları kapsayan düzenlemede peşin ödeyenlerin ceza ve gecikme faizi 2023 ve öncesi için yüzde 90, 2024 için yüzde 50 siliniyor. Taksit isteyen, borcun yüzde 20’sini başvuru günü ödüyor.",
-  "region": "KKTC",
-  "topic": "Ekonomi",
-  "source": "Topuz Gazetesi, Bugün Kıbrıs",
-  "source_url": "https://www.topuzgazetesi.com/vergi-borcu-olanlar-dikkat-bugun-son-gun"
- },
- {
   "id": "2026-12-15-para-tekvando-mercimek",
   "published_at": "2026-12-15T09:47:00Z",
   "title": "Yılın para tekvando antrenörü Mercimek, Los Angeles’a tam kadro gitmek istiyor",
@@ -3336,5 +3326,17 @@
   "source_url": "https://www.halkinsesikibris.com/kantara-mersinlik-guzergahi-kapali-kalmaya-devam-edecek",
   "image": "https://images.unsplash.com/photo-1739007881929-ea0e9d2bfe0e?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Laura España / Unsplash · temsili"
+ },
+ {
+  "id": "2027-01-01-filenin-sultanlari-aips-9",
+  "published_at": "2027-01-01T19:41:00Z",
+  "title": "Filenin Sultanları, AIPS oylamasında 2026’nın 9. takımı oldu",
+  "summary": "Kadın voleybol millî takımı, 130 ülkeden 757 spor gazetecisinin katıldığı oylamada 238 puan topladı. Listenin zirvesinde 1.760 puanla İspanya erkek futbol millî takımı yer aldı.",
+  "region": "Türkiye",
+  "topic": "Spor",
+  "source": "Gündem Kıbrıs",
+  "source_url": "https://www.gundemkibris.com/filenin-sultanlari-dunyanin-en-iyi-9-takimi",
+  "image": "https://images.unsplash.com/photo-1552509297-a311e6bbe568?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Bruce Warrington / Unsplash · temsili"
  }
 ]
