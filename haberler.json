@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-14-kultur-yolu-lezzet-duraklari",
-  "published_at": "2026-12-14T18:41:00Z",
-  "title": "Kültür Yolu’ndaki 1470 lezzet durağı yıl boyu rehbere dönüşecek",
-  "summary": "Festivalin yapıldığı 26 şehirde 1470 restoran, lokanta ve yerel lezzet durağı belirlendi; bunların 118’i 2027 Michelin Türkiye seçkisinde de yer aldı. Festival 2027’de 32 şehre yayılacak.",
-  "region": "Türkiye",
-  "topic": "Kültür",
-  "source": "TRT Haber, AA",
-  "source_url": "https://www.trthaber.com/haber/turkiye/26-sehirde-belirlenen-1470-lezzet-noktasi-dunyaya-tanitilacak-966504.html",
-  "quote": "Artık bir yemek tek başına bir seyahatin başlangıç noktası olabiliyor.",
-  "quote_by": "Mehmet Nuri Ersoy",
-  "quote_role": "Kültür ve Turizm Bakanı",
-  "quote_where": "TRT Haber / AA"
- },
- {
   "id": "2026-12-14-ktsyd-basketbol-kupasi",
   "published_at": "2026-12-14T19:41:00Z",
   "title": "KTSYD Basketbol Kupası 17-22 Aralık’ta kadın ve erkeklerde oynanacak",
@@ -3326,5 +3312,17 @@
   "source_url": "https://www.trthaber.com/haber/gundem/biyolojik-cesitliligi-tahrip-edenlere-yonelik-cezalar-artirildi-968712.html",
   "image": "https://images.unsplash.com/photo-1760548452970-5e4f0f525032?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Jevgeņijs Grigorjevs / Unsplash · temsili"
+ },
+ {
+  "id": "2027-01-01-cocuk-sosyal-medya-kisitlamalari",
+  "published_at": "2027-01-01T12:41:00Z",
+  "title": "Çocuklara sosyal medya sınırı 2026’da pek çok ülkeye yayıldı",
+  "summary": "AA’nın derlemesine göre yasaklarda en sık kullanılan yaş eşiği 16 oldu; Avustralya bu sınırı Aralık 2025’te başlattı. Türkiye’de 15 yaş altına hizmeti yasaklayan düzenlemede mevcut hesaplar için yaş doğrulama süresi 31 Mart 2027’de doluyor.",
+  "region": "Dünya",
+  "topic": "Teknoloji",
+  "source": "TRT Haber, AA",
+  "source_url": "https://www.trthaber.com/haber/gundem/dunyada-cocuklara-sosyal-medya-kisitlamalari-yayginlasiyor-968772.html",
+  "image": "https://images.unsplash.com/photo-1611926653458-09294b3142bf?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Adem AY / Unsplash · temsili"
  }
 ]
