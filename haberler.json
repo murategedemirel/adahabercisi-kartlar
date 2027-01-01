@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-15-para-tekvando-mercimek",
-  "published_at": "2026-12-15T09:47:00Z",
-  "title": "Yılın para tekvando antrenörü Mercimek, Los Angeles’a tam kadro gitmek istiyor",
-  "summary": "Dünya Tekvando Federasyonu’nun ödüllendirdiği milli takım teknik direktörü, 2028 Paralimpik Oyunları’nda 10 sıklette 10 sporcu hedefliyor. Paris 2024’e 8 sporcuyla giden ekipte şu an 9 isim kota içinde.",
-  "region": "Türkiye",
-  "topic": "Spor",
-  "source": "AA",
-  "source_url": "https://www.aa.com.tr/tr/spor/yilin-para-tekvando-antrenoru-mercimekin-hedefi-los-angeles-2028e-10-sporcuyla-gitmek/4159430",
-  "quote": "Hedefim 10’da 10.",
-  "quote_by": "Halil İbrahim Mercimek",
-  "quote_role": "Para Tekvando Milli Takımı Teknik Direktörü",
-  "quote_where": "AA"
- },
- {
   "id": "2026-12-15-teknoloji-bolgeleri-hedef",
   "published_at": "2026-12-15T10:46:00Z",
   "title": "Teknoloji geliştirme bölgelerinde 2029 hedefi 113",
@@ -3338,5 +3324,17 @@
   "source_url": "https://www.gundemkibris.com/filenin-sultanlari-dunyanin-en-iyi-9-takimi",
   "image": "https://images.unsplash.com/photo-1552509297-a311e6bbe568?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Bruce Warrington / Unsplash · temsili"
+ },
+ {
+  "id": "2027-01-01-guney-kibris-abad-akilli-ulasim",
+  "published_at": "2027-01-01T20:41:00Z",
+  "title": "AB Komisyonu, Güney Kıbrıs’ı akıllı ulaşım direktifi nedeniyle ABAD’a taşıdı",
+  "summary": "Komisyon, 21 Aralık 2025’e kadar iç hukuka aktarılması gereken Akıllı Ulaşım Sistemleri direktifinin uygulanmadığını belirterek toplu ödeme ya da günlük para cezası istedi. Direktif, yol çalışması ve hız sınırı gibi verilerin navigasyon uygulamalarına standart dijital formatta ulaşmasını amaçlıyor.",
+  "region": "Güney Kıbrıs",
+  "topic": "Gündem",
+  "source": "Kıbrıs Postası, Gündem Kıbrıs (Fileleftheros)",
+  "source_url": "https://www.kibrispostasi.com/c58-GUNEY_KIBRIS/n624149-guney-kibris-akilli-ulasim-direktifini-uygulamadigi-gerekcesiyle-abada-sevk-edildi",
+  "image": "https://images.unsplash.com/photo-1774771759351-5ea38c80b041?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Fabian Kleiser / Unsplash · temsili"
  }
 ]
