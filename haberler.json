@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-15-dort-gecis-noktasi",
-  "published_at": "2026-12-15T16:42:00Z",
-  "title": "Dört yeni geçiş noktası için hedef aynı anda açılış, tarih henüz yok",
-  "summary": "Rum müzakereci Menelaos Menelau; Haspolat, Akıncılar, Gemikonağı ve Kiracıköy–Eylence hazırlıklarını birlikte yürütmek istediklerini söyledi. Geçişlerin hem yayalara hem araçlara hizmet vermesi planlanıyor.",
-  "region": "Güney Kıbrıs",
-  "topic": "Gündem",
-  "source": "Halkın Sesi (TAK), Bağımsız",
-  "source_url": "https://www.halkinsesikibris.com/menelau-yeni-sinir-kapilarinin-es-zamanli-acilmasini-istediklerini-soyledi"
- },
- {
   "id": "2026-12-15-worldfood-istanbul-kktc",
   "published_at": "2026-12-15T17:47:00Z",
   "title": "KKTC’den 15 gıda üreticisi WorldFood İstanbul’da",
@@ -3348,5 +3338,21 @@
   "source_url": "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n624139-yagmurlu-hava-sali-gunu-basliyor-ruzgar-yer-yer-firtinamsi-esecek",
   "image": "https://images.unsplash.com/photo-1595661671412-e20c4a3e65cc?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Bing Hui Yau / Unsplash · temsili"
+ },
+ {
+  "id": "2027-01-02-deniz-ustu-ruzgar-ilk-ihale",
+  "published_at": "2027-01-02T10:41:00Z",
+  "title": "Türkiye’nin ilk deniz üstü rüzgâr ihalesi 1.000 megavatla yapılacak",
+  "summary": "İhalenin yılın ilk çeyreğinde yapılması planlanıyor; taslak şartnamede teklif aralığı kilovatsaat başına 7 ile 11 ABD senti. Saros Körfezi, Gökçeada, Bozcaada ve Edremit açıkları öne çıkan sahalar arasında.",
+  "region": "Türkiye",
+  "topic": "Enerji",
+  "source": "AA",
+  "source_url": "https://www.aa.com.tr/tr/ekonomi/turkiye-2027de-ilk-deniz-ustu-ruzgar-enerjisi-santrali-ihalesine-hazirlaniyor/4179377",
+  "quote": "Bu da bize büyük ölçekli elektrik üretimini tüketimin hemen yanı başında gerçekleştirme imkanı sunuyor.",
+  "quote_by": "Ufuk Yaman",
+  "quote_role": "TÜREB Başkan Yardımcısı",
+  "quote_where": "AA",
+  "image": "https://images.unsplash.com/photo-1503427315916-2ba435dee667?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Shaun Dakin / Unsplash · temsili"
  }
 ]
