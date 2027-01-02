@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-15-openai-skydive-mac",
-  "published_at": "2026-12-15T15:44:00Z",
-  "title": "ChatGPT, Mac’leri sesli komutla kullanmaya başlıyor",
-  "summary": "OpenAI’ın Skydive özelliği ekranı görüp tıklıyor, yazıyor; mesaj göndermeden önce kullanıcıya müdahale süresi tanıyor. Pro ve Business Premium abonelerine açılıyor, Pro’da AB ülkeleri ile İngiltere şimdilik kapsam dışı.",
-  "region": "Dünya",
-  "topic": "Teknoloji",
-  "source": "OpenAI, TV5",
-  "source_url": "https://www.tv5.com.tr/openai-bilgisayarlari-sesli-ve-yazili-komutlarla-kontrol-edebilen-skydivei-duyurdu"
- },
- {
   "id": "2026-12-15-dort-gecis-noktasi",
   "published_at": "2026-12-15T16:42:00Z",
   "title": "Dört yeni geçiş noktası için hedef aynı anda açılış, tarih henüz yok",
@@ -3346,5 +3336,17 @@
   "source_url": "https://www.havadiskibris.com/raskolnikov-8-ve-22-ocakta-girne-belediyesi-oda-tiyatrosunda-sahnelenecek/",
   "image": "https://images.unsplash.com/photo-1788018436092-ac60bbc102a5?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Peter Herrmann / Unsplash · temsili"
+ },
+ {
+  "id": "2027-01-02-kktc-sali-yagmur-ruzgar",
+  "published_at": "2027-01-02T09:41:00Z",
+  "title": "KKTC’de salıdan itibaren üç gün yağmur, rüzgâr yer yer fırtınamsı",
+  "summary": "Meteoroloji Dairesi’ne göre salı, çarşamba ve perşembe yer yer yağış bekleniyor; çarşamba ve perşembe gök gürültülü sağanak olasılığı var. Salı ve çarşamba güney ve doğudan esecek rüzgâr yer yer fırtınamsı olacak, dağlarda gece sıcaklığı 1 ile 4 derece arasında olacak.",
+  "region": "KKTC",
+  "topic": "Hava",
+  "source": "Kıbrıs Postası, Meteoroloji Dairesi",
+  "source_url": "https://www.kibrispostasi.com/c35-KIBRIS_HABERLERI/n624139-yagmurlu-hava-sali-gunu-basliyor-ruzgar-yer-yer-firtinamsi-esecek",
+  "image": "https://images.unsplash.com/photo-1595661671412-e20c4a3e65cc?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Bing Hui Yau / Unsplash · temsili"
  }
 ]
