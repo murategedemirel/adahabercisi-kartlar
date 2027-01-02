@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-15-trafik-sigortasi-limitleri-2027",
-  "published_at": "2026-12-15T14:50:00Z",
-  "title": "Zorunlu trafik sigortasında teminatlar 1 Ocak’ta yükseliyor",
-  "summary": "Türkiye’de araç başına maddi hasar limiti 400 bin liradan 550 bin liraya, kişi başına bedeni zarar limiti 3,6 milyondan 5 milyon liraya çıkacak. O tarihte yürürlükte olan poliçelerden ek prim istenmeyecek.",
-  "region": "Türkiye",
-  "topic": "Ekonomi",
-  "source": "TRT Haber, AA",
-  "source_url": "https://www.trthaber.com/haber/ekonomi/zorunlu-trafik-sigortasinda-hasar-limitleri-artiyor-966630.html"
- },
- {
   "id": "2026-12-15-openai-skydive-mac",
   "published_at": "2026-12-15T15:44:00Z",
   "title": "ChatGPT, Mac’leri sesli komutla kullanmaya başlıyor",
@@ -3344,5 +3334,17 @@
   "source_url": "https://www.dunya.com/ekonomi/merkez-bankasi-2027-yili-temerrut-faiz-oranini-belirledi-haberi-852895",
   "image": "https://images.unsplash.com/photo-1649209979970-f01d950cc5ed?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "FIN / Unsplash · temsili"
+ },
+ {
+  "id": "2027-01-02-girne-raskolnikov-oyunu",
+  "published_at": "2027-01-02T08:41:00Z",
+  "title": "Girne Belediyesi Oda Tiyatrosu ocakta iki kez “Raskolnikov” oynayacak",
+  "summary": "Dostoyevski’nin karakterinden esinlenen, Ufuk Aydoğan’ın yazıp yönettiği oyun 8 ve 22 Ocak’ta saat 20.30’da sahnelenecek. Oyunda Oğuzhan Kaya ile Gözdem Şahinler rol alıyor; biletler 300 TL.",
+  "region": "KKTC",
+  "topic": "Kültür",
+  "source": "Havadis, Kıbrıs Postası",
+  "source_url": "https://www.havadiskibris.com/raskolnikov-8-ve-22-ocakta-girne-belediyesi-oda-tiyatrosunda-sahnelenecek/",
+  "image": "https://images.unsplash.com/photo-1788018436092-ac60bbc102a5?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Peter Herrmann / Unsplash · temsili"
  }
 ]
