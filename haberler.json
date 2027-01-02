@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-15-yilin-kelimesi-agency",
-  "published_at": "2026-12-15T11:49:00Z",
-  "title": "Yapay zekâ kaygısı sözlüğe yansıdı: Yılın kelimesi “agency”",
-  "summary": "Merriam-Webster, 2026 için kişinin kendi iradesini ortaya koyma gücünü anlatan bu sözcükte karar kıldı. “Alignment” (hizalama) ve “human-made” (insan yapımı) da öne çıkanlar arasında.",
-  "region": "Dünya",
-  "topic": "Kültür",
-  "source": "TRT Haber, AP",
-  "source_url": "https://www.trthaber.com/haber/dunya/merriam-webster-yilin-kelimesini-agency-secti-peki-bu-kelime-ne-anlama-geliyor-966571.html"
- },
- {
   "id": "2026-12-15-hur-is-aclik-siniri-kasim",
   "published_at": "2026-12-15T12:48:00Z",
   "title": "Hür-İş hesapladı: Dört kişilik ailenin mutfak masrafı 58.426 TL",
@@ -3338,5 +3328,17 @@
   "source_url": "https://www.gundemkibris.com/tatardan-guterrese-veda-yapici-calisma-iliskimiz-bir-ayricalikti",
   "image": "https://images.unsplash.com/photo-1761301643520-49c1ee626e72?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Maxim Klimashin / Unsplash · temsili"
+ },
+ {
+  "id": "2027-01-02-ege-sari-kod-saganak",
+  "published_at": "2027-01-02T05:41:00Z",
+  "title": "Ege kıyılarında sarı kodlu sağanak uyarısı: Yağış pazara dek sürecek",
+  "summary": "Meteoroloji, İzmir ve Aydın’ın batısı, Edremit Körfezi ve Muğla kıyıları için bugün yer yer kuvvetli sağanak bekliyor; yağışın pazar 10.00’a kadar sürmesi öngörülüyor. Marmara ve batı Ege’de saatte 40–60 km hızla esecek güneyli rüzgâra karşı da uyarı var.",
+  "region": "Türkiye",
+  "topic": "Hava",
+  "source": "Cumhuriyet, KARAR",
+  "source_url": "https://www.cumhuriyet.com.tr/turkiye/meteoroloji-acikladi-2-ocak-2027-hava-durumu-raporu-bugun-hava-nasil-olacak-2569977",
+  "image": "https://images.unsplash.com/photo-1694065197372-65e3fdd0e236?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Tim Mossholder / Unsplash · temsili"
  }
 ]
