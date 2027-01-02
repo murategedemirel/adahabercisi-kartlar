@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-15-worldfood-istanbul-kktc",
-  "published_at": "2026-12-15T17:47:00Z",
-  "title": "KKTC’den 15 gıda üreticisi WorldFood İstanbul’da",
-  "summary": "Bugün açılan fuarda tahinden kahveye, süt ürünlerinden dondurulmuş gıdaya yerli ürünler tanıtılıyor. Sanayi Odası ile Ekonomi ve Enerji Bakanlığı’nın düzenlediği katılım 18 Aralık’a kadar sürecek.",
-  "region": "KKTC",
-  "topic": "Ekonomi",
-  "source": "Haber Kıbrıs, Bağımsız",
-  "source_url": "https://haberkibris.com/worldfood-istanbul-uluslararasi-gida-teknolojileri-fuari-bugun-kapilarini-acti-1635-2026-12-15.html"
- },
- {
   "id": "2026-12-15-tubitak-uluslararasi-arastirmaci-cagrisi",
   "published_at": "2026-12-15T18:42:00Z",
   "title": "TÜBİTAK, uluslararası araştırmacılar için iki programda başvuru alıyor",
@@ -3354,5 +3344,17 @@
   "quote_where": "AA",
   "image": "https://images.unsplash.com/photo-1503427315916-2ba435dee667?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Shaun Dakin / Unsplash · temsili"
+ },
+ {
+  "id": "2027-01-02-abd-teknoloji-hisseleri-2026",
+  "published_at": "2027-01-02T11:41:00Z",
+  "title": "ABD’nin teknoloji devleri 2026’da ayrıştı: Nvidia yüzde 27,7 geriledi",
+  "summary": "ABD’nin önde gelen 10 şirketi arasında yılı en kötü kapatan Nvidia oldu; Tesla yüzde 13,3, Alphabet yüzde 10,4 değer kaybetti. Apple yüzde 24,1, Amazon ise yüzde 17 kazançla yılı tamamladı.",
+  "region": "Dünya",
+  "topic": "Ekonomi",
+  "source": "AA",
+  "source_url": "https://www.foreks.com/haber/detay/6b38aefa8e9c85447698437c/AA/tr/abd-nin-onde-gelen-teknoloji-sirketlerinin-hisseleri-2026-yi-karisik-gecirdi-02-01-27/",
+  "image": "https://images.unsplash.com/photo-1744782211816-c5224434614f?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Jakub Żerdzicki / Unsplash · temsili"
  }
 ]
