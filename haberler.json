@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-15-teknoloji-bolgeleri-hedef",
-  "published_at": "2026-12-15T10:46:00Z",
-  "title": "Teknoloji geliştirme bölgelerinde 2029 hedefi 113",
-  "summary": "Sanayi ve Teknoloji Bakanlığı’nın 2027 program taslağında bölge sayısı gelecek yıl için 103, 2028 için 108 olarak öngörülüyor. Buralarda çalışan firmaların da 2029’da 16 bin 500’e ulaşması hedefleniyor.",
-  "region": "Türkiye",
-  "topic": "Teknoloji",
-  "source": "AA",
-  "source_url": "https://www.aa.com.tr/tr/ekonomi/sanayi-ve-teknoloji-bakanligi-teknoloji-gelistirme-bolgelerinde-hedef-buyuttu/4159441"
- },
- {
   "id": "2026-12-15-yilin-kelimesi-agency",
   "published_at": "2026-12-15T11:49:00Z",
   "title": "Yapay zekâ kaygısı sözlüğe yansıdı: Yılın kelimesi “agency”",
@@ -3336,5 +3326,17 @@
   "source_url": "https://www.kibrispostasi.com/c58-GUNEY_KIBRIS/n624149-guney-kibris-akilli-ulasim-direktifini-uygulamadigi-gerekcesiyle-abada-sevk-edildi",
   "image": "https://images.unsplash.com/photo-1774771759351-5ea38c80b041?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Fabian Kleiser / Unsplash · temsili"
+ },
+ {
+  "id": "2027-01-02-tatar-guterres-veda",
+  "published_at": "2027-01-02T04:41:00Z",
+  "title": "Tatar’dan görevi sona eren Guterres’e teşekkür mektubu",
+  "summary": "5. Cumhurbaşkanı Ersin Tatar, BM Genel Sekreteri Antonio Guterres’in son 10 yılda Kıbrıs meselesine gösterdiği çabayı takdir ettiğini belirtti. Tatar, Guterres’in tarafsızlığına ve iki tarafın eşitliğine ilkeli yaklaşımına değer verdiğini yazdı.",
+  "region": "KKTC",
+  "topic": "Gündem",
+  "source": "Gündem Kıbrıs, Kıbrıs Net Haber",
+  "source_url": "https://www.gundemkibris.com/tatardan-guterrese-veda-yapici-calisma-iliskimiz-bir-ayricalikti",
+  "image": "https://images.unsplash.com/photo-1761301643520-49c1ee626e72?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "Maxim Klimashin / Unsplash · temsili"
  }
 ]
