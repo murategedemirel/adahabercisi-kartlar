@@ -1,15 +1,5 @@
 [
  {
-  "id": "2026-12-15-cso-ucretsiz-yeni-yil-konserleri",
-  "published_at": "2026-12-15T13:43:00Z",
-  "title": "Senfoni Orkestrası yeni yılı iki ücretsiz konserle karşılıyor",
-  "summary": "KKTC Cumhurbaşkanlığı Senfoni Orkestrası, şef Ali Hoca yönetiminde 24 Aralık’ta Gazimağusa’da, 25 Aralık’ta Lefkoşa’da çalacak. Rauf Raif Denktaş Kültür ve Kongre Sarayı ile Mavi Salon’daki konserler 20.00’de başlıyor.",
-  "region": "KKTC",
-  "topic": "Kültür",
-  "source": "Kıbrıs Gerçek",
-  "source_url": "https://www.kibrisgercek.com/cumhurbaskanligi-senfoni-orkestrasindan-ucretsiz-yeni-yil-konserleri"
- },
- {
   "id": "2026-12-15-trafik-sigortasi-limitleri-2027",
   "published_at": "2026-12-15T14:50:00Z",
   "title": "Zorunlu trafik sigortasında teminatlar 1 Ocak’ta yükseliyor",
@@ -3342,5 +3332,17 @@
   "source_url": "https://www.ntv.com.tr/ntvpara/altin-yatirimcisini-uzen-haber-2026da-dolar-uctu-altin-kaybettirdi-1758338",
   "image": "https://images.unsplash.com/photo-1643656350988-a39ad266a178?w=1600&q=80&auto=format&fit=crop",
   "image_credit": "Scottsdale Mint / Unsplash · temsili"
+ },
+ {
+  "id": "2027-01-02-temerrut-faizi-2027",
+  "published_at": "2027-01-02T07:41:00Z",
+  "title": "Ticari borçta geç ödeme faizi 2027’de yüzde 41’e indi",
+  "summary": "Merkez Bankası, mal ve hizmet alımlarında geciken ödemeler için yıllık temerrüt faizini yüzde 43’ten yüzde 41’e düşürdü. Alacaklının isteyebileceği en az tahsil masrafı 2.020 liradan 2.190 liraya çıktı.",
+  "region": "Türkiye",
+  "topic": "Ekonomi",
+  "source": "Resmi Gazete, Dünya",
+  "source_url": "https://www.dunya.com/ekonomi/merkez-bankasi-2027-yili-temerrut-faiz-oranini-belirledi-haberi-852895",
+  "image": "https://images.unsplash.com/photo-1649209979970-f01d950cc5ed?w=1600&q=80&auto=format&fit=crop",
+  "image_credit": "FIN / Unsplash · temsili"
  }
 ]
